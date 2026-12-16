@@ -16,7 +16,7 @@ The reader consults this file when the player asks roster-shaped questions ("wha
 |---|---|---|---|---|---|
 | [`brotherhood-of-steel`](brotherhood-of-steel.md) | Brotherhood of Steel (Lyons') | unspecified | research-integrated | GNR plaza squad; the Citadel | no |
 | [`brotherhood-outcasts`](brotherhood-outcasts.md) | Brotherhood Outcasts | unspecified | research-integrated | Outcast outpost | no |
-| [`enclave`](enclave.md) | Enclave | unspecified | research-integrated | Raven Rock / Jefferson Memorial | no |
+| [`enclave`](enclave.md) | a faction met in the main quest (hidden name) | unspecified | research-integrated | main quest (late) | no |
 | [`regulators`](regulators.md) | Regulators | unspecified | research-integrated | hit squads (evil karma); Regulator HQ | no |
 | [`super-mutants`](super-mutants.md) | Super mutants | unspecified | research-integrated | Jefferson Memorial area | no |
 | [`talon-company`](talon-company.md) | Talon Company | unspecified | research-integrated | hit squads (good karma) | no |

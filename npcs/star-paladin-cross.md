@@ -10,7 +10,7 @@
 
 ## Current status
 
-Permanent Brotherhood companion; good karma gate. Recruitable only after The Waters of Life.
+Permanent Brotherhood companion; good karma gate. Recruitable later in the main quest.
 
 ## Recruitment / Access
 

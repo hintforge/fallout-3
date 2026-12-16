@@ -31,7 +31,7 @@ _source: P1-research 2026-12-09, refs 300,306,307,308,309,326 · capture: web_fe
 | Luck | +1 LK | Arlington Cemetery North, Arlington House, basement shelf | no | none |
 | Barter | +10 Barter | Evergreen Mills, Bazaar, nook beside Smiling Jack (jump over the workbench), right-most shelves | no | progression |
 | Big Guns | +10 Big Guns | Fort Constantine, CO Quarters bungalow basement, open safe (with caps and an ICBM launch code) | no | progression |
-| Energy Weapons | +10 Energy Weapons | Raven Rock, Colonel Autumn's bedroom, desk | yes: pick it up before entering the control room on the way to President Eden | late-game |
+| Energy Weapons | +10 Energy Weapons | Raven Rock, Colonel Autumn's bedroom, desk | yes: pick it up before entering the control room on the way to President Eden | story |
 | Explosives | +10 Explosives | WKML Broadcast Station, sealed cistern via the manhole behind the station (tucked in rocks) | no | none |
 | Lockpick | +10 Lockpick | Bethesda ruins, Bethesda Offices East, 2nd floor desk under a safe, beside an active lamp | no | none |
 | Medicine | +10 Medicine | Vault 101, medical desk (clinic); a cart in the clinic back room during Trouble on the Homefront | yes: the Vault is sealed after Trouble on the Homefront | progression |
@@ -43,9 +43,9 @@ _source: P1-research 2026-12-09, refs 300,306,307,308,309,326 · capture: web_fe
 | Speech | +10 Speech | Paradise Falls, Eulogy's pad, table beside the terminal | no | none |
 | Unarmed | +10 Unarmed | Rockopolis (unmarked), due west of Smith Casey's garage and due north of Girdershade; boulder entrance under a banner lit at night; next to Argyle's body | no | progression |
 
-_source: P1-research 2026-12-09, refs 117,118,123,300,306 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · missable: yes_ [Single source -- verify · class:community-wiki]
+_source: P1-research 2026-12-09, refs 117,118,123,300,306 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Single source -- verify · class:community-wiki]
 
-Latest safe points: Strength before the Megaton bomb is detonated; Energy Weapons before leaving the Raven Rock control-room route; Medicine during Trouble on the Homefront; Repair at the first attempt on the door. Exception to "bobbleheads are in the open": two sit inside quest-gated bases (Raven Rock, the Vault 101 clinic) and one (Strength) inside a town the player can destroy. The Gamer Guides skill-bobblehead page covers 12 of the 13 skills (Barter not in its summary) at container level.
+Latest safe points: Strength before the Megaton bomb is detonated; Energy Weapons before a late main-quest point (see the row); Medicine during Trouble on the Homefront; Repair at the first attempt on the door. Exception to "bobbleheads are in the open": two sit inside quest-gated bases (one late in the main quest, the Vault 101 clinic) and one (Strength) inside a town the player can destroy. The Gamer Guides skill-bobblehead page covers 12 of the 13 skills (Barter not in its summary) at container level.
 _source: P1-research 2026-12-09, refs 117,300,306 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Single source -- verify · class:community-wiki]
 
 Located 20 of 20 on StrategyWiki (room level), Prima (zone id with latitude/longitude, dated Oct 8 2015) and the Fandom page (container level). Nexus mod "Bobblehead Run" MOVES 15 of 20, so its locations are not vanilla.

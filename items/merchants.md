@@ -125,10 +125,10 @@ The Repair page gives each repairer's Repair skill; the merchants page gives "Re
 | Smiling Jack | Evergreen Mills | 15 or 16 | 49% | none |
 | Crazy Wolfgang / Crow / Doc Hoff / Lucky Harith | caravans | 15-75 / 15-65 / 15-65 / 20-70 (base to full investment) | 85% / 79% / 79% / 82% after full investment | none |
 | Uncle Roe; Ken Ewers; Knick Knack; Specialist Olin; Pappy; Scribe Peabody; Winthrop | Canterbury Commons; Arefu; Little Lamplight; Outcast outpost; Big Town; Citadel; Underworld | 17; 15 or 16; 15; 24; 14; 19; 24 | not given on the merchants page (the formula gives 51%, 49%, 49%, 54%, 48%, 51%, 54%) | progression |
-| Friday | The Pitt Downtown | 12 or 13 | 47% | progression |
-| Haley | Haley's Hardware | 16 (100 with a bug) | 100% (glitched, per the merchants page) | progression |
-| Madame Panada | House of Wares | 19 | 41% on the merchants page; the formula at 19 gives 51% | progression |
-| Somah | Mothership Zeta | 100 | not given (the formula gives 100%) | progression |
+| Friday | The Pitt Downtown | 12 or 13 | 47% | dlc:the-pitt |
+| Haley | Haley's Hardware | 16 (100 with a bug) | 100% (glitched, per the merchants page) | dlc:point-lookout |
+| Madame Panada | House of Wares | 19 | 41% on the merchants page; the formula at 19 gives 51% | dlc:point-lookout |
+| Somah | Mothership Zeta | 100 | not given (the formula gives 100%) | dlc:mothership-zeta |
 
 _source: P4-research 2026-12-16, refs p4:7,8 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 

@@ -15,7 +15,7 @@ _source: P4-research 2026-12-16, refs p4:1,5 · capture: web_fetch · confidence
 | .308 | 3 | Sniper rifle; Reservist's rifle; Victory rifle | 0006B53C | none |
 | .32 | 1 | .32 pistol; Hunting rifle; Ol' Painless; "Law dog" (cut) | 000207F7 | none |
 | .44 round, Magnum | 2 | Scoped .44 Magnum; Blackhawk; Lincoln's repeater; "Mysterious Stranger's .44 Magnum" (named on the ammunition page; the Mysterious Stranger is a perk, not a weapon row in the weapon list) | 0002937E | none |
-| 10mm | 1 | 10mm pistol; Silenced 10mm pistol; Chinese pistol; Zhu-Rong v418 Chinese pistol; Colonel Autumn's 10mm pistol; 10mm SMG; Sydney's 10mm "Ultra" SMG | 00004241 | late-game |
+| 10mm | 1 | 10mm pistol; Silenced 10mm pistol; Chinese pistol; Zhu-Rong v418 Chinese pistol; 10mm SMG; Sydney's 10mm "Ultra" SMG | 00004241 | late-game |
 | 12 gauge shotgun shell | 2 | Combat shotgun; Sawed-off shotgun; The Terrible Shotgun; The Kneecapper; Pa's Fishing Aid (cut) | 00028EEA | progression |
 | 5.56mm | 1 | Assault rifle; Chinese assault rifle; Xuanlong assault rifle; "Wanda" (cut) | 00004240 | progression |
 | 5mm | 1 | Minigun; Eugene | 0006B53D | progression |
@@ -23,7 +23,7 @@ _source: P4-research 2026-12-16, refs p4:1,5 · capture: web_fetch · confidence
 | BBs | 1 | BB gun; Black Bart's Bane (cut) | 0002935B | none |
 | Dart | 1 | Dart gun | 0002936E | none |
 | Electron charge pack | 1 | Gatling laser; Vengeance | 0006B53E | progression |
-| Energy cell | 2 | Laser pistol; Colonel Autumn's laser pistol; Smuggler's End; Protectron's Gaze; Plasma pistol | 00020772 | late-game |
+| Energy cell | 2 | Laser pistol; Smuggler's End; Protectron's Gaze; Plasma pistol | 00020772 | late-game |
 | Flamer fuel | 1 | Flamer; Burnmaster | 00029371 | none |
 | Mesmetron power cell | 10 | Mesmetron | 0006A80D | progression |
 | Microfusion cell | 3 | Laser rifle; Wazer Wifle; Plasma rifle; A3-21's plasma rifle | 00004485 | progression |
@@ -32,6 +32,9 @@ _source: P4-research 2026-12-16, refs p4:1,5 · capture: web_fetch · confidence
 | Railway spikes | 2 | Railway rifle | 00029384 | none |
 
 _source: P4-research 2026-12-16, refs p4:5,1 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
+
+Two unique pistols fire ammunition from this table: Colonel Autumn's 10mm pistol (10mm) and Colonel Autumn's laser pistol (energy cell).
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 The Rock-It Launcher's ammunition is junk items (the weapon page says "Junk"); it has no row on the ammunition page. The Nuka-grenade, Bottlecap mine and other explosives are carried, not loaded, and have no ammunition row.
 _source: P4-research 2026-12-16, refs p4:1,5 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

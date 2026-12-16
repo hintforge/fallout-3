@@ -11,6 +11,7 @@
 ## Current status
 
 Ghoul in a white suit who holds Calvert Mansion; an ally through The Local Flavor and Walking with Spirits, and the one you choose to kill or side with in A Meeting of the Minds.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:point-lookout_
 
 ## Recruitment / Access
 
@@ -28,6 +29,7 @@ _source: P3-research 2026-12-16, refs p3:609 · capture: web_fetch · confidence
 ## Status history
 
 Ally in Quests 1 and 2; hostile if his mines are tripped in The Local Flavor (a bug note); the final choice in Quest 5 is to kill him or side with him.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:point-lookout_
 
 ## Missability
 

@@ -14,9 +14,9 @@ Items carried out of the VSS armory (opened by the Secure Access Terminal after 
 
 | Item | Where | Holder / access | Missable | tier |
 |---|---|---|---|---|
-| Gauss rifle | VSS armory (Outcast outpost) after the simulation; the simulation copy exists separately and is simulation-only | Secure Access Terminal opens the armory | Outcasts may grab unique items during Sibley's mutiny; latest safe point: before pressing the terminal, save | late-game |
+| Gauss rifle | VSS armory (Outcast outpost) after the simulation; the simulation copy exists separately and is simulation-only | Secure Access Terminal opens the armory | Outcasts may grab unique items during the mutiny; latest safe point: before pressing the terminal, save | late-game |
 | Trench knife | VSS armory | same | same | late-game |
-| Jingwei's shocksword | VSS armory | same | same | late-game |
+| Shocksword | VSS armory | same | same | late-game |
 | Chinese stealth armor | VSS armory | same | same | late-game |
 | Winterized T-51b power armor and helmet | VSS armory | taking the armor completes "You Gotta Shoot 'Em in the Head" if not yet complete or not in the log | same | late-game |
 

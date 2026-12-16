@@ -38,7 +38,7 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 | 30 | Experimental MIRV (Fat Man) | 6.11 National Guard Depot, armory bunker | On a table with Mini-Nukes | Unmarked quest Keller Family Refuge completed (wiki); armory door codes (Keller transcripts, recorded in the earlier phase) | Not stated | 18/-03 | progression |
 | 31 | Miss Launcher (missile launcher) | 8.04 Fort Independence, lower levels, weapons storage room (FAQ: small southwest room adjacent to the high galley area) | Storage room | none stated | No | -03-13 as printed | none |
 | 32 | Vengeance (Gatling laser) | 1.07 Deathclaw Sanctuary, southeast corner, in or near a blood pool beside Broadcast tower KB5 (FAQ: innermost chamber, blood grotto) | Floor | deathclaw cave | No | -22/20 | progression |
-| 34 | Colonel Autumn's laser pistol, base-game version | 9.14 Jefferson Memorial Rotunda, Take it Back! | Autumn | final quest, point of no return | No (last fight) | 13/-17 | late-game |
+| 34 | Colonel Autumn's laser pistol, base-game version | 9.14 Jefferson Memorial Rotunda, Take it Back! | Autumn | final quest, point of no return | No (last fight) | 13/-17 | story |
 | 36 | Mesmetron (unique) | 2.08 Paradise Falls | From Grouse for the quest Strictly Business, or kill Grouse | quest or hostile | Not stated | -09/16 | progression |
 | 38 | Smuggler's End (laser pistol) | 9.11 The Citadel, B-ring | Elder Lyons' safe, Very Hard lock | Very Hard lock; Lyons' quarters | No | 08/-14 | progression |
 | 39 | Wazer Wifle (laser rifle) | 4.08 Little Lamplight | Biwwy: buy it, or use the Child at Heart perk (FAQ: freeform quest Biwwy's Wazer Wifle) | Little Lamplight must be entered | Perk or purchase | -26/02 | none |
@@ -61,10 +61,10 @@ _source: P2-research 2026-12-09, refs p2:87,94,95 · capture: web_fetch · confi
 |---|---|---|---|---|---|---|---|
 | 13 | Stabhappy (combat knife) | Wiki: "the raid shack", a short distance east of Bethesda ruins (z06); FAQ: any raider mini-encounter | Raider (wiki: fixed raider; FAQ: "might be dropped") | none stated | Unclear | N/A (FAQ zone 0.21 random) | none |
 | 15 | The Tenderizer (sledgehammer) | 9.06 Anchorage Memorial, Memorial Service Entrance on the east side; utility room with a broken door, second door past the junction | Utility room | Wiki: repair the door with the door component at Repair 35 or more, or Repair 95 without it. FAQ: "Repair or use Anchorage Stash Key" | No | 10/-07 | none |
-| 18 | Colonel Autumn's 10mm pistol (10mm pistol) | Wiki: carried by Autumn during The Waters of Life; FAQ: 9.14 Jefferson Memorial Rotunda during the final attack | Autumn | Autumn lootable only in the base-game finale | Final-quest item; base game ends after Take it Back! | 13/-17 | late-game |
+| 18 | Colonel Autumn's 10mm pistol (10mm pistol) | Wiki: carried by Autumn during The Waters of Life; FAQ: 9.14 Jefferson Memorial Rotunda during the final attack | Autumn | Autumn lootable only in the base-game finale | Final-quest item; base game ends after Take it Back! | 13/-17 | story |
 | 20 | Ol' Painless (hunting rifle) | 3.03 Republic of Dave, Dave's office in the capitol building | Wiki: safe next to Dave's chair, needs Dave's special key (pickpocket Dave, quest Election Day, or dialogue in You Gotta Shoot 'Em in the Head); FAQ: "carried by Dave" | Dave's special key | Not stated | 19/27 | none |
 
-_source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Contradicted across sources -- see notes]
+_source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Contradicted across sources -- see notes]
 
 **Rows with two or more publications -- can be lost** (8 rows)
 
@@ -348,7 +348,7 @@ Unique weapons, confirmed rows (33 rows; every checked field agrees with SuperCh
 | Stabhappy (melee) | Combat knife | 10 | 30 | 4 | 15 | 17 | none | 1 | 65 | 1200 | +3 dmg, crit x4 | none |
 | The Break (melee) | Pool cue | 6 | 8.6 | 1 | 6 | 27 | none | 1 | 50 | 667 | +3 dmg, crit x1 vs x0 | none |
 | The Tenderizer (melee) | Sledgehammer | 30 | 42.9 | 1 | 15 | 38 | none | 12 | 230 | 500 | +10 dmg | none |
-| Colonel Autumn's 10mm pistol (small guns) | 10mm pistol | 13 | 78 | 1 | 13 | 17 | 10mm round / 12 | 3 | 325 | 577 | +4 dmg | late-game |
+| Colonel Autumn's 10mm pistol (small guns) | 10mm pistol | 13 | 78 | 1 | 13 | 17 | 10mm round / 12 | 3 | 325 | 577 | +4 dmg | story |
 | Zhu-Rong v418 Chinese pistol (small guns) | Chinese pistol | 4 (+2 per 5 s fire) | 20 | 2 | 4 | 17 | 10mm round / 10 | 2 | 290 | 1667 | crit x2, 4.5 att/s | none |
 | Blackhawk (small guns) | Scoped .44 Magnum | 55 | 123.8 | 2 | 45 | 32 | .44 Magnum round / 6 | 4 | 500 | 218 | +20 dmg | progression |
 | Lincoln's repeater (small guns) | Lever-action rifle (an add-on weapon row, not in the base-game list) | 50 | 37.5 | 2 | 50 | 25 | .44 Magnum round / 15 | 5 | 500 | 400 | none (the base weapon is not a base-game row) | progression |
@@ -379,10 +379,10 @@ Unique weapons, sources disagree (5 rows): Butch's Toothpick weighs 5 on the wik
 | Butch's Toothpick (melee) | Switchblade | 10 | 30 | 2.5 | 13 | 18 | none | 5 (1 on SuperCheats) | 50 | 300 | +5 dmg | progression |
 | Repellent stick (melee) | none (unique base) | 5 (1 on SuperCheats) | 11.5 | 0 | 0 | 40 | none | 3 | 120 | 2000 | page damage 5 | none |
 | Vampire's Edge (melee) | Chinese officer's sword | 15 | 34.6 | 3 | 20 | 28 | none | 1 | 100 (400 on SuperCheats) | 1000 | +5 dmg, crit x3, wt 1 vs 3 | progression |
-| Colonel Autumn's laser pistol, base-game row (energy) | Laser pistol | 10 | 120 | 0.08 | 22 | 17 | SEC / 30 | 2 | 420 | 1250 | 12 att/s, low per-hit | late-game |
+| Colonel Autumn's laser pistol, base-game row (energy) | Laser pistol | 10 | 120 | 0.08 | 22 | 17 | SEC / 30 | 2 | 420 | 1250 | 12 att/s, low per-hit | story |
 | Firelance (energy) | Alien blaster | 80 (+2 per 5 s) | 242 | 100 | 80 | 20 | Alien power cell / 10 | 2 | 750 | 63 | burn, -20 dmg | none |
 
-_source: P4-research 2026-12-16, refs p4:1,6,17 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Contradicted across sources -- see notes]
+_source: P4-research 2026-12-16, refs p4:1,6,17 · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Contradicted across sources -- see notes]
 
 Slasher knife (melee, variant of Knife; a Tranquility Lane item): Dmg 50, DPS 115.4, crit x0, crit dmg 0, AP 0, weight 1, value 50, durability 400; 0 AP. One publication.
 _source: P4-research 2026-12-16, refs p4:1,6 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
@@ -422,12 +422,12 @@ Broken Steel weapon on that list: Callahan's Magnum.
 _source: P4-research 2026-12-16, refs p4:1,11 and p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
 Also on that list: the Electro-Suppressor and the trench knife schematic (add-on items; which add-on not found: the P3 Mothership Zeta add-on page lists the Electro-Suppressor but a P3 Broken Steel row lists it too, and no page placed the schematic).
-_source: P4-research 2026-12-16, refs p4:1,11 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
+_source: P4-research 2026-12-16, refs p4:1,11 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel,dlc:mothership-zeta,dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
 
 The unique-weapon page places these in add-ons: The Pitt (Man Opener, The Mauler, Metal Blaster, Wild Bill's Sidearm, Perforator, Steel knuckles).
 _source: P4-research 2026-12-16, refs p4:6 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:the-pitt_ [Single source -- verify · class:community-wiki]
 
-Operation: Anchorage (Jingwei's shocksword, Trench knife, Gauss rifle).
+Operation: Anchorage (shocksword, Trench knife, Gauss rifle).
 _source: P4-research 2026-12-16, refs p4:6 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
 
 Point Lookout (Ritual knife, The Dismemberer, Backwater rifle, Microwave emitter, Fertilizer shovel).

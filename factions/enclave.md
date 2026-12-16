@@ -4,13 +4,14 @@
 **class:** factions
 **entity-status:** unspecified
 **entity-hidden:** yes
-**first-encounter-zone:** Raven Rock / Jefferson Memorial (Vertibirds)
+**first-encounter-zone:** main quest (late; Vertibirds)
 **status:** research-integrated
 **last_reconciled:** 2026-12-16
 
 ## Current status
 
 Hostile remnant government; its identity is revealed in The Waters of Life. Disposition toward the player: hostile.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Summary
 

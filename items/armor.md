@@ -48,7 +48,7 @@ _source: P2-research 2026-12-09, refs p2:81,85,94,115 · capture: web_fetch · c
 | 36 | Ranger battle helmet (00034105) | Reilly's Rangers Compound: possible reward of the quest Reilly's Rangers (the FAQ lists the armor only, Ranger battle armor 00023030, and its Limit is 5) | 18.05; N/A | Quest outcome | progression |
 | 37 | Ghoul mask (0001DC1C) | Tenpenny Tower: possible reward of the Tenpenny Tower quest | 7.14; -16 / -17 | Quest outcome | progression |
 | 38 | Lucky shades (000CB54B) | Lucky's Grocer: inside the store | 7.R; -18 / -20 | Not stated | none |
-| 39 | Colonel Autumn's uniform (0005157E) | Jefferson Memorial rotunda, during the final attack of Take it Back! (on Colonel Autumn) | 9.14; 13 / -17 | Tied to the last main-quest scene | late-game |
+| 39 | Colonel Autumn's uniform (0005157E) | Jefferson Memorial rotunda, during the final attack of Take it Back! (on Colonel Autumn) | 9.14; 13 / -17 | Tied to the last main-quest scene | story |
 | 41 | Pint-Sized Slasher mask (sim-only version 000340FC) | Tranquility Lane simulation (Vault 112), carried by the character in the Pint-Sized Slasher sim; the sim-only item row is highlighted; its container-level location was not read | Vault 112 (not on the surface map); `[coordinates unknown]` | Sim-bound | story |
 
 _source: P2-research 2026-12-09, refs p2:77,94,106,108,114 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
@@ -244,7 +244,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 | Brahmin-skin outfit | 2 | 2 | 100 | +1 AGL, +1 END | 6 | infinity | 00018DE5 | none |
 | Brotherhood scribe robe | 2 | 2 | 100 | none | 6 | infinity | 000854CF | progression |
 | Chinese jumpsuit | 6 | 2 | 100 | +5 Small Guns | 10 | infinity | 000340D2 | none |
-| Colonel Autumn's uniform | 10 | 3 | 100 | +5 Energy Weapons, +5 Small Guns | 12 | 2 | 0005157E | late-game |
+| Colonel Autumn's uniform | 10 | 3 | 100 | +5 Energy Weapons, +5 Small Guns | 12 | 2 | 0005157E | story |
 | Dirty Chinese jumpsuit | 5 | 2 | 50 | +5 Small Guns | 6 | 22+ | 000340D3 / 000CB603 | none |
 | Dirty pre-War businesswear | 2 | 2 | 100 | +5 Speech | 8 | infinity | 0005C682 | none |
 | Dirty pre-War casualwear | 3 | 2 | 100 | +1 AGL | 6 | infinity | 000340CF | none |
@@ -349,7 +349,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 | Eulogy Jones' hat | 1 | 1 | 15 | +1 CHR | 6 | 1 | 00034126 | none |
 | Eyebot helmet | 2 | 3 | 25 | none | 20 | infinity | 0004E6A0 | none |
 | Gray head wrap | 1 | 0 | 10 (immune) | none | 0 | infinity | 00074336 | none |
-| Hat of the People | 1 | 1 | 20 | +5 Small Guns | 30 | 1 | 000CB604 | none |
+| Hat of the People | 1 | 1 | 20 | +5 Small Guns | 30 | 1 | 000CB604 | dlc:the-pitt |
 | Kid's baseball cap | 1 | 1 | 150 | +5 Melee Weapons | 40 | 4 | 000340C1 | none |
 | Kid's party hat | 1 | 1 | 10 | none | 5 | 1 | 00028FF8 | none |
 | Lincoln's hat | 1 | 1 | 50 | +1 INT, +5 Speech | 40 | 1 | 0004445B | none |
@@ -429,7 +429,7 @@ Mothership Zeta armor, clothing and headwear on that page: Samurai armor, Samura
 _source: P4-research 2026-12-16, refs p4:2 and p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
 Also on that page: Gen. Chase's overcoat (NPC-only), General Chase's overcoat, Enclave Hellfire helmet, Chinese general hat and Police hat (add-on items; which add-on not found: the Operation: Anchorage and Mothership Zeta pages both list the overcoat, the Broken Steel and Point Lookout pages both list the Police hat, and no page placed the Hellfire helmet or the Chinese general hat).
-_source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
+_source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage,dlc:mothership-zeta,dlc:broken-steel,dlc:point-lookout_ [Single source -- verify · class:community-wiki]
 
 The page's cut-content list (29 rows, not researched, not in the game): Vault 87 and Vault 92 jumpsuits, Sim regen armor, Shellshocked combat armor, Army power armor, Enclave Shocktrooper armor, Hand-me-down raider armor, Highway scar armor, Sharp-dressed raider's armor, Apocalypse gladiator armor, Commando armor, Composite recon armor, Defender armor, Outcast recon armor, Road rascal leather armor, "Robo-Thor" armor, All-purpose science suit, Sleepwear, Explorer's gear, Wastelander's gear, "Robo-Thor" helmet, Enclave shocktrooper helmet, Apocalypse gladiator helmet, The Devil's Pigtails, Makeshift gas mask, Composite recon helmet, Shellshocked combat helmet, Lab goggles, The Peepers.
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

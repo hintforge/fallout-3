@@ -29,7 +29,7 @@ _source: P1-research 2026-12-09, refs 209 · capture: derived · confidence: low
 
 ## Where it matters
 
-Science checks named in the main quest line and quests: 50 for the Wasteland Survival Guide mainframe and Big Trouble in Big Town robots, 60 for Dr. Lesko in Those! and to bypass the Speech check against President Eden in The American Dream, 75 for a slave collar.
+Science checks named in the main quest line and quests: 50 for the Wasteland Survival Guide mainframe and Big Trouble in Big Town robots, 60 for Dr. Lesko in Those!, 75 for a slave collar.
 _source: P1-research 2026-12-09, refs 209 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
 ## Sources

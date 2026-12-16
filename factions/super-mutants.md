@@ -10,7 +10,10 @@
 
 ## Current status
 
-A hostile enemy faction (filed here as a faction because the guide treats them as a group the player has a relationship with; their combat notes remain generic-mob content in `mechanics.md`). Only Fawkes and Uncle Leo are non-hostile.
+A hostile enemy faction (filed here as a faction because the guide treats them as a group the player has a relationship with; their combat notes remain generic-mob content in `mechanics.md`).
+
+Only Fawkes and Uncle Leo are non-hostile.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Summary
 

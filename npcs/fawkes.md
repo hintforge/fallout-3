@@ -11,6 +11,7 @@
 ## Current status
 
 A captive super mutant who becomes a companion at good karma (his identity is a reveal of Finding the Garden of Eden).
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Recruitment / Access
 
@@ -28,6 +29,7 @@ _source: P1-research 2026-12-09, refs 103,302 · capture: web_fetch · confidenc
 ## Missability
 
 Joining needs high enough karma at the Raven Rock exit meeting; the latest safe point is before leaving Vault 87 with the G.E.C.K.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## See also
 

@@ -11,6 +11,7 @@
 ## Current status
 
 Simulated Chinese (PLA) commander and the last fight of Operation: Anchorage; a simulation character, not a person in the 2277 wasteland. His name is a plot reveal of the add-on, hence hidden.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:operation-anchorage_
 
 ## Summary
 

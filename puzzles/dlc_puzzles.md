@@ -88,10 +88,10 @@ _source: P3-research 2026-12-16, refs p3:9 · capture: web_fetch · confidence: 
 Lvl 3: circuit boxes Science 71 or climb to the runoff pipe.
 _source: P3-research 2026-12-16, refs p3:9 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 3 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:editorial-en]
 
-Final choice. Lvl 1: Desmond is essential until he orders it; Lvl 2: shoot the brain's tank to side with Desmond;
+Final choice. Lvl 1: Desmond is essential until he orders it; Lvl 2: the choice is made in the last room;
 _source: P3-research 2026-12-16, refs p3:609 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 2 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
 
-Lvl 3: shoot or grenade Desmond to side with Calvert.
+Lvl 3: shoot the brain's tank to side with Desmond, or shoot or grenade Desmond to side with Calvert.
 _source: P3-research 2026-12-16, refs p3:609 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
 
 ## Mothership Zeta

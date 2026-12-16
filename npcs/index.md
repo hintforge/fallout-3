@@ -15,41 +15,50 @@ The reader consults this file when the player asks roster-shaped questions ("who
 | entity-id | display name | entity-status | status | first-encounter zone | missable |
 |---|---|---|---|---|---|
 | [`amata`](amata.md) | Amata | friendly | research-integrated | vault_101 | no |
-| [`betty`](betty.md) | Betty | hostile | research-integrated | Vault 112 (Tranquility Lane) | no |
 | [`butch-deloria`](butch-deloria.md) | Butch DeLoria | convertible | research-integrated | vault_101 | no |
 | [`charon`](charon.md) | Charon | party | research-integrated | The Ninth Circle, Underworld | no |
-| [`clover`](clover.md) | Clover | party | research-integrated | Paradise Falls | yes (karma) |
-| [`colonel-autumn`](colonel-autumn.md) | Colonel Autumn | hostile | research-integrated | Jefferson Memorial / Vault 87 ambush | no |
+| [`colonel-autumn`](colonel-autumn.md) | Colonel Autumn | hostile | research-integrated | main quest (late) | no |
 | [`dogmeat`](dogmeat.md) | Dogmeat | party | research-integrated | near Vault 101 | no |
-| [`fawkes`](fawkes.md) | Fawkes | party | research-integrated | Vault 87 | yes (karma, before leaving Vault 87) |
 | [`harold`](harold.md) | Harold | friendly | research-integrated | Oasis | no |
 | [`james`](james.md) | James (Dad) | friendly | research-integrated | vault_101 | no |
-| [`jericho`](jericho.md) | Jericho | party | research-integrated | Megaton (Moriarty's Saloon) | yes (karma) |
 | [`lucas-simms`](lucas-simms.md) | Lucas Simms | friendly | research-integrated | Megaton | yes (Megaton detonation) |
 | [`madison-li`](madison-li.md) | Dr. Madison Li | friendly | research-integrated | Rivet City science lab | no |
 | [`moira-brown`](moira-brown.md) | Moira Brown | friendly | research-integrated | Megaton (Craterside Supply) | yes (Megaton detonation) |
 | [`overseer`](overseer.md) | The Overseer | hostile | research-integrated | vault_101 | no |
 | [`owyn-lyons`](owyn-lyons.md) | Elder Owyn Lyons | friendly | research-integrated | the Citadel | no |
-| [`president-eden`](president-eden.md) | President John Henry Eden | hostile | research-integrated | Raven Rock | no |
 | [`sarah-lyons`](sarah-lyons.md) | Sarah Lyons (Sentinel Lyons) | friendly | research-integrated | the Citadel | no |
 | [`sergeant-rl-3`](sergeant-rl-3.md) | Sergeant RL-3 | party | research-integrated | Canterbury Commons | no |
-| [`stanislaus-braun`](stanislaus-braun.md) | Dr. Stanislaus Braun | hostile | research-integrated | Vault 112 | no |
 | [`star-paladin-cross`](star-paladin-cross.md) | Star Paladin Cross | party | research-integrated | the Citadel | yes (before Take it Back!) |
 | [`three-dog`](three-dog.md) | Three Dog | friendly | research-integrated | GNR building | no |
 | [`ashur`](ashur.md) | Ashur (The Pitt) | convertible | research-integrated | The Pitt (Uptown and Haven) | yes (the side taken in Free Labor) |
 | [`defender-morrill`](defender-morrill.md) | Defender Morrill (Operation: Anchorage) | friendly | research-integrated | Bailey's Crossroads | no |
 | [`desmond-lockheart`](desmond-lockheart.md) | Desmond Lockheart (Point Lookout) | convertible | research-integrated | Calvert Mansion | yes (the final choice) |
 | [`general-chase`](general-chase.md) | General Chase (Operation: Anchorage) | friendly | research-integrated | the simulation, army field headquarters | no |
-| [`general-jingwei`](general-jingwei.md) | General Jingwei (Operation: Anchorage; hidden) | hostile | research-integrated | the simulation, refinery | no |
 | [`midea`](midea.md) | Midea (The Pitt) | friendly | research-integrated | The Pitt, Downtown | no |
-| [`professor-calvert`](professor-calvert.md) | Professor Calvert (Point Lookout; hidden) | hostile | research-integrated | the lab under the lighthouse | yes (the final choice) |
 | [`protector-mcgraw`](protector-mcgraw.md) | Protector McGraw (Operation: Anchorage) | friendly | research-integrated | the Outcast outpost | no |
 | [`sally`](sally.md) | Sally (Mothership Zeta) | friendly | research-integrated | Zeta holding cells | no |
 | [`sergeant-montgomery`](sergeant-montgomery.md) | Sergeant Montgomery (Operation: Anchorage) | party | research-integrated | the simulation, cave outpost | no |
-| [`sibley`](sibley.md) | Sibley (Operation: Anchorage; hidden) | friendly | research-integrated | the Outcast outpost elevator | yes (the mutiny) |
 | [`somah`](somah.md) | Somah (Mothership Zeta) | friendly | research-integrated | Zeta holding cells | yes (do not kill her in the brawl) |
 | [`sydney`](sydney.md) | Sydney (Stealing Independence companion; Point Lookout) | party | research-integrated | National Archives | yes (Sacred bog) |
 | [`wernher`](wernher.md) | Wernher (The Pitt) | convertible | research-integrated | The Pitt (radio tower) | yes (the side taken in Free Labor) |
+
+## Characters whose names are hidden
+
+Their names are plot reveals, so they sit apart from the roster above and show only at the story dial (or the add-on's own flag).
+
+| entity-id | display name | entity-status | status | first-encounter zone | missable | tier |
+|---|---|---|---|---|---|---|
+| [`betty`](betty.md) | Betty | hostile | research-integrated | Vault 112 (Tranquility Lane) | no | story |
+| [`clover`](clover.md) | Clover | party | research-integrated | Paradise Falls | yes (karma) | story |
+| [`fawkes`](fawkes.md) | Fawkes | party | research-integrated | Vault 87 | yes (karma, before leaving Vault 87) | story |
+| [`general-jingwei`](general-jingwei.md) | General Jingwei (Operation: Anchorage; hidden) | hostile | research-integrated | the simulation, refinery | no | dlc:operation-anchorage |
+| [`jericho`](jericho.md) | Jericho | party | research-integrated | Megaton (Moriarty's Saloon) | yes (karma) | story |
+| [`president-eden`](president-eden.md) | President John Henry Eden | hostile | research-integrated | Raven Rock | no | story |
+| [`professor-calvert`](professor-calvert.md) | Professor Calvert (Point Lookout; hidden) | hostile | research-integrated | the lab under the lighthouse | yes (the final choice) | dlc:point-lookout |
+| [`sibley`](sibley.md) | Sibley (Operation: Anchorage; hidden) | friendly | research-integrated | the Outcast outpost elevator | yes (the mutiny) | dlc:operation-anchorage |
+| [`stanislaus-braun`](stanislaus-braun.md) | Dr. Stanislaus Braun | hostile | research-integrated | Vault 112 | no | story |
+
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Named NPCs without a per-entity file yet
 

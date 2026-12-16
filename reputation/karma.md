@@ -18,7 +18,7 @@ A mechanical meter from -1000 to +1000 in five levels (Very Good, Good, Neutral,
 > **Cross-system dependency** -- see `dependencies.md` DEP-002.
 > **Cross-system dependency** -- see `dependencies.md` DEP-005.
 
-Titles change with player level (achievement titles at levels 8, 14, 20); neutral karma enables Impartial Mediation, Sergeant RL-3 and Butch; good karma attracts Talon Company and unlocks Fawkes and Cross; evil karma attracts Regulators and unlocks Clover and Jericho. Full tables of gains and losses and the contested kill rule are in `mechanics.md` (Karma).
+Titles change with player level (achievement titles at levels 8, 14, 20); neutral karma enables Impartial Mediation, Sergeant RL-3 and Butch; good karma attracts Talon Company and unlocks Cross; evil karma attracts Regulators and unlocks Clover and Jericho. Full tables of gains and losses and the contested kill rule are in `mechanics.md` (Karma).
 _source: P1-research 2026-12-09, refs 101,203,218 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: karma · entity-status: unspecified_ [Single source -- verify · class:community-wiki]
 
 ## Missability

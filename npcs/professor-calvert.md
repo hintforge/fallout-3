@@ -11,6 +11,7 @@
 ## Current status
 
 A brain in a jar in the lab under the Point Lookout lighthouse; the final enemy or ally of A Meeting of the Minds. His existence is a plot reveal of the add-on, hence hidden.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:point-lookout_
 
 ## Summary
 

@@ -17,7 +17,7 @@ _source: P2-research 2026-12-09, refs p2:94,135 · capture: web_fetch · confide
 
 ## Entry and exit edges
 
-Edges: (Rivet City, Jefferson Memorial) story-gate (earlier phase); (Jefferson Memorial, Taft Tunnel/Citadel) one-way, PONR chapter-bound (earlier phase); (Citadel, Jefferson Memorial) one-way, PONR permanent (final quest, Take it Back!) (earlier phase); (Farragut West, Tenleytown/Friendship Station, Chevy Chase North) hub-spoke; (Anacostia Crossing, Anacostia Crossing Station, Seward Square Southeast / Museum Station); (Irradiated Metro, L'Enfant South); (Tepid Sewers, Georgetown West).
+Edges: (Rivet City, Jefferson Memorial) story-gate (earlier phase); (Jefferson Memorial, Taft Tunnel/Citadel) one-way, PONR chapter-bound (earlier phase); (Citadel, Jefferson Memorial) one-way, PONR permanent (earlier phase); (Farragut West, Tenleytown/Friendship Station, Chevy Chase North) hub-spoke; (Anacostia Crossing, Anacostia Crossing Station, Seward Square Southeast / Museum Station); (Irradiated Metro, L'Enfant South); (Tepid Sewers, Georgetown West).
 _source: P2-research 2026-12-09, refs p2:149 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Single source -- verify · class:editorial-en]
 
 ## Sequential gates

@@ -13,6 +13,7 @@
 > **Cross-system dependency** -- see `dependencies.md` DEP-022.
 
 Escaped slave whose radio signal starts The Pitt; in Free Labor he is either killed or driven out (siding with Ashur) or helped to take over the Pitt (siding with Wernher).
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:the-pitt_
 
 ## Recruitment / Access
 
@@ -33,6 +34,7 @@ _source: P3-research 2026-12-16, refs p3:210 · capture: web_fetch · confidence
 ## Status history
 
 Ally who sends you in (Quest 1); then, by your choice in Free Labor, driven out or killed (Ending A), helped to power (Ending B) or protected from Ashur by returning the baby (Ending C).
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:the-pitt_
 
 ## Missability
 

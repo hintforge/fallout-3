@@ -11,6 +11,7 @@
 ## Current status
 
 The player's father; a Project Purity scientist. Found in Tranquility Lane (as the dog "Doc") and The Waters of Life.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Summary
 

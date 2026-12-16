@@ -13,6 +13,7 @@
 > **Cross-system dependency** -- see `dependencies.md` DEP-022.
 
 Raider leader of The Pitt; an ally if you side with him in Free Labor, an enemy if you side with Wernher.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:the-pitt_
 
 ## Quests
 
@@ -37,6 +38,7 @@ Ashur's power armor and the underground key depend on the side taken; see `secti
 ## Status history
 
 Ally of Ashur's side in Free Labor (Endings A and C) or killed or driven out (Ending B).
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:the-pitt_
 
 ## See also
 

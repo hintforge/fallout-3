@@ -14,7 +14,7 @@ Friendly faction led by Elder Owyn Lyons. Keep separate from the Brotherhood Out
 
 ## Summary
 
-Holds the Citadel (the Pentagon), Arlington Library, a squad posted at the GNR plaza, the Washington Monument and (after Take it Back!) the Jefferson Memorial. A Brotherhood squad escorts the player to the GNR plaza.
+Holds the Citadel (the Pentagon), Arlington Library, a squad posted at the GNR plaza and the Washington Monument. A Brotherhood squad escorts the player to the GNR plaza.
 _source: P1-research 2026-12-09, refs 105,106,125 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · entity: brotherhood-of-steel · entity-status: unspecified_ [Confirmed: 2 sources, 2 languages] [translated from: German]
 
 ## See also

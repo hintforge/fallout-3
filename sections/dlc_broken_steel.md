@@ -15,10 +15,10 @@ _source: P3-research 2026-12-16, refs p3:405 · capture: web_fetch · confidence
 DLC-only places are the Rockland car tunnel, the Satellite relay station, Olney Powerworks, the Presidential metro and Adams Air Force Base with its Mobile base crawler.
 _source: P3-research 2026-12-16, refs p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-Shared names: "Old Olney" is a base-game district and the sewers and Old Olney underground below it are used here; "Presidential metro" is reached from base-game White House Plaza;
+Shared names: "Old Olney" is a base-game district and the sewers and Old Olney underground below it are used here; "Presidential metro" is reached from base-game White House Plaza.
 _source: P3-research 2026-12-16, refs p3:406,409 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-the Tesla cannon, Tri-beam laser rifle, Mark VII and VIII turrets are Broken Steel items. Items sorted by container levels are in `items/dlc_unique_gear.md`.
+The Tesla cannon, Tri-beam laser rifle, Mark VII and VIII turrets are Broken Steel items. Items sorted by container levels are in `items/dlc_unique_gear.md`.
 _source: P3-research 2026-12-16, refs p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
 ## Quest 1: Death From Above

@@ -6,7 +6,7 @@
 
 **Type:** polygon (open-world region)
 **Linear?:** no (open region; an order is given only where a Sequential gates entry says so)
-**Chapter:** Finding the Garden of Eden; The American Dream (Raven Rock); side content (Fort Constantine)
+**Chapter:** main quest (late); side content (Fort Constantine)
 
 Edges named here are place-to-place pairs. The cross-zone graph and the main-quest edges are in `architecture.md`; edges first written at P2 are in its second edge table. Locks and keys for this zone are rows of the Locks and Keys tables in `architecture.md` (row numbers are listed at the bottom of this file).
 
@@ -17,7 +17,7 @@ _source: P2-research 2026-12-09, refs p2:94,127 · capture: web_fetch · confide
 
 ## Entry and exit edges
 
-Entry/exit edges: (Raven Rock, Citadel) one-way, story-gate, PONR chapter-bound (Raven Rock is visited once, in The American Dream; Energy Weapons bobblehead is lost if you leave the control-room route) (earlier phase for the edge); (Vault 87, Raven Rock) one-way, story-gate (earlier phase). (Fort Constantine CO Quarters cellar, Launch Control Bunker) story-gate, key (Ted Strayer's); (Launch Control Bunker, Bomb Storage) story-gate, key (Dukov's); (Bomb Storage, T-51b chamber) story-gate, key (Dave's). All other places: wasteland, hub-spoke from fast-travel markers.
+Entry/exit edges: (Fort Constantine CO Quarters cellar, Launch Control Bunker) story-gate, key (Ted Strayer's); (Launch Control Bunker, Bomb Storage) story-gate, key (Dukov's); (Bomb Storage, T-51b chamber) story-gate, key (Dave's). All other places: wasteland, hub-spoke from fast-travel markers.
 _source: P2-research 2026-12-09, refs p2:78,94,101,127 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Confirmed: 3 sources, 1 language]
 
 ## Sequential gates
@@ -30,7 +30,7 @@ _source: P2-research 2026-12-09, refs p2:127,156 · capture: web_fetch · confid
 
 ## Optional branches, confusions and soft-lock warnings
 
-Optional / confusions: Raven Rock can optionally be "destroyed by using a speech skill or science" (StrategyWiki); Fort Constantine's first-floor loot (Grognak the Barbarian in a Hard-locked storage room east side of the personnel offices) is optional. Soft-lock: Mister Crowley can get stuck in bomb storage and Lockpick 100 is required for the door. WKML's cistern south of the main building holds the Explosives bobblehead (5.1).
+Optional / confusions: Fort Constantine's first-floor loot (Grognak the Barbarian in a Hard-locked storage room east side of the personnel offices) is optional. Soft-lock: Mister Crowley can get stuck in bomb storage and Lockpick 100 is required for the door. WKML's cistern south of the main building holds the Explosives bobblehead (5.1).
 _source: P2-research 2026-12-09, refs p2:76,77,127 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
 ## Map data: printed coordinates
@@ -62,9 +62,9 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 
 | Id | Place | Lat/Lon | GP | Fast-travel unlock; special | tier |
 |---|---|---|---|---|---|
-| 1.01 | Raven Rock | -28/28 | 1 | discovered once in The American Dream; cannot re-enter (earlier phase) | late-game |
+| 1.01 | Raven Rock | -28/28 | 1 | discovered once in The American Dream; cannot re-enter (earlier phase) | story |
 
-_source: P2-research 2026-12-09, refs p2:94,101 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Confirmed: 2 sources, 1 language]
+_source: P2-research 2026-12-09, refs p2:94,101 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes_ [Confirmed: 2 sources, 1 language]
 
 ## Rest, saving and fast travel
 
@@ -74,7 +74,7 @@ Saving works anywhere (no save rooms); the general rules are in `architecture.md
 
 | Zone | Rest/bed places read | Fast-travel notes | Gaps | tier |
 |---|---|---|---|---|
-| z01 | Mason Dixon Salvage, Mount Mabel Campground, Silver Lining Drive-In | normal; Raven Rock not re-enterable | other beds | late-game |
+| z01 | Mason Dixon Salvage, Mount Mabel Campground, Silver Lining Drive-In | normal | other beds | late-game |
 
 _source: P2-research 2026-12-09, refs p2:127 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Single source -- verify · class:community-wiki]
 

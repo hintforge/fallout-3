@@ -11,6 +11,7 @@
 ## Current status
 
 The Vault 112 overseer who runs the Tranquility Lane simulation; his identity is a twist of the quest.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Summary
 

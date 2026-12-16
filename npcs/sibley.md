@@ -11,10 +11,12 @@
 ## Current status
 
 Outcast who leads you from the elevator to Protector McGraw; he turns hostile in the mutiny after the simulation. His name is a plot reveal of the add-on, hence hidden.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:operation-anchorage_
 
 ## Status history
 
 Friendly at the outpost; leads a mutiny when the armory opens (Quest 4); the mutiny is decided by you.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:operation-anchorage_
 
 ## Summary
 

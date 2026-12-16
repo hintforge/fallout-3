@@ -4,13 +4,14 @@
 **class:** npcs
 **entity-status:** hostile
 **entity-hidden:** yes
-**first-encounter-zone:** Raven Rock
+**first-encounter-zone:** main quest (late)
 **status:** research-integrated
 **last_reconciled:** 2026-12-09
 
 ## Current status
 
 The Enclave's president, a ZAX computer; also written John Henry Eden. Heard on the radio earlier.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Summary
 

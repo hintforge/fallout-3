@@ -10,7 +10,7 @@
 
 ## Current status
 
-Brotherhood Sentinel and daughter of Elder Owyn Lyons; a temporary companion during Take it Back!. Also written "Sentinel Lyons".
+Brotherhood Sentinel and daughter of Elder Owyn Lyons. Also written "Sentinel Lyons".
 
 ## Summary
 

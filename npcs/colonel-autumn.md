@@ -4,13 +4,14 @@
 **class:** npcs
 **entity-status:** hostile
 **entity-hidden:** no
-**first-encounter-zone:** Jefferson Memorial / Vault 87 ambush
+**first-encounter-zone:** main quest (late)
 **status:** research-integrated
 **last_reconciled:** 2026-12-15
 
 ## Current status
 
 Enclave commander and the main antagonist; not to be confused with President John Henry Eden (a computer).
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Summary
 
@@ -20,6 +21,7 @@ _source: P1-research 2026-12-09, refs 108,109,111,113,302,329 · capture: web_fe
 ## Missability
 
 His quarters on Raven Rock level 2 hold the Energy Weapons bobblehead (lost on leaving the level; see `items/collectibles.md`).
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## See also
 

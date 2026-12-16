@@ -149,12 +149,12 @@ _source: P1-research 2026-12-09, refs 117,123 · capture: web_fetch · confidenc
 > **Cross-system dependency** -- see `dependencies.md` SEQ-010.
 > **Cross-system dependency** -- see `dependencies.md` PON-004.
 
-Context: Vault 87 holds a G.E.C.K.; Fawkes, a captive super mutant, can retrieve it. Both entrances lead to the Reactor Chamber, then the Living Quarters, then the Test Labs.
-_source: P1-research 2026-12-09, refs 111 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: fawkes · entity-status: party_ [Single source -- verify · class:community-wiki]
+Context: Vault 87 holds a G.E.C.K.; a way to retrieve it without radiation exists. Both entrances lead to the Reactor Chamber, then the Living Quarters, then the Test Labs.
+_source: P1-research 2026-12-09, refs 111 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 > see npcs/fawkes.md for full summary
 
 To free Fawkes use the fire-control console or the maintenance terminal in the back wing; Fawkes retrieves the G.E.C.K. from the irradiated chamber. Without him the player needs radiation protection or the radiation suit. Science 50-75 hacks the isolation-room terminals.
-_source: P1-research 2026-12-09, refs 111,125 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 3 · category: mainline · spoiler: progression · entity: fawkes · entity-status: party_ [Confirmed: 2 sources, 2 languages] [translated from: German]
+_source: P1-research 2026-12-09, refs 111,125 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: fawkes · entity-status: party_ [Confirmed: 2 sources, 2 languages] [translated from: German]
 > see npcs/fawkes.md for full summary
 
 The super mutants' origin in this Vault (kidnapped humans infected here) is the reveal of this quest.
@@ -176,7 +176,7 @@ _source: P1-research 2026-12-09, refs 113 · capture: web_fetch · confidence: m
 > see npcs/colonel-autumn.md for full summary
 
 Your inventory is stored in a cell locker (except the G.E.C.K.). The Energy Weapons bobblehead is in Colonel Autumn's quarters on level 2 and is lost after leaving the level.
-_source: P1-research 2026-12-09, refs 113,118,123 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · missable: yes_ [Confirmed: 2 sources, 1 language]
+_source: P1-research 2026-12-09, refs 113,118,123 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Confirmed: 2 sources, 1 language]
 
 Confronting Eden: Speech 100 plus 10 Charisma (90% chance), Science 60, or the ZAX self-destruct that destroys the base; leaving him intact keeps the base alive. The player receives a vial of modified FEV regardless; handing it to Elder Lyons gives karma.
 _source: P1-research 2026-12-09, refs 113,209 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: president-eden · entity-status: hostile_ [Single source -- verify · class:community-wiki]

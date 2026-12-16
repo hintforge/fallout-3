@@ -28,7 +28,7 @@ _source: P1-research 2026-12-09, refs 307,308,309,326,327 · capture: web_fetch 
 
 Per-source differences: "Those!" is in the base list on TrueAchievements, StrategyWiki and GameRevolution (a search snippet placing it under Operation: Anchorage is not borne out). Trigger statements for quest achievements come from the TrueAchievements walkthrough and the PlayStation trophy guide, not from the quest articles; branch-by-branch detail (karma thresholds) lives in the quest and karma topics. Counter achievements (#38, #40-#43) are resolved at tip grade only.
 
-Global rule: on the base game, every achievement not yet earned can no longer be earned after the Take it Back! point of no return unless Broken Steel is installed (see "Take it Back!").
+Global rule: the base game has a point of no return near the end of the main quest; achievements not earned by then are lost unless Broken Steel is installed (see the "Take it Back!" entry).
 
 ## Progression
 
@@ -290,7 +290,7 @@ Global rule: on the base game, every achievement not yet earned can no longer be
 - **achievement-hidden:** unknown
 - **trigger_type:** progression · **genre:** mission
 - **trigger:** re-enter Vault 101 after the Vault 101 distress signal; Gomez, Amata, the Overseer (speech check); exit for the last time
-- **missable:** scenario-locked (after The Waters of Life, before Take it Back!) · **ponr-window:** the quest seals Vault 101 for good · **prereqs:** The Waters of Life done
+- **missable:** scenario-locked (late in the main quest) · **ponr-window:** the quest seals Vault 101 for good · **prereqs:** an earlier main-quest stage done
 - **vector-binding:** `sections/missables.md` M1, M3
 - **source:** P1-research 2026-12-09, refs 306,326
 - **capture-method:** web_fetch · **confidence:** high · **enemy-tier:** 1 · **puzzle-tier:** 1 · **spoiler:** progression · [Confirmed: 2 sources, 1 language]
@@ -665,7 +665,7 @@ _source: P3-research 2026-12-16, refs p3:402,404 · capture: web_fetch · confid
 - **achievement-hidden:** unknown
 - **trigger_type:** collection
 - **trigger:** find all 20 bobbleheads
-- **missable:** yes (four missable: Strength, Energy Weapons, Medicine, Repair) · **ponr-window:** Strength before the Megaton bomb is detonated; Energy Weapons before leaving the Raven Rock control-room route; Medicine during Trouble on the Homefront; Repair at the first attempt on the door · **prereqs:** none
+- **missable:** yes (four missable: Strength, Energy Weapons, Medicine, Repair) · **ponr-window:** Strength before the Megaton bomb is detonated; Energy Weapons during a late main-quest escape (see `sections/missables.md`); Medicine during Trouble on the Homefront; Repair at the first attempt on the door · **prereqs:** none
 - **vector-binding:** `items/collectibles.md`
 - **source:** P1-research 2026-12-09, refs 300,306,308,309
 - **capture-method:** web_fetch · **confidence:** high · **enemy-tier:** 2 · **puzzle-tier:** 2 · **spoiler:** late-game · [Confirmed: 4 sources, 1 language]

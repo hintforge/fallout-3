@@ -11,6 +11,7 @@
 ## Current status
 
 The child avatar who gives the simulation's tasks; she kills the player if attacked.
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
 
 ## Summary
 

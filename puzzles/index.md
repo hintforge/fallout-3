@@ -11,5 +11,5 @@ Keyword to file mapping for puzzle-class questions, plus visual identification (
 | lock, lockpick, bobby pin, force lock, Infiltrator | [`lockpicking.md`](lockpicking.md) | research-integrated |
 | Oasis, Harold, Birch, Laurel, tree heart | [`oasis_harold.md`](oasis_harold.md) | research-integrated |
 | Tranquility Lane, Vault 112, Betty, simulation, fail-safe | [`tranquility_lane.md`](tranquility_lane.md) | research-integrated |
-| intel suitcase, pulse field, Jingwei, steel ingots, Hole, Mex's gate, Tesla coil, repulsion field, Presidential metro fuse, Calvert bunker, spectacles, Desmond or Calvert, bridge battle, death ray, Somah brawl, add-on hint ladders | [`dlc_puzzles.md`](dlc_puzzles.md) | research-integrated |
-| purifier code, Autumn code, Eden confrontation, Garza escort, Vault 87 back door, Little Lamplight gate, GNR transmitter, Fawkes | [`../sections/main_quest.md`](../sections/main_quest.md) (puzzle-tier tagged claims) | research-integrated |
+| intel suitcase, pulse field, Anchorage final fight, steel ingots, Hole, Mex's gate, Tesla coil, repulsion field, Presidential metro fuse, Calvert bunker, spectacles, Point Lookout final choice, bridge battle, death ray, Somah brawl, add-on hint ladders | [`dlc_puzzles.md`](dlc_puzzles.md) | research-integrated |
+| main-quest late codes, Garza escort, Vault 87 back door, Little Lamplight gate, GNR transmitter | [`../sections/main_quest.md`](../sections/main_quest.md) (puzzle-tier tagged claims) | research-integrated |

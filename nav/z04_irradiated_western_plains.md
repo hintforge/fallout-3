@@ -17,7 +17,7 @@ _source: P2-research 2026-12-09, refs p2:94,130 · capture: web_fetch · confide
 
 ## Entry and exit edges
 
-Edges: (Citadel, Little Lamplight) story-gate (Picking up the Trail) (earlier phase); (Little Lamplight, Vault 87) story-gate; (Murder Pass, Vault 87) story-gate (earlier phase); (Vault 87, Raven Rock) one-way, PONR chapter-bound (earlier phase). Rest spots: Five Axles (after the raiders), MDPL Mass Relay (clean beds, after the raider and Torcher), Rockbreaker's Last Gas (after killing Jitters and Fluffy). Map-bug: cliffs around the pool near the Rockbreaker's shack; "head to the north".
+Edges: (Citadel, Little Lamplight) story-gate (Picking up the Trail) (earlier phase); (Little Lamplight, Vault 87) story-gate; (Murder Pass, Vault 87) story-gate (earlier phase). Rest spots: Five Axles (after the raiders), MDPL Mass Relay (clean beds, after the raider and Torcher), Rockbreaker's Last Gas (after killing Jitters and Fluffy). Map-bug: cliffs around the pool near the Rockbreaker's shack; "head to the north".
 _source: P2-research 2026-12-09, refs p2:130,151 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
 ## Sequential gates

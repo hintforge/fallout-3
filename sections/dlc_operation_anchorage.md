@@ -37,7 +37,7 @@ Bailey's Crossroads fight: super mutants versus Outcasts. Defender Morrill react
 _source: P3-research 2026-12-16, refs p3:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:operation-anchorage · entity: defender-morrill · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/defender-morrill.md for full summary
 
-Sibley leads you from the elevator to Protector McGraw; with Morrill alive he will not talk and orders weapons holstered. McGraw explains: armory sealed, only a Pip-Boy user can run the simulation, safeties are off.
+An Outcast leads you from the elevator to Protector McGraw; with Morrill alive he will not talk and orders weapons holstered. McGraw explains: armory sealed, only a Pip-Boy user can run the simulation, safeties are off.
 _source: P3-research 2026-12-16, refs p3:2 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage · entity: protector-mcgraw · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/protector-mcgraw.md for full summary
 
@@ -48,10 +48,10 @@ If you have killed the Outcasts at Fort Independence there is a dialogue line th
 _source: P3-research 2026-12-16, refs p3:2 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage · entity: protector-mcgraw · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/protector-mcgraw.md for full summary
 
-Quest stages: 10 radio, 15 enter base, 20 speak to leader, 30 optional explore VSS outpost, 40 follow Sibley, 45 put on suit, 50 enter pod.
+Quest stages: 10 radio, 15 enter base, 20 speak to leader, 30 optional explore VSS outpost, 40 follow the escort, 45 put on suit, 50 enter pod.
 _source: P3-research 2026-12-16, refs p3:2 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
 
-Bugs worth warning a reader about: Sibley may follow you around the world after a bad exit; elevator softlock (reload an autosave); the radio may never fire on a start-of-game install; freeze entering the pod. Make a manual save before the pod.
+Bugs worth warning a reader about: your escort may follow you around the world after a bad exit; elevator softlock (reload an autosave); the radio may never fire on a start-of-game install; freeze entering the pod. Make a manual save before the pod.
 _source: P3-research 2026-12-16, refs p3:2,3 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
 
 ## Quest 2: The Guns of Anchorage
@@ -119,7 +119,7 @@ _source: P3-research 2026-12-16, refs p3:5 · capture: web_fetch · confidence: 
 
 ## Enemies, items and companions
 
-New enemies: Chinese soldiers, inferno units (flamers; spawn only when you approach), launchers, snipers, technicians, Crimson Dragoons (stealth), spider drones/mines, Chimera tanks (robots; Robotics Expert can disable, drills still hurt), Mark I/III turrets, General Jingwei.
+New enemies: Chinese soldiers, inferno units (flamers; spawn only when you approach), launchers, snipers, technicians, Crimson Dragoons (stealth), spider drones/mines, Chimera tanks (robots; Robotics Expert can disable, drills still hurt), Mark I/III turrets.
 _source: P3-research 2026-12-16, refs p3:1,3,4,5,11 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage_ [Confirmed: 2 sources, 2 languages]
 
 New items: mini nuke, pulse and plasma mines; no new ammo type named.
