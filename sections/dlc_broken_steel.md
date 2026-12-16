@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run, nothing to compare it against; partial: the ending slides and several unique-weapon locations were not read; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; partial: the ending slides and several unique-weapon locations were not read; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:broken-steel`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_broken_steel.md`; edges and locks: `nav/architecture.md`; the 14 perks: `items/abilities.md`; the level cap and XP table: `items/upgrades.md`; Quantum bottles and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; the six achievements: `achievements.md`.
 

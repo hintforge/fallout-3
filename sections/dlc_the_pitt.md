@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run, nothing to compare it against; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:the-pitt`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_the_pitt.md`; edges and locks: `nav/architecture.md`; perks: `items/abilities.md`; steel ingots, hand-in rewards and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; achievements: `achievements.md`.
 

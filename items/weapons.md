@@ -112,7 +112,7 @@ _source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence:
 Repellent stick and Slasher knife are the only two of the 39 that are tied to scripted quests and can be removed: the Slasher knife is taken away when the simulation ends; the Repellent stick may be a locked-in quest item. Both are absent from the 2008 FAQ.
 _source: P2-research 2026-12-09, refs p2:94,95,96 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Confirmed: 2 sources, 1 language]
 
-Gaps: no per-weapon page from a second non-English publication; no video walkthrough or Reddit thread read for these weapons; coordinates are from one source only and 9 rows have none; Prima's lat/lon table (read by another slice for bobbleheads) was not cross-checked for weapons; the individual Fandom item pages for most weapons (which hold bug and missability notes) were not opened beyond Repellent stick and Slasher knife. [location inventory incomplete] for coordinates and for non-English confirmation only; all 39 base-game weapons have a container-level location.
+Gaps: no per-weapon page from a second non-English publication; no video walkthrough or Reddit thread read for these weapons; coordinates are from one source only and 9 rows have none; Prima's lat/lon table (used for the bobbleheads) was not cross-checked for weapons; the individual Fandom item pages for most weapons (which hold bug and missability notes) were not opened beyond Repellent stick and Slasher knife. [location inventory incomplete] for coordinates and for non-English confirmation only; all 39 base-game weapons have a container-level location.
 
 ## General weapon list by skill class (P4)
 

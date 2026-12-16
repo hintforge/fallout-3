@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run; the add-on's entry, zone names and links to the base map; the edge table and the locks and keys are in `architecture.md` under "Edges added at P3" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_operation_anchorage.md`)
+**research_run:** 2026-12-16 (one research pass; the add-on's entry, zone names and links to the base map; the edge table and the locks and keys are in `architecture.md` under "Add-on edges" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_operation_anchorage.md`)
 
 **Type:** add-on area (a separate play space entered from the Capital Wasteland; the simulation part is a closed virtual map)
 **Linear?:** mostly (four quests in a fixed order; the Paving the Way side targets can be done in either order)
@@ -32,4 +32,4 @@ Rest, saving and fast travel: saving works anywhere as in the base game (`archit
 
 ## Edges and locks
 
-Place-to-place edges of this add-on are in `architecture.md` under "Edges added at P3" (Operation: Anchorage table); its locks and keys are in "3C. Add-on locks and keys". Point-of-no-return entries are listed in `sections/missables.md` (M54 to M58).
+Place-to-place edges of this add-on are in `architecture.md` under "Add-on edges" (Operation: Anchorage table); its locks and keys are in "3C. Add-on locks and keys". Point-of-no-return entries are listed in `sections/missables.md` (M54 to M58).

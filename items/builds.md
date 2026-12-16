@@ -57,7 +57,7 @@ _source: P1-research 2026-12-09, refs 205,206 · capture: web_fetch · confidenc
 
 ## Perks and items that touch each other (P4)
 
-Pairs a gear page names between a perk, a rule and an item (all from the one wiki, entries 1, 3, 6, 7, 8, 10, 11, 13, 14 and 15 in `sources/p4_references.md`; perks themselves are in `items/abilities.md`). No pair was found for Pyromaniac, Demolition Expert, Strong Back, Toughness, Chem Resistant, Lead Belly, Fast Metabolism, Robotics Expert or Scrounger on the pages read; the P1 rules for Chem Resistant, Lead Belly and Fast Metabolism are not restated.
+Pairs a gear page names between a perk, a rule and an item (all from the one wiki, entries 1, 3, 6, 7, 8, 10, 11, 13, 14 and 15 in `sources/p4_references.md`; perks themselves are in `items/abilities.md`). No pair was found for Pyromaniac, Demolition Expert, Strong Back, Toughness, Chem Resistant, Lead Belly, Fast Metabolism, Robotics Expert or Scrounger on the pages read; the rules for Chem Resistant, Lead Belly and Fast Metabolism are in `items/consumables.md`.
 
 | Perk | Tied item or rule | Entry | tier |
 |---|---|---|---|

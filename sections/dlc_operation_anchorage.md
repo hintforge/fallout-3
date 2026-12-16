@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run, nothing to compare it against; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; refs resolve in `sources/p3_references.md`)
 
 The add-on's own spoiler tag is `dlc:operation-anchorage`; the numeric tiers on each line are the tier of the content itself. Entry, zones and the link to the base map are in `nav/dlc_operation_anchorage.md`; edges and locks in `nav/architecture.md`; perks in `items/abilities.md`; the intel suitcases and unique gear in `items/dlc_collectibles.md` and `items/dlc_unique_gear.md`; hint ladders in `puzzles/dlc_puzzles.md`; the four achievements in `achievements.md`.
 

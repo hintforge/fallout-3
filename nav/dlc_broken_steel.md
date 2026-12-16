@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run; entry rules, zone names and the link to the base map; the edge table and locks and keys are in `architecture.md` under "Edges added at P3" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_broken_steel.md`)
+**research_run:** 2026-12-16 (one research pass; entry rules, zone names and the link to the base map; the edge table and locks and keys are in `architecture.md` under "Add-on edges" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_broken_steel.md`)
 
 **Type:** add-on content spread over the base map (the Citadel, Old Olney, White House Plaza) plus Adams Air Force Base and the Mobile base crawler
 **Linear?:** the three main quests are in a fixed order; the level cap and perks take effect on install
@@ -35,4 +35,4 @@ Rest, saving and fast travel: saving works anywhere as in the base game (`archit
 
 ## Edges and locks
 
-Broken Steel's edges are in `architecture.md` under "Edges added at P3" (Broken Steel table); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M64 to M67).
+Broken Steel's edges are in `architecture.md` under "Add-on edges" (Broken Steel table); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M64 to M67).

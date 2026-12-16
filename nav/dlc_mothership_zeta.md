@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run; partial: only the add-on page and two quest pages were read, Among the Stars was not; the edge table and locks and keys are in `architecture.md` under "Edges added at P3" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_mothership_zeta.md`)
+**research_run:** 2026-12-16 (one research pass; partial: only the add-on page and two quest pages were read, Among the Stars was not; the edge table and locks and keys are in `architecture.md` under "Add-on edges" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_mothership_zeta.md`)
 
 **Type:** add-on area (an alien ship in orbit, its own map, entered by abduction at a crash site in the far north)
 **Linear?:** yes (three quests in a fixed order; most of the ship closes once the bridge is entered)
@@ -29,4 +29,4 @@ Rest, saving and fast travel: saving works anywhere as in the base game (`archit
 
 ## Edges and locks
 
-Zeta's edges are in `architecture.md` under "Edges added at P3" (Mothership Zeta tables); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M72 to M75).
+Zeta's edges are in `architecture.md` under "Add-on edges" (Mothership Zeta tables); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M72 to M75).

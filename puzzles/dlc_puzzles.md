@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run, nothing to compare it against; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; refs resolve in `sources/p3_references.md`)
 
 One hint ladder per add-on puzzle or fight. Level 1 and level 2 lines are nudges and carry `puzzle-tier: 2`; level 3 lines carry the answer at `puzzle-tier: 3`, and each rung keeps its own line so the reader can stop at the rung the player asked for. The numeric enemy tier on each line is the tier of the content itself; `dlc:` flags gate the add-on. The locks and keys behind these puzzles are in `nav/architecture.md` (3C. Add-on locks and keys).
 

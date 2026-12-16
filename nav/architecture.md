@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P4 2026-12-16 (content-category table rows only: weapons, ammunition, consumables); P3 2026-12-16 (add-on areas, edges added at P3, 3C add-on locks and keys; the five add-ons' files are `nav/dlc_*.md` and `sections/dlc_*.md`); P1 2026-12-09 (zone graph, chapters, optional content); P2 2026-12-09 resumed 2026-12-15 (support topology, locks-and-keys, map data, location disambiguation, second edge table; per-zone gate lists are in `nav/z01_*.md` to `nav/zU_*.md`)
+**research_run:** P4 2026-12-16 (content-category table rows only: weapons, ammunition, consumables); P3 2026-12-16 (add-on areas, add-on edges, 3C add-on locks and keys; the five add-ons' files are `nav/dlc_*.md` and `sections/dlc_*.md`); P1 2026-12-09 (zone graph, chapters, optional content); P2 2026-12-09 resumed 2026-12-15 (support topology, locks-and-keys, map data, location disambiguation, second edge table; per-zone gate lists are in `nav/z01_*.md` to `nav/zU_*.md`)
 
 Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists are in `nav/<zone>.md` (one file per zone id below, written at P2) and reference this file's graph. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion. Source numbers (`refs`) resolve in `sources/p1_references.md` (P1 lines, bare numbers) and `sources/p2_references.md` (P2 lines, `refs p2:` numbers).
 
@@ -20,7 +20,7 @@ vector-extensions: puzzles, npcs, factions, reputation, optional_zones
 
 ## Vector extensions
 
-<!-- Wizard populates from Step 7 conditional-creation decisions. One entry per extension created. Reader uses this list to route topical questions to the right folder. Semantics are one line each; folders may be absent if the game does not need them. -->
+<!-- One entry per extension created. Reader uses this list to route topical questions to the right folder. Semantics are one line each; folders may be absent if the game does not need them. -->
 
 - `puzzles/` -- discrete puzzle files with hint ladders (terminal hacking, lockpicking, quest riddles), indexed by `puzzles/index.md`
 - `npcs/` -- named individual NPCs (any `entity-status`: hostile, friendly, convertible, party, neutral), indexed by `npcs/index.md`. Hostility is a state via `entity-status: hostile`, not a class identity. Generic-mob combat content continues to route via the `enemy` vector to `mechanics.md` (no folder needed for that).
@@ -793,7 +793,7 @@ _source: P2-research 2026-12-09, refs p2:129,148,149,150,152 · capture: web_fet
 - Point Lookout -- covered in `nav/dlc_point_lookout.md`, `sections/dlc_point_lookout.md`.
 - Mothership Zeta -- covered in `nav/dlc_mothership_zeta.md`, `sections/dlc_mothership_zeta.md`.
 
-Edges are under "Edges added at P3" and locks under "3C. Add-on locks and keys" in this file. Optional add-on content (the intel suitcases, steel ingots, alien recordings, Bog Walker, the add-on perks and the one-shot choices) is listed with its window in `sections/missables.md` (M54 to M75).
+Edges are under "Add-on edges" and locks under "3C. Add-on locks and keys" in this file. Optional add-on content (the intel suitcases, steel ingots, alien recordings, Bog Walker, the add-on perks and the one-shot choices) is listed with its window in `sections/missables.md` (M54 to M75).
 
 Broken Steel changes the main-quest ending and raises the level cap beyond the base-game cap of 20 (to 30; `items/upgrades.md`).
 _source: P1-research 2026-12-09, refs 101,102,108 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]

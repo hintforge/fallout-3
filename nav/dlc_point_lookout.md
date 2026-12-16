@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run; partial: Hearing Voices, Thought Control, the Toy knife and the per-location Bog Walker list were not read; the edge table and locks and keys are in `architecture.md` under "Edges added at P3" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_point_lookout.md`)
+**research_run:** 2026-12-16 (one research pass; partial: Hearing Voices, Thought Control, the Toy knife and the per-location Bog Walker list were not read; the edge table and locks and keys are in `architecture.md` under "Add-on edges" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_point_lookout.md`)
 
 **Type:** add-on region (its own map, entered by riverboat from Riverboat Landing)
 **Linear?:** no (five main quests in order, with free exploration and side quests between them)
@@ -29,4 +29,4 @@ Rest, saving and fast travel: saving works anywhere as in the base game (`archit
 
 ## Edges and locks
 
-Point Lookout's edges are in `architecture.md` under "Edges added at P3" (Point Lookout tables); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M68 to M71).
+Point Lookout's edges are in `architecture.md` under "Add-on edges" (Point Lookout tables); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M68 to M71).

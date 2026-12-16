@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places
 
-Places: 8.01 Vault 101; 8.02 Springvale; 8.03 Megaton; 8.04 Fort Independence; 8.05 Fairfax Ruins; 8.06 Cliffside Cavern; 8.07 Andale; 8.08 Red Racer Factory; 8.09 The Overlook Drive-In; 8.10 Nuka-Cola Plant (listed by the FAQ; StrategyWiki's zone 8 page does not list it, a gap in); secondary 8.A super mutant camp, 8.B Oscar Tango, 8.C drainage, 8.E ruined farmhouse.
+Places: 8.01 Vault 101; 8.02 Springvale; 8.03 Megaton; 8.04 Fort Independence; 8.05 Fairfax Ruins; 8.06 Cliffside Cavern; 8.07 Andale; 8.08 Red Racer Factory; 8.09 The Overlook Drive-In; 8.10 Nuka-Cola Plant (listed by the FAQ; StrategyWiki's zone 8 page does not list it, a gap in StrategyWiki); secondary 8.A super mutant camp, 8.B Oscar Tango, 8.C drainage, 8.E ruined farmhouse.
 _source: P2-research 2026-12-09, refs p2:94,134 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
 ## Entry and exit edges

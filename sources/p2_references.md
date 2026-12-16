@@ -89,7 +89,7 @@ Publication grouping used for source counts (every page of one site is ONE sourc
 83. https://fallout.fandom.com/wiki/Lincoln%27s_repeater_(Fallout_3) (English; fetched 2026-12-09)
 84. https://fallout.fandom.com/zh/wiki/%E6%9E%97%E8%82%AF%E7%9A%84%E5%88%A9%E6%B6%A6%E7%8E%87 (Chinese wiki page with English body text, mirror of 81; fetched 2026-12-09)
 85. https://strategywiki.org/wiki/Fallout_3/Head_of_State (English; fetched 2026-12-09)
-86. https://www.gameswelt.de/fallout-3/komplettloesung/wir-haben-das-rollenspiel-geloest-5382/31 (German; WebFetch summary only; fetched 2026-12-09)
+86. https://www.gameswelt.de/fallout-3/komplettloesung/wir-haben-das-rollenspiel-geloest-5382/31 (German; summary of the page only; fetched 2026-12-09)
 87. https://fallout.fandom.com/wiki/Fallout_3_unique_weapons (English; Fallout Wiki (Fandom), Fallout 3 unique weapons; fetched 2026-12-09)
 88. https://www.gamepressure.com/fallout3/unique-weapon-schematics/z6169f (English; gamepressure.com, Webedia Polska, Unique weapon schematics; fetched 2026-12-09)
 89. https://www.gamerguides.com/fallout-3/guide/miscellaneous/schematics (English; GamerGuides, schematics hub, redirects to the Bottlecap Mine page which also carries Dart Gun; fetched 2026-12-09)

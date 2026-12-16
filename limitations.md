@@ -16,7 +16,7 @@ Sources I found that look useful but couldn't fully fetch -- paywalls, Cloudflar
 
 ## Block types
 - **paywall** -- content gated behind a subscription or article limit
-- **cloudflare** -- Cloudflare bot challenge / 403 / 503 from WebFetch
+- **cloudflare** -- Cloudflare bot challenge / 403 / 503 from a plain fetch
 - **video-only** -- YouTube or other video where the answer is shown visually; no readable text equivalent
 - **age-gate** -- content blocked behind age verification
 - **cookie-wall** -- popup or consent flow that broke the fetch
@@ -31,7 +31,7 @@ Sources I found that look useful but couldn't fully fetch -- paywalls, Cloudflar
 
 ## Companion tools
 
-Access checked 2026-12-09 by the P1 research run (one combined earlier search plus direct page checks; this does not prove no other tools exist). Unread coverage is not confirmed game data. Merged by canonical URL.
+Access checked 2026-12-09 by the first research pass (one combined earlier search plus direct page checks; this does not prove no other tools exist). Unread coverage is not confirmed game data. Merged by canonical URL.
 
 ### Fallout 3 Interactive Flash Map (fan-made) -- ModDB listing
 - Source: https://www.moddb.com/games/fallout-3/addons/fallout-3-flash-map
@@ -94,7 +94,7 @@ Three searches do not prove no other tools exist. Merged by canonical URL; unrea
 
 ### Steam Community achievements stats page -- platform achievement names
 - Source: https://steamcommunity.com/stats/22370/achievements
-- Block type: empty (the page returns "No stats are available at this time." on 2026-12-09, at the P1 research run and again at ingestion).
+- Block type: empty (the page returns "No stats are available at this time." on 2026-12-09).
 - Best alternative I did get to: the Xbox 360 list on StrategyWiki, TrueAchievements, GamePressure and GameRevolution; see `achievements.md`.
 - Re-fetched at P3 ingestion (2026-12-16) for the platform recount: the same message, "No stats are available at this time."; the add-on names were compared with the TrueAchievements Xbox 360 / Games for Windows LIVE list instead.
 
@@ -146,7 +146,7 @@ Open gaps after P1 (the first three items and the z04 / z10 coverage were filled
 
 Companion tools re-checked or added at P2 were merged by canonical URL into the Companion tools section above (sub-heading "Re-checked and added at P2").
 
-Sources found but not read at P2 (block type; how a person could use each): Cyberly bobblehead FAQ https://www.cyberly.org/game-cheats/pc-walkthroughs/fallout-3-bobblehead-faq.html (cloudflare-style robot check; settles the Japanese-version Strength note); Carl's Guides https://carlsguides.com/fallout3/bobbleheadlocations.php (timed out); GameFAQs list of every Quantum bottle https://gamefaqs.gamespot.com/boards/939933-fallout-3/46362672 (cloudflare; may give full coordinates and settle the "90" figure); PlayStationTrophies https://www.playstationtrophies.org/forum/topic/16204-nuka-cola-challenge-bottle-locations/ and XboxAchievements https://www.xboxachievements.com/forum/topic/91594-nuka-quantum-locations-check-it-out-if-you-need-some/ (cloudflare, second bottle lists); the fallout.wiki mirror https://fallout.wiki/wiki/Nuka-Cola_Quantum_(Fallout_3) (cloudflare); GameStar collectibles guide (German, cloudflare); the GameFAQs, Steam and Gematsu autosave threads named in the result (search snippets only); UHS "Guided Tours" pages for the metro areas (not located); Reddit r/fallout3 (login wall): [Reddit source unreachable -- canonical URL: https://www.reddit.com/r/fallout3/]; video walkthroughs of any topic (no transcript tool).
+Sources found but not read at P2 (block type; how a person could use each): Cyberly bobblehead FAQ https://www.cyberly.org/game-cheats/pc-walkthroughs/fallout-3-bobblehead-faq.html (cloudflare-style robot check; settles the Japanese-version Strength note); Carl's Guides https://carlsguides.com/fallout3/bobbleheadlocations.php (timed out); GameFAQs list of every Quantum bottle https://gamefaqs.gamespot.com/boards/939933-fallout-3/46362672 (cloudflare; may give full coordinates and settle the "90" figure); PlayStationTrophies https://www.playstationtrophies.org/forum/topic/16204-nuka-cola-challenge-bottle-locations/ and XboxAchievements https://www.xboxachievements.com/forum/topic/91594-nuka-quantum-locations-check-it-out-if-you-need-some/ (cloudflare, second bottle lists); the fallout.wiki mirror https://fallout.wiki/wiki/Nuka-Cola_Quantum_(Fallout_3) (cloudflare); GameStar collectibles guide (German, cloudflare); the GameFAQs, Steam and Gematsu autosave threads named in the search results (snippets only); UHS "Guided Tours" pages for the metro areas (not located); Reddit r/fallout3 (login wall): [Reddit source unreachable -- canonical URL: https://www.reddit.com/r/fallout3/]; video walkthroughs of any topic (no transcript tool).
 
 Conflicts kept at P2 with `[Contradicted across sources -- see notes]` and where:
 - Very Easy lock threshold (wiki 15 versus the game ini 0) -- `nav/architecture.md` (Locks and Keys); still unresolved.
@@ -189,7 +189,7 @@ Achievements left unresolved (`achievements.md`, kept `scaffold`, `deferred-to: 
 Conflicts kept at P3 with `[Contradicted across sources -- see notes]` and where:
 - Intel suitcase numbering (Gamer Guides, Fandom and the Russian guide number the Camp Delta and depot cases differently; the ten places agree) -- `items/dlc_collectibles.md`.
 - Armory stack counts (Fandom 7 microfusion cells and 7 electron charge packs versus Gamer Guides 70 and 70, 120 energy cells, 25 flamer fuel) -- `items/dlc_unique_gear.md`.
-- Auto Axpert trigger (tenth ingot versus all 100) and spelling ("Auto Expert") -- `items/abilities.md`. The Mill Worker threshold is settled at 100 by the platform lists' own text (TrueAchievements and StrategyWiki, fetched at ingestion); the Gamepressure table that says "all 10 ingots" is the outlier.
+- Auto Axpert trigger (tenth ingot versus all 100) and spelling ("Auto Expert") -- `items/abilities.md`. The Mill Worker threshold is settled at 100 by the platform lists' own text (TrueAchievements and StrategyWiki, fetched 2026-12-16); the Gamepressure table that says "all 10 ingots" is the outlier.
 - Warmonger's description (Fandom and Gamepressure versus Super Cheats) -- `items/abilities.md`.
 - Add-on Quantum bottle total (the Fandom page's headline "14 additional" versus 16 table rows) -- `items/dlc_collectibles.md`.
 - When to set Karma before level 30 for the three Broken Steel achievements -- `achievements.md`.
@@ -205,7 +205,7 @@ One research pass (2026-12-15 to 2026-12-16). Sources actually read: the Fallout
 
 Add-on content the P4 wiki pages listed without an add-on: the add-on for each name was found from the P3 add-on item lists (and the doctors page for Doctor Adami and Elliott Tercorien) and each name now carries its add-on flag in `items/weapons.md`, `items/armor.md`, `items/ammo.md`, `items/consumables.md`, `items/merchants.md` and `items/builds.md`. Add-on items for which no add-on was found, each written at its content tier and never as base game: the Electro-Suppressor and the trench knife schematic (`items/weapons.md`); Gen. Chase's overcoat (NPC-only), General Chase's overcoat, Enclave Hellfire helmet, Chinese general hat and Police hat (`items/armor.md`); the Scoped Gauss rifle (`items/ammo.md`). Reason in each line: two add-on pages list the same item, or no page placed it.
 
-Counts the result stated that do not match the rows it wrote (kept as written, not resolved): clothing "61/61" with 60 rows written (`items/armor.md`); named base-game merchants "45" with 44 rows written (`items/merchants.md`).
+Counts the source stated that do not match the rows written (kept as written, not resolved): clothing "61/61" with 60 rows written (`items/armor.md`); named base-game merchants "45" with 44 rows written (`items/merchants.md`).
 
 Sources found but not read at P4 (block type; how a person could use each):
 - geck.uesp.net V.A.T.S. settings (https://geck.uesp.net/wiki/VATS_Settings) and the Settings pages -- blocked by Cloudflare (HTTP 403), not bypassed; open in a browser for the V.A.T.S. and difficulty game-setting values (`fVATSPlayerDamageMult`, `fDiffMult*`).

@@ -44,7 +44,7 @@ _source: P2-research 2026-12-09, refs p2:81,85,94,115 · capture: web_fetch · c
 | 31 | Button's wig (0008A6DD) | National Archives: worn by Button Gwinnett | FAQ id 7.11 is a slip (see notes); `[coordinates unknown]` | Not stated | none |
 | 32 | Crow's Eyebot helmet (000B17A0) | Random merchant caravan encounter: reward from Crow in the free-form quest Merchant Empire | 0.00 (wasteland encounter); N/A | Quest-bound | none |
 | 34 | Takoma Park Little Leaguer cap (000C72FB) | NiftyThrifty (Takoma Park): on the hat stand inside the store | 13.02; N/A | Not stated | none |
-| 35 | Three Dog's head wrap (00073FEC) and Three Dog's glasses (000ACDA4) | Galaxy News Radio: worn by Three Dog (wrap listed in; glasses are highlighted in the wiki table) | 10.03; N/A | Not stated | progression |
+| 35 | Three Dog's head wrap (00073FEC) and Three Dog's glasses (000ACDA4) | Galaxy News Radio: worn by Three Dog (the wrap is listed; the glasses are highlighted in the wiki table) | 10.03; N/A | Not stated | progression |
 | 36 | Ranger battle helmet (00034105) | Reilly's Rangers Compound: possible reward of the quest Reilly's Rangers (the FAQ lists the armor only, Ranger battle armor 00023030, and its Limit is 5) | 18.05; N/A | Quest outcome | progression |
 | 37 | Ghoul mask (0001DC1C) | Tenpenny Tower: possible reward of the Tenpenny Tower quest | 7.14; -16 / -17 | Quest outcome | progression |
 | 38 | Lucky shades (000CB54B) | Lucky's Grocer: inside the store | 7.R; -18 / -20 | Not stated | none |
@@ -93,13 +93,13 @@ _source: P2-research 2026-12-09, refs p2:76,77,94 · capture: web_fetch · confi
 
 _source: P2-research 2026-12-09, refs p2:94,106,107,109,110,111,112,113,116,118 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Single source -- verify · class:community-wiki]
 
-In the wiki category but with no location source read this run: Mayor MacCready's outfit, Mysterious Stranger outfit, Naughty nightwear, Vault 101 child's jumpsuit, Vault lab uniform. `[location inventory incomplete]` for these five. They are not highlighted in the wiki armor table (except as the category lists them) and are not in the FAQ.
+In the wiki category but with no location source read: Mayor MacCready's outfit, Mysterious Stranger outfit, Naughty nightwear, Vault 101 child's jumpsuit, Vault lab uniform. `[location inventory incomplete]` for these five. They are not highlighted in the wiki armor table (except as the category lists them) and are not in the FAQ.
 _source: P2-research 2026-12-09, refs p2:94,106,108 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
 Highlighted in the wiki table but absent from the category and the FAQ: Child reading glasses (0005DC82), Talon combat helmet (000B0278, 000CB5F1), Ranger battle helmet (see row 36), Handyman jumpsuit, Hat of the People (000CB604). Handyman jumpsuit is obtainable only by console in the base game (a copy is worn by a Point Lookout merchant, DLC; the P3 list of Point Lookout items names it without a container, `items/dlc_unique_gear.md`). Hat of the People is tagged The Pitt in the table, with the wiki note "cut content in the base game, console only" (DLC; the Pitt list in `items/dlc_unique_gear.md` says its location is unknown, source not read). Child reading glasses and Talon combat helmet: `[location inventory incomplete]`.
 _source: P2-research 2026-12-09, refs p2:94,106,108,117 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-In the FAQ's unique list but not apparel proper: Bear Charm (Oasis, free-form quest Yew Got a New Friend), Timebomb's Lucky 8-Ball (typed "Outfit" in) and Soil Stradivarius (typed "Outfit" in). The FAQ's "Type: Outfit" label is not reliable.
+In the FAQ's unique list but not apparel proper: Bear Charm (Oasis, free-form quest Yew Got a New Friend), Timebomb's Lucky 8-Ball (typed "Outfit") and Soil Stradivarius (typed "Outfit"). The FAQ's "Type: Outfit" label is not reliable.
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
 Cut items listed by the wiki: Vault 87 jumpsuit and Vault 92 jumpsuit (Form IDs 000340ED and 000B73F3), plus the wiki's cut list of 27 further armor names (Sim regen armor, Shellshocked combat armor, Army power armor and others). Not obtainable in play; the wiki category also lists All-purpose science suit and Composite recon armor as cut.

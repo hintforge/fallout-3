@@ -34,7 +34,7 @@ _source: P2-research 2026-12-09, refs p2:81,82,83,85,94 · capture: web_fetch ·
 
 _source: P2-research 2026-12-09, refs p2:81,85,94 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Contradicted across sources -- see notes]
 
-Access: from the Museum lobby, the mammoth room leads through doors to the Lower Halls, then the door at the back of the display room to the Offices. The sources' side words are replaced here by the named doors and rooms; nothing was re-derived. The Museum of History is also the area that links to Underworld (earlier-phase edge, "Museum of History to Underworld").
+Access: from the Museum lobby, the mammoth room leads through doors to the Lower Halls, then the door at the back of the display room to the Offices. The sources' side words are replaced here by the named doors and rooms; nothing was re-derived. The Museum of History is also the area that links to Underworld (edge "Museum of History to Underworld").
 _source: P2-research 2026-12-09, refs p2:83 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
 **Who buys or wants them (prices in caps; the first number is without a Speech or Barter success, the second with it).**
@@ -79,4 +79,4 @@ _source: P2-research 2026-12-09, refs p2:81 · capture: web_fetch · confidence:
 
 **Gaps.** All sources are English except the German summary. No video or Reddit source. Coordinates: none printed for zone 17; `[coordinates unknown]`. The StrategyWiki page was last edited 25 March 2014; the wiki price table was not checked against the game data.
 
-Source URLs for this section (language; date): Fallout wiki (en), Fallout wiki Chinese mirror (English body), StrategyWiki (en, 2014), gameswelt.de (German; WebFetch summary), GameRevolution FAQ (en, 2008). Full URLs are in the References list.
+Source URLs for this section (language; date): Fallout wiki (en), Fallout wiki Chinese mirror (English body), StrategyWiki (en, 2014), gameswelt.de (German; summary of the page, not its text), GameRevolution FAQ (en, 2008). Full URLs are in the References list.

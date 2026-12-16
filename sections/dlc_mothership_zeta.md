@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run, nothing to compare it against; partial: the add-on page, Not of This World and This Galaxy Ain't Big Enough... were read; Among the Stars, the weapon pages and the captive-log list were not; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; partial: the add-on page, Not of This World and This Galaxy Ain't Big Enough... were read; Among the Stars, the weapon pages and the captive-log list were not; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:mothership-zeta`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_mothership_zeta.md`; edges and locks: `nav/architecture.md`; the perk: `items/abilities.md`; Quantum bottles and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; achievements: `achievements.md`.
 

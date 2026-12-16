@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run; entry, zone names and the link to the base map; the edge table and locks and keys are in `architecture.md` under "Edges added at P3" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_the_pitt.md`)
+**research_run:** 2026-12-16 (one research pass; entry, zone names and the link to the base map; the edge table and locks and keys are in `architecture.md` under "Add-on edges" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_the_pitt.md`)
 
 **Type:** add-on area (its own map, reached by a hand cart from the far north of the wasteland)
 **Linear?:** mostly (three quests in a fixed order; steel ingots and the side quests stay open after the ending)
@@ -29,4 +29,4 @@ Rest, saving and fast travel: saving works anywhere as in the base game (`archit
 
 ## Edges and locks
 
-The Pitt's edges are in `architecture.md` under "Edges added at P3" (The Pitt table); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M59 to M63).
+The Pitt's edges are in `architecture.md` under "Add-on edges" (The Pitt table); locks and keys in "3C. Add-on locks and keys". Point-of-no-return entries are in `sections/missables.md` (M59 to M63).

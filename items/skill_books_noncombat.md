@@ -163,7 +163,7 @@ Row 25: ludo.guide and GamerGuides say a bus; the wiki and UHS say a jackknifed 
 _source: P2-research 2026-12-09, refs p2:23,25,26,28 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · entity: regulators · entity-status: unspecified_ [Hypothesis -- unverified]
 > see factions/regulators.md for full summary
 
-Row 17: ludo.guide and GamerGuides call the hotel unmarked; the wiki says it has a map marker and is the Brotherhood of Steel compound, and adds that the copy is owned. The sentence about Broken Steel in the wiki row concerns DLC (P3 found a Duck and Cover! copy in the Olney sewers; whether it is already counted in the base-game list is unresolved, `items/dlc_collectibles.md`).
+Row 17: ludo.guide and GamerGuides call the hotel unmarked; the wiki says it has a map marker and is the Brotherhood of Steel compound, and adds that the copy is owned. The sentence about Broken Steel in the wiki row concerns DLC (a Duck and Cover! copy was found in the Olney sewers; whether it is already counted in the base-game list is unresolved, `items/dlc_collectibles.md`).
 _source: P2-research 2026-12-09, refs p2:9,23,25,26,28 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · entity: brotherhood-of-steel · entity-status: unspecified_ [Contradicted across sources -- see notes]
 > see factions/brotherhood-of-steel.md for full summary
 
@@ -190,7 +190,7 @@ _source: P2-research 2026-12-09, refs p2:2,6,8,9,29,31 · capture: web_fetch · 
 
 | # | Zone / area (UHS id) | Building or interior | Container or spot, and access inside | Flags | tier |
 |---|---|---|---|---|---|
-| 1 | Anchorage Memorial (UHS 9/5) | Anchorage Memorial Facility (base-game memorial; not the DLC Operation: Anchorage, which adds no skill book per P3) | Medical bay or clinic on the west side of the lower floor; on a table next to a battery-operated lamp (wiki: on the table beside the one above the safe, behind a light) | none | none |
+| 1 | Anchorage Memorial (UHS 9/5) | Anchorage Memorial Facility (base-game memorial; not the DLC Operation: Anchorage, which adds no skill book) | Medical bay or clinic on the west side of the lower floor; on a table next to a battery-operated lamp (wiki: on the table beside the one above the safe, behind a light) | none | none |
 | 2 | Big Town (UHS 5/10) | Red's Clinic | Kitchen table in the room with the bed | none | none |
 | 4 | DCTA Tunnel 014-B Potomac, entered south of Georgetown West (UHS z9, underground metro) | DCTA Tunnel 014-B Potomac | Long flooded stretch with mirelurks, then the southern-most room: on a large console or machine on the scaffolding (wiki: next to two stimpaks; a mirelurk king may spawn in the room) | none (swim required) | progression |
 | 5 | Falls Church / Mason District Metro (UHS z9, underground metro) | Falls Church/Mason Dst Metro, men's bathroom near the Mason District exit | On a wall-mounted first aid box between two stalls on the eastern wall | none | none |
@@ -214,7 +214,7 @@ _source: P2-research 2026-12-09, refs p2:2,6,8,9,31 · capture: web_fetch · con
 
 | # | Zone / area (UHS id) | Building or interior | Container or spot, and access inside | Flags | tier |
 |---|---|---|---|---|---|
-| 6 | Fort Constantine (UHS 1/4) | Fort Constantine Bomb Storage, the locked room that holds the T-51b power armor (Tara lies against its door) | On a table beside a Fat Man and two Mini Nukes (UHS: in the north-eastern side room of the Bomb Storage area) | KEY: Ted Strayer's, Dukov's and Dave's special keys (wiki only; matches the earlier-phase launch-control gate record) | progression |
+| 6 | Fort Constantine (UHS 1/4) | Fort Constantine Bomb Storage, the locked room that holds the T-51b power armor (Tara lies against its door) | On a table beside a Fat Man and two Mini Nukes (UHS: in the north-eastern side room of the Bomb Storage area) | KEY: Ted Strayer's, Dukov's and Dave's special keys (wiki only; matches the launch-control gate record) | progression |
 | 15 | Oasis (UHS 2/4) | Oasis, Sunken Chambers (second underground part) | In a wooden crate on the first path to the west, next to a bed in a disorderly former dwelling; ludo.guide and GamerGuides say the Sunken Chambers open only after the Oasis side quest is started (Harold) | ACCESS: quest step (ludo.guide and GamerGuides only; not a reward) | progression |
 | 20 | Rivet City (UHS 9/64) | Broken Bow section, Pinkerton's room or lab | Behind or beside the gurney with the corpse, on a machine next to the medical bed (wiki: behind a skeleton); Broken Bow is reached by swimming under the eastern side of the ship or by a Lockpick of 100 (stated on the ludo.guide and GamerGuides Dean's Electronics page) | OWNED (wiki: must be stolen); ACCESS: swim or Lockpick 100 | none |
 
@@ -253,7 +253,7 @@ _source: P2-research 2026-12-09, refs p2:2,6,8,9,31 · capture: web_fetch · con
 Rows 12 and 19: the UHS rows are matched by description only.
 _source: P2-research 2026-12-09, refs p2:2,6,8,9,31 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Hypothesis -- unverified]
 
-Row 6: the earlier phase recorded the Fort Constantine special keys; only the wiki page repeats them for this copy. The room is also where the T-51b power armor is.
+Row 6: the Fort Constantine special keys are recorded elsewhere in this guide; only the wiki page repeats them for this copy. The room is also where the T-51b power armor is.
 _source: P2-research 2026-12-09, refs p2:2,6,8,9,31 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Confirmed: 4 sources, 1 language]
 
 Row 20: the wiki's "must be stolen" is the only ownership flag among the 25 Medicine copies.
@@ -268,7 +268,7 @@ _source: P2-research 2026-12-09, refs p2:3,5,8,9,29,32 · capture: web_fetch · 
 
 | # | Zone / area (UHS id) | Building or interior | Container or spot, and access inside | Flags | tier |
 |---|---|---|---|---|---|
-| 1 | Anchorage Memorial (UHS 9/5) | Anchorage Memorial Facility (base-game memorial; the DLC Operation: Anchorage adds no skill book per P3) | Medical bay or infirmary on the west side: in a floor safe under a table on the north wall near the x-ray display; wiki: if the access codes were used on the terminal near the Nuka-Cola vending machine, the safe opens remotely | LOCK: Average (50) floor safe; key: none (terminal remote unlock per wiki) | none |
+| 1 | Anchorage Memorial (UHS 9/5) | Anchorage Memorial Facility (base-game memorial; the DLC Operation: Anchorage adds no skill book) | Medical bay or infirmary on the west side: in a floor safe under a table on the north wall near the x-ray display; wiki: if the access codes were used on the terminal near the Nuka-Cola vending machine, the safe opens remotely | LOCK: Average (50) floor safe; key: none (terminal remote unlock per wiki) | none |
 | 2 | Truck on the road east of Andale (wiki, FAQ) = ruined truck bed on a hill north-west of the Nuka-Cola Plant, due west of the diner with the Flamethrower book (ludo.guide, GamerGuides) = "Jackknifed truck" (UHS 8/p) | Open air | On a footlocker in the back of the truck bed among metal crates; the wiki says it is an easy find going north-west and uphill from the Nuka-Cola plant | none | none |
 | 3 | Bethesda Ruins (UHS 6/8) | Bethesda Offices West, top floor (wiki: third floor), southern room with three rigged shotguns | At the bottom of a wooden crate on a desk in the south-western corner, under a steam gauge assembly and other items; jump up on the desk and look down into the crate (FAQ) | none (shotgun traps in the room) | none |
 | 5 | Corvega Factory (UHS 6/7) | Corvega Factory, second part (the ant queen chamber) | Desk in a raised small room at the eastern end of the southern chamber, near the ant queen | none | progression |
@@ -527,5 +527,3 @@ _source: P2-research 2026-12-09, refs p2:29,43 · capture: web_fetch · confiden
 
 Paradise Lost is the 26th Speech skill book that UHS counts: "25 of the 26 Speech skill books are named 'Lying, Congressional Style.' The one you can get in the Museum of History is called 'Paradise Lost.'". So the 25 Lying copies and Paradise Lost are separate items, and Motivational Secrets of the Stars is a 27th that is not placed.
 _source: P2-research 2026-12-09, refs p2:21 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
-
-## Gaps
