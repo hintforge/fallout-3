@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-16
 **research_run:** P1 2026-12-09 (base game); P3 2026-12-16 (the 14 Broken Steel perks at levels 22-30 and the add-on quest perks, section "Add-on perks" at the end; refs `p3:` resolve in `sources/p3_references.md`)
 
-Complete skill and perk tables for a later character planner. Source numbers resolve in `sources/p1_references.md`. Nearly all rows rest on one wiki (Fallout wiki / Nukapedia, ref 200 for perks, 201 for skills); a few rows have a second publication (GamesRadar, GamePressure, GameBanshee) and are called out. Formulas for attributes and skill starts are in `mechanics.md`.
+Complete skill and perk tables. Source numbers resolve in `sources/p1_references.md`. Nearly all rows rest on one wiki (Fallout wiki / Nukapedia, ref 200 for perks, 201 for skills); a few rows have a second publication (GamesRadar, GamePressure, GameBanshee) and are called out. Formulas for attributes and skill starts are in `mechanics.md`.
 
 ## Skills
 
@@ -147,7 +147,7 @@ _source: P1-research 2026-12-09, refs 200,202,221 · capture: web_fetch · confi
 
 ## Add-on perks
 
-Broken Steel adds 14 regular perks (levels 22 to 30) and raises the level cap from 20 to 30 (cap and XP table in `items/upgrades.md`); the other four add-ons add quest perks only. The add-on's own spoiler flag is on each `_source:` line (`dlc:<name>`); the numeric tiers are the tier of the content. No add-on adds traits or implants in any page read (negative claims, unverified).
+Broken Steel adds 14 regular perks (levels 22 to 30) and raises the level cap from 20 to 30 (cap and XP table in `items/upgrades.md`); the other four add-ons add quest perks only. No add-on adds traits or implants in any page read (negative claims, unverified).
 _source: P3-research 2026-12-16, refs p3:401,402,405 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Confirmed: 3 sources, 1 language]
 
 ### Operation: Anchorage

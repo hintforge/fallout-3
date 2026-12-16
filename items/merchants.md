@@ -155,7 +155,7 @@ Doctor Adami is an add-on doctor (names only; the doctors page says he is only a
 _source: P4-research 2026-12-16, refs p4:9 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
 
 Elliott Tercorien is an add-on doctor (names only; the doctors page lists him at Mothership Zeta).
-_source: P4-research 2026-12-16, refs p4:9 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki] [Single source -- verify · class:community-wiki]
+_source: P4-research 2026-12-16, refs p4:9 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
 ## Discounts and price changes tied to a quest or perk
 

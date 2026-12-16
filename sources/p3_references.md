@@ -1,8 +1,8 @@
 # Fallout 3 -- P3 reference list (resolves the `refs p3:` numbers in corpus `_source:` lines)
 
-Source run: one research run (claude-sonnet-5-5, single agent, no sub-agents; started 2026-12-15, stopped, finished 2026-12-16). The numbers are the result's own and do not repeat: Operation: Anchorage 1-13, The Pitt 201-219, Broken Steel 401-409, Point Lookout 601-610, Mothership Zeta 801-803, shared 1001-1004. A `_source:` line that says `refs p3:405` means this file's entry 405. P3 numbers overlap the P1 and P2 numbers in digits only: `refs p2:NN` is `p2_references.md`; `refs NN` with no prefix is `p1_references.md`.
+Pages read for this guide, fetched 2026-12-15 to 2026-12-16. The numbers do not repeat: Operation: Anchorage 1-13, The Pitt 201-219, Broken Steel 401-409, Point Lookout 601-610, Mothership Zeta 801-803, shared 1001-1004. A `_source:` line that says `refs p3:405` means this file's entry 405. These numbers overlap those in `p1_references.md` and `p2_references.md` in digits only: `refs p2:NN` is `p2_references.md`; `refs NN` with no prefix is `p1_references.md`.
 
-Publication grouping used for source counts (every page of one site is ONE source): Nukapedia family = every `fallout.fandom.com` page, the `fallout-archive.fandom.com` archive copy [403] and any Fandom language edition (one source); Gamer Guides [9] (ludo.guide copies it and counts with it); gamepressure [10, 12, 202, 203, 211, 213-216, 218, 219, 401, 404] (one site, a Polish publisher's English edition, counted as English); Super Cheats [402, 407]; StopGame (Russian) [11]; gameswelt.de (German) [217]; StrategyWiki [207, a stub quoted only at summary level]; the three platform-statement pages [1002, 1003, 1004] (Steam Community, change.org, SteamDB; search snippets only, not fetched). Every Fandom page cited together counts once, so a line citing only Fandom numbers is single-source whatever the result's own label said.
+Publication grouping used for source counts (every page of one site is ONE source): Nukapedia family = every `fallout.fandom.com` page, the `fallout-archive.fandom.com` archive copy [403] and any Fandom language edition (one source); Gamer Guides [9] (ludo.guide copies it and counts with it); gamepressure [10, 12, 202, 203, 211, 213-216, 218, 219, 401, 404] (one site, a Polish publisher's English edition, counted as English); Super Cheats [402, 407]; StopGame (Russian) [11]; gameswelt.de (German) [217]; StrategyWiki [207, a stub quoted only at summary level]; the three platform-statement pages [1002, 1003, 1004] (Steam Community, change.org, SteamDB; search snippets only, not fetched). Every Fandom page cited together counts once, so a line citing only Fandom numbers is single-source.
 
 Operation: Anchorage
 1. https://fallout.fandom.com/wiki/Operation:_Anchorage_(add-on) (English; 2026-12-15)
@@ -74,9 +74,9 @@ Shared
 1003. https://www.change.org/p/add-steam-achievements-to-fallout-3-goty (English; surfaced by search 2026-12-16, not fetched)
 1004. https://steamdb.info/patchnotes/7447090 (English; surfaced by search 2026-12-16, not fetched)
 
-Fetched by the ingestion session on 2026-12-16 for the platform recount (step 8); cited in `achievements.md` and the build's completeness check by address, not by number:
-- https://steamcommunity.com/stats/22370/achievements -- returned "No stats are available at this time." (fetched with WebFetch)
-- https://www.trueachievements.com/game/Fallout-3/achievements -- Xbox 360 / Games for Windows LIVE list, 72 achievements, full list shown (WebFetch returned HTTP 403; read through the local browser fetch tool, verdict ok)
-- https://strategywiki.org/wiki/Fallout_3/Achievements_and_trophies -- 50 base plus 22 add-on names (local browser fetch, verdict ok)
+Fetched on 2026-12-16 for the platform recount; cited in `achievements.md` by address, not by number:
+- https://steamcommunity.com/stats/22370/achievements -- returned "No stats are available at this time."
+- https://www.trueachievements.com/game/Fallout-3/achievements -- Xbox 360 / Games for Windows LIVE list, 72 achievements, full list shown (read in full)
+- https://strategywiki.org/wiki/Fallout_3/Achievements_and_trophies -- 50 base plus 22 add-on names (read in full)
 
-Research-run notes that apply to every P3 line: one research run with no second tool to compare; no video segment for any add-on; no non-English page read for Broken Steel, Point Lookout or Mothership Zeta; the Steam-status statement rests on search snippets (refs 1002-1004), not on fetched pages.
+Notes that apply to every add-on line: one research pass; no video segment for any add-on; no non-English page read for Broken Steel, Point Lookout or Mothership Zeta; the Steam-status statement rests on search snippets (refs 1002-1004), not on fetched pages.

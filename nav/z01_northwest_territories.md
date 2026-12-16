@@ -30,7 +30,7 @@ _source: P2-research 2026-12-09, refs p2:127,156 · capture: web_fetch · confid
 
 ## Optional branches, confusions and soft-lock warnings
 
-Optional / confusions: Fort Constantine's first-floor loot (Grognak the Barbarian in a Hard-locked storage room east side of the personnel offices) is optional. Soft-lock: Mister Crowley can get stuck in bomb storage and Lockpick 100 is required for the door. WKML's cistern south of the main building holds the Explosives bobblehead (5.1).
+Optional / confusions: Fort Constantine's first-floor loot (Grognak the Barbarian in a Hard-locked storage room east side of the personnel offices) is optional. Soft-lock: Mister Crowley can get stuck in bomb storage and Lockpick 100 is required for the door. WKML's cistern south of the main building holds the Explosives bobblehead.
 _source: P2-research 2026-12-09, refs p2:76,77,127 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
 ## Map data: printed coordinates
@@ -62,7 +62,7 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 
 | Id | Place | Lat/Lon | GP | Fast-travel unlock; special | tier |
 |---|---|---|---|---|---|
-| 1.01 | Raven Rock | -28/28 | 1 | discovered once in The American Dream; cannot re-enter (earlier phase) | story |
+| 1.01 | Raven Rock | -28/28 | 1 | discovered once in The American Dream; cannot re-enter | story |
 
 _source: P2-research 2026-12-09, refs p2:94,101 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · missable: yes_ [Confirmed: 2 sources, 1 language]
 

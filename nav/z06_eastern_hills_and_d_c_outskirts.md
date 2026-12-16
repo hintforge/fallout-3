@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places
 
-Places: 6.01 AntAgonizer's Lair; 6.02 Canterbury Commons; 6.03 Scrapyard; 6.04 Wheaton Armory; 6.05 Corvega Factory; 6.06 Vault 108; 6.07 Bethesda Ruins; 6.08 Chryslus Building; 6.09 Rock Creek Caverns; 6.10 Friendship Heights Metro Station; 6.11 National Guard Depot; secondary 6.G, 6.P, 6.AA, E6.07 (Enclave camp on a bridge). (The brief's earlier-phase note puts Vault 108 at 6.06, Bethesda Ruins at 6.07 and the Depot at 6.11, consistent.)
+Places: 6.01 AntAgonizer's Lair; 6.02 Canterbury Commons; 6.03 Scrapyard; 6.04 Wheaton Armory; 6.05 Corvega Factory; 6.06 Vault 108; 6.07 Bethesda Ruins; 6.08 Chryslus Building; 6.09 Rock Creek Caverns; 6.10 Friendship Heights Metro Station; 6.11 National Guard Depot; secondary 6.G, 6.P, 6.AA, E6.07 (Enclave camp on a bridge).
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
 ## Entry and exit edges

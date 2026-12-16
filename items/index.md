@@ -3,7 +3,7 @@
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
 
-Item, weapon and equipment notes, split by content category. Populated at P1 ingestion (base game), extended at P2 with container-level locations, at P3 with the add-on items, perks and the level-30 XP table, and at P4 with the general gear lists (weapons, armor, ammunition, consumables), merchants and workbenches.
+Item, weapon and equipment notes, split by content category. Covers the base game with container-level locations, the add-on items, perks and the level-30 XP table, the general gear lists (weapons, armor, ammunition, consumables), merchants and workbenches.
 
 | File | Contents | Status |
 |---|---|---|

@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places, gates and edges (stub zone)
 
-Places: Vernon East/Takoma Park; Takoma Park Exterior; NiftyThrifty (13.02 in the FAQ; Little Leaguer cap, 5.4); Auto Shop (Takoma Motors); Takoma Industrial Factory. Gate: entered only from Vernon Square. The behemoth near Takoma Industrial and the Auto Shop mini-nuke on its body (5.8).
+Places: Vernon East/Takoma Park; Takoma Park Exterior; NiftyThrifty (13.02 in the FAQ; Little Leaguer cap); Auto Shop (Takoma Motors); Takoma Industrial Factory. Gate: entered only from Vernon Square. The behemoth near Takoma Industrial and the Auto Shop mini-nuke on its body.
 _source: P2-research 2026-12-09, refs p2:94,122,139,149 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 4 sources, 1 language]
 
 ## Map data: printed coordinates

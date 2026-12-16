@@ -21,10 +21,10 @@ _source: P1-research 2026-12-09, refs 109,110,125 · capture: web_fetch · confi
 
 `sections/main_quest.md` (A3, A5, A6).
 
-## Additions at P2
+## Also in other files
 
-Back-pointers from the P2 pass: each entry names the file that holds the full claim.
+Each entry names the file that holds the full claim.
 
-In `nav/z09_exterior_d_c_metropolitan_ruins.md`: Soft-lock: Doctor Li leaves the game once Project Purity activates (outfit missed, 5.4).
+In `nav/z09_exterior_d_c_metropolitan_ruins.md`: Soft-lock: Doctor Li leaves the game once Project Purity activates (outfit missed).
 _source: P2-research 2026-12-09, refs p2:113 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story · missable: yes · entity: madison-li · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 

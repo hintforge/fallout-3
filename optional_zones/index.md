@@ -3,7 +3,7 @@
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
 
-Side content keyed to parent zone ids from `nav/architecture.md`: optional interiors, settlements and side areas outside the main path. The P2 sources describe these areas inside the per-zone gate lists, so no separate optional-zone files were written: each optional area below is a section of its parent zone file (see its "Optional branches, confusions and soft-lock warnings" and "Sequential gates" sections). A separate file per optional area is not warranted until a source gives more than a gate list for one. Base game only; DLC areas arrive in P3.
+Side content keyed to parent zone ids from `nav/architecture.md`: optional interiors, settlements and side areas outside the main path. The sources describe these areas inside the per-zone gate lists, so no separate optional-zone files were written: each optional area below is a section of its parent zone file (see its "Optional branches, confusions and soft-lock warnings" and "Sequential gates" sections). A separate file per optional area is not warranted until a source gives more than a gate list for one. Base game only.
 
 | Optional area | Parent zone | Where it is described | Status |
 |---|---|---|---|

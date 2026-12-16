@@ -1,6 +1,6 @@
 # Fallout 3 -- P1 reference list (resolves the `refs:` numbers in corpus `_source:` lines)
 
-Source run: one research run (claude-sonnet-5-5 lead with four sub-agent slices). All pages fetched 2026-12-09 unless noted. Numbers are not contiguous: S1 = 100-126, S2 = 200-229, S3 = 300-330, S4 = 400-440. A corpus `_source:` line carries `refs: <numbers>`; look the number up here. Raw page text for most of these was saved during the build and is not shipped (many saved files are condensed excerpts).
+Pages read for this guide, fetched 2026-12-09 unless noted. Numbers are not contiguous (100-126, 200-229, 300-330, 400-440). A corpus `_source:` line carries `refs: <numbers>`; look the number up here.
 
 Publication grouping for source counts (every page of one site is ONE source): Nukapedia = `fallout.fandom.com` (all language editions and all pages); StrategyWiki = `strategywiki.org`; GamePressure = `gamepressure.com`; GamesRadar = `gamesradar.com`; GameBanshee = `gamebanshee.com`; PCGamingWiki = `pcgamingwiki.com`; Nexus Mods = `nexusmods.com` (mod pages and forums are one publication); TrueAchievements = `trueachievements.com`; PlayStation LifeStyle = `playstationlifestyle.net`; ludo.guide; Carl's Guides = `carlsguides.com`; GameStar = `gamestar.de`; GIGA = `giga.de`; Gameswelt = `gameswelt.de`; GRYOnline = `gry-online.pl`; PC Gamer; NME; TechRaptor; ModDB; Steam Community forums.
 

@@ -6,8 +6,8 @@
 
 Per-copy locations for the skill-book titles that teach Science, Sneak, Medicine, Repair, Speech and Barter, plus the two single-copy Speech titles. Part 2 (Explosives, Melee Weapons, Small Guns, Energy Weapons, Unarmed, and the Flamethrower count) is `skill_books_combat.md`. Tumblers Today (Lockpick) and the Flamethrower title's first transcription are in `collectibles.md`. Rows are grouped by how many independent publications back them; the `#` column is the copy number used in the notes under each table. Spoiler note: location cells can name quest-bound or late-game places; each row has its own `tier`.
 
-**Skill-book flag legend.** Flags used in every per-copy table of this section: OWNED = taking the copy counts as theft (karma loss; wiki wording "must be stolen"); QUEST = handed over as a quest reward; PERK = only reachable with a perk (Lawbringer, Contract Killer); BOMB = depends on the Megaton choice in The Power of the Atom (disarm versus detonate); LEVEL = spawns only at a character level (Duck and Cover! at level 9); LOCK/KEY = a skill-locked or key-locked container, with the lock tier as printed by the source (Average 50, Hard 75, Very Hard 100 on the wiki scale) and the key if a source names it. "none" in the flag column means no source reports a gate or ownership flag for that copy. Source counting: ludo.guide and GamerGuides count as ONE source, because the ludo.guide text follows the GamerGuides text step for step and nearly word for word (checked on both pages for the two titles below); the other sources are the Fallout wiki (fallout.fandom.com), UHS Hints (zone-indexed list, ids written "UHS z/sub"; its zone number matches this report's zone grid at zone level, for example Fort Constantine z1, Megaton z8, Vault 108 z6, but its sub-ids differ from the Prima ids for some places) and a 2008 player FAQ on GameRevolution. Every source read for these two titles is English, so no row can reach "2 languages"; the non-English search is reported under Slice gaps. Every fact below is `vector: item` unless a row says otherwise; no map coordinates are published by any page read, so every row is `[coordinates unknown]`.
-_source: P2-research 2026-12-09, derived from earlier-phase corpus (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · entity: karma · entity-status: unspecified_
+**Skill-book flag legend.** Flags used in every per-copy table of this section: OWNED = taking the copy counts as theft (karma loss; wiki wording "must be stolen"); QUEST = handed over as a quest reward; PERK = only reachable with a perk (Lawbringer, Contract Killer); BOMB = depends on the Megaton choice in The Power of the Atom (disarm versus detonate); LEVEL = spawns only at a character level (Duck and Cover! at level 9); LOCK/KEY = a skill-locked or key-locked container, with the lock tier as printed by the source (Average 50, Hard 75, Very Hard 100 on the wiki scale) and the key if a source names it. "none" in the flag column means no source reports a gate or ownership flag for that copy. Source counting: ludo.guide and GamerGuides count as ONE source, because the ludo.guide text follows the GamerGuides text step for step and nearly word for word (checked on both pages for the two titles below); the other sources are the Fallout wiki (fallout.fandom.com), UHS Hints (zone-indexed list, ids written "UHS z/sub"; its zone number matches this guide's zone grid at zone level, for example Fort Constantine z1, Megaton z8, Vault 108 z6, but its sub-ids differ from the Prima ids for some places) and a 2008 player FAQ on GameRevolution. Every source read for these two titles is English, so no row can reach "2 languages"; the non-English search is reported under Gaps. Every fact below is `vector: item` unless a row says otherwise; no map coordinates are published by any page read, so every row is `[coordinates unknown]`.
+_source: P2-research 2026-12-09, derived from other claims in this guide (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · entity: karma · entity-status: unspecified_
 > see reputation/karma.md for full summary
 
 ## Big Book of Science (Science; +1 point, +2 with Comprehension)
@@ -63,7 +63,7 @@ _source: P2-research 2026-12-09, refs p2:9,22,24,26,27 · capture: web_fetch · 
 
 | # | Zone / area (UHS id) | Building or interior | Container or spot, and access inside | Flags | tier |
 |---|---|---|---|---|---|
-| 15 | Jury Street Metro station area (UHS 8/d "Drainage Chamber", mapping to this copy is my reading) | Radio Signal Oscar Tango drainage chamber, reached by a manhole south-south-west of Jury Street Metro | On a desk in the upstairs room (UHS: on the ham-radio table in the big room) | none | none |
+| 15 | Jury Street Metro station area (UHS 8/d "Drainage Chamber", mapping to this copy is an inference) | Radio Signal Oscar Tango drainage chamber, reached by a manhole south-south-west of Jury Street Metro | On a desk in the upstairs room (UHS: on the ham-radio table in the big room) | none | none |
 
 _source: P2-research 2026-12-09, refs p2:9,22,24,26,27 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Hypothesis -- unverified]
 
@@ -83,7 +83,7 @@ _source: P2-research 2026-12-09, refs p2:9,22,24,26 · capture: web_fetch · con
 Row 13: container (ludo.guide, GamerGuides, UHS) versus truck (wiki, FAQ). All agree on the dead scientist at the Greener Pastures Disposal Site.
 _source: P2-research 2026-12-09, refs p2:4,9,22,24,26,27,29 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
-Row 22 respawn: the wiki says the researcher respawns every 73 hours and resets his inventory, so the book can be taken repeatedly; he flees rather than fights and can glitch out of reach. UHS says "every few days" and "every 3 to 5 days", and that he always respawns alive. The interval wording differs (73 hours is about 3 days; UHS gives a 3-to-5-day range), so the interval is; that the copy respawns is agreed. This is the only respawning source named for this title; whether the 24 fixed containers refill is not stated by any page read.
+Row 22 respawn: the wiki says the researcher respawns every 73 hours and resets his inventory, so the book can be taken repeatedly; he flees rather than fights and can glitch out of reach. UHS says "every few days" and "every 3 to 5 days", and that he always respawns alive. The interval wording differs (73 hours is about 3 days; UHS gives a 3-to-5-day range), so the interval is unresolved; that the copy respawns is agreed. This is the only respawning source named for this title; whether the 24 fixed containers refill is not stated by any page read.
 _source: P2-research 2026-12-09, refs p2:24,27 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 Row 23 and row 18 are the only bomb-linked copies. The Tenpenny suite copy needs the detonate branch plus buying the theme; the wiki's "only 24 books are available" line also says the Megaton house (disarm branch) does not give a Science copy. The Moira copy is quest-given and stays available on a normal run before the bomb decision is reached; sources do not say what happens to it if Megaton is detonated first.
@@ -101,7 +101,7 @@ _source: P2-research 2026-12-09, refs p2:24 · capture: web_fetch · confidence:
 
 ## Chinese Army: Special Ops Training Manual (Sneak; +1 point, +2 with Comprehension)
 
-Expected total: 25. Located count: 25 of 25 at container level (ludo.guide, GamerGuides, the wiki and UHS each list 25 and the rows match one to one); the 2008 FAQ lists 21. Wiki overview: no copy of this title is flagged perk-gated, bomb-dependent or level-gated. In-game value: the wiki gives +1 Sneak (+2 with Comprehension); ludo.guide prints "+10% bonus to Sneak" twice, which disagrees with the wiki's +1 point value. (the +10% reads like a carry-over from another game; the earlier phase found no other Fallout 3 value).
+Expected total: 25. Located count: 25 of 25 at container level (ludo.guide, GamerGuides, the wiki and UHS each list 25 and the rows match one to one); the 2008 FAQ lists 21. Wiki overview: no copy of this title is flagged perk-gated, bomb-dependent or level-gated. In-game value: the wiki gives +1 Sneak (+2 with Comprehension); ludo.guide prints "+10% bonus to Sneak" twice, which disagrees with the wiki's +1 point value. (the +10% reads like a carry-over from another game; no other Fallout 3 value was found).
 _source: P2-research 2026-12-09, refs p2:9,23,25,26,28,29 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 **Rows with two or more publications** (19 rows)
@@ -159,7 +159,7 @@ _source: P2-research 2026-12-09, refs p2:9,23,25,26,28 · capture: web_fetch · 
 
 Notes for Chinese Army: Special Ops Training Manual.
 
-Row 25: ludo.guide and GamerGuides say a bus; the wiki and UHS say a jackknifed freeway truck, east of Regulator HQ and north-north-east of the Wheaton Armory. Same stretch of elevated highway. The Regulator HQ map marker exists only with the Lawbringer perk (earlier-phase fact), so the wiki's "closest marker" label is perk-dependent while the book itself is not perk-gated.
+Row 25: ludo.guide and GamerGuides say a bus; the wiki and UHS say a jackknifed freeway truck, east of Regulator HQ and north-north-east of the Wheaton Armory. Same stretch of elevated highway. The Regulator HQ map marker exists only with the Lawbringer perk, so the wiki's "closest marker" label is perk-dependent while the book itself is not perk-gated.
 _source: P2-research 2026-12-09, refs p2:23,25,26,28 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · entity: regulators · entity-status: unspecified_ [Hypothesis -- unverified]
 > see factions/regulators.md for full summary
 
@@ -176,14 +176,14 @@ _source: P2-research 2026-12-09, refs p2:9 · capture: web_fetch · confidence: 
 Ownership: rows 17, 18 and 19 are the only copies the wiki flags as stolen; ownership is single-source (the FAQ repeats row 19 only).
 _source: P2-research 2026-12-09, refs p2:25 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-Locked containers: rows 3 (Hard), 5, 18 and 21 (Very Hard) are skill-gated; the Very Hard threshold used by the wiki scale is 100 [earlier-phase table]. Keys exist for rows 5 and 18 (see rows). Respawn behaviour for these static containers is not stated by any page read `[location inventory incomplete]` for respawn only; the 25 locations themselves are complete.
+Locked containers: rows 3 (Hard), 5, 18 and 21 (Very Hard) are skill-gated; the Very Hard threshold used by the wiki scale is 100. Keys exist for rows 5 and 18 (see rows). Respawn behaviour for these static containers is not stated by any page read `[location inventory incomplete]` for respawn only; the 25 locations themselves are complete.
 _source: P2-research 2026-12-09, refs p2:9,23,25,26,28 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 4 sources, 1 language]
 
-Slice gaps for 5.2 (SB1). No non-English page with per-copy lists for these two titles was readable: the GRYOnline.pl atlas pages read (world map and sectors 7 and 8) list places only, and its forum comment repeats the "25 per skill, 24 for Barter" count without locations; the GameStar.de collectibles page was blocked by a Cloudflare challenge and was not bypassed; the Chinese Fandom page found for Big Book of Science lists Fallout 1 and 2 copies only. No video or Reddit source was reached for these two titles. No map coordinates exist on any page read. Respawn of static containers is not covered by any source.
+Gaps. No non-English page with per-copy lists for these two titles was readable: the GRYOnline.pl atlas pages read (world map and sectors 7 and 8) list places only, and its forum comment repeats the "25 per skill, 24 for Barter" count without locations; the GameStar.de collectibles page was blocked by a Cloudflare challenge and was not bypassed; the Chinese Fandom page found for Big Book of Science lists Fallout 1 and 2 copies only. No video or Reddit source was reached for these two titles. No map coordinates exist on any page read. Respawn of static containers is not covered by any source.
 
 ## D.C. Journal of Internal Medicine (Medicine; +1 point, +2 with Comprehension)
 
-Expected total: 25 placed copies, no respawning source (the wiki shows plain "25" and form ID 00034043; only Big Book of Science and the Flamethrower book show "25-∞"). Located count: 25 of 25 at container level; ludo.guide and GamerGuides (one source), the wiki and UHS each list 25 rows and the rows match one to one (anchor-name differences in the notes); the 2008 FAQ lists 17 lines, every one of which maps to a row. No Medicine copy carries a bomb, perk, quest-reward or level flag in the wiki overview. Spoiler: every row `none` unless stated. Point value: ludo.guide states "+3 Medicine"; the wiki states +1 (+2 with Comprehension); the earlier phase found +3 is a Fallout: New Vegas value, so ludo.guide's number is treated as wrong.
+Expected total: 25 placed copies, no respawning source (the wiki shows plain "25" and form ID 00034043; only Big Book of Science and the Flamethrower book show "25-∞"). Located count: 25 of 25 at container level; ludo.guide and GamerGuides (one source), the wiki and UHS each list 25 rows and the rows match one to one (anchor-name differences in the notes); the 2008 FAQ lists 17 lines, every one of which maps to a row. No Medicine copy carries a bomb, perk, quest-reward or level flag in the wiki overview. Spoiler: every row `none` unless stated. Point value: ludo.guide states "+3 Medicine"; the wiki states +1 (+2 with Comprehension); +3 is a Fallout: New Vegas value, so ludo.guide's number is treated as wrong.
 _source: P2-research 2026-12-09, refs p2:2,6,8,9,29,31 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 **Rows with two or more publications** (17 rows)
@@ -342,7 +342,7 @@ _source: P2-research 2026-12-09, refs p2:3,5,8,9,32 · capture: web_fetch · con
 > **Cross-system dependency** -- see `dependencies.md` DEP-013.
 > **Cross-system dependency** -- see `dependencies.md` PON-014.
 
-Located 24 of 24 distinct location rows; the expected count depends on the counting basis (settled below). The sources assign Lying, Congressional Style to Speech; Barter belongs to Tales of a Junktown Jerky Vendor, so a brief that pairs Lying with Barter has the skill wrong. Source key: L = ludo.guide with GamerGuides (one source); W = wiki; U = UHS; F = 2008 FAQ (19 locations known). `vector: item`; `spoiler: none` unless stated; `[coordinates unknown]`.
+Located 24 of 24 distinct location rows; the expected count depends on the counting basis (settled below). The sources assign Lying, Congressional Style to Speech; Barter belongs to Tales of a Junktown Jerky Vendor, so a source that pairs Lying with Barter has the skill wrong. Source key: L = ludo.guide with GamerGuides (one source); W = wiki; U = UHS; F = 2008 FAQ (19 locations known). `vector: item`; `spoiler: none` unless stated; `[coordinates unknown]`.
 _source: P2-research 2026-12-09, refs p2:9,12,15,18,21 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 4 sources, 1 language]
 
 Count settled:
@@ -375,7 +375,7 @@ _source: P2-research 2026-12-09, refs p2:12,15,18,21 · capture: web_fetch · co
 
 _source: P2-research 2026-12-09, refs p2:15 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Single source -- verify · class:community-wiki]
 
-So the wiki's "23-25" range is three counting bases of one set: 23 per playthrough, 24 distinct locations, 25 with either Paradise Lost or the respawn entry. W also says the Tenpenny ghoul-attack respawn "could grant 1 or 2 additional copies"; no other source reports that count .
+So the wiki's "23-25" range is three counting bases of one set: 23 per playthrough, 24 distinct locations, 25 with either Paradise Lost or the respawn entry. W also says the Tenpenny ghoul-attack respawn "could grant 1 or 2 additional copies"; no other source reports that count.
 _source: P2-research 2026-12-09, refs p2:15 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 **Rows with two or more publications** (23 rows)
@@ -419,7 +419,7 @@ _source: P2-research 2026-12-09, refs p2:9,12,15,18,21 · capture: web_fetch · 
 
 Notes for Lying, Congressional Style.
 
-L1, Tenpenny Tower respawn: U lists the Allistair Tenpenny copy twice, the second time "during ghoul attack on misc quest 'Tenpenny Tower'"; W says the copy "respawns only during the feral ghoul attack" and the respawn glitch "could grant 1 or 2 additional copies".; `missable`: not stated.
+L1, Tenpenny Tower respawn: U lists the Allistair Tenpenny copy twice, the second time "during ghoul attack on misc quest 'Tenpenny Tower'"; W says the copy "respawns only during the feral ghoul attack" and the respawn glitch "could grant 1 or 2 additional copies". `missable`: not stated.
 _source: P2-research 2026-12-09, refs p2:15,21 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 L2, Vault 108: L says the book sits on the table opposite the Charisma bobblehead's table; W and F say the same room. Read as consistent; not scored as a contradiction.
@@ -435,11 +435,11 @@ _source: P2-research 2026-12-09, refs p2:9,12,15,18 · capture: web_fetch · con
 L5: F counted 19 locations in 2008 and omits Meresti, the Scrapyard office, Takoma Industrial, the Tenpenny own-suite copy, Seward Square and Dupont Circle Station; it is incomplete for this title.
 _source: P2-research 2026-12-09, refs p2:9 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-Slice gaps (SB3). No non-English page with per-copy lists for these three titles was readable: a Polish, German and Russian search returned English pages only, and the Russian and Polish Fandom wikis have no page for Lying, Congressional Style (both returned "page does not exist", checked 2026-12-09); GameStar.de's collectibles guide was blocked by a Cloudflare challenge (verdict "blocked", not bypassed). No video or Reddit source was reached. No source page gives map coordinates; the only position datum is the F world-map count in Guns and Bullets row 14. The ludo.guide pages are a close copy of the GamerGuides pages (identical text checked on Grognak, Guns and Bullets and Lying), so they count as one source throughout. Firecrawl calls: 0.
+Gaps. No non-English page with per-copy lists for these three titles was readable: a Polish, German and Russian search returned English pages only, and the Russian and Polish Fandom wikis have no page for Lying, Congressional Style (both returned "page does not exist", checked 2026-12-09); GameStar.de's collectibles guide was blocked by a Cloudflare challenge (blocked, not bypassed). No video or Reddit source was reached. No source page gives map coordinates; the only position datum is the F world-map count in Guns and Bullets row 14. The ludo.guide pages are a close copy of the GamerGuides pages (identical text checked on Grognak, Guns and Bullets and Lying), so they count as one source throughout.
 
 ## Tales of a Junktown Jerky Vendor (Barter; +1 point, +2 with Comprehension)
 
-Expected total: the wiki types table says "23-24" and the per-title page says "only 23 copies ... (24 with the Tenpenny Tower glitch [clarification needed]) as opposed to the regular 25"; UHS states "All 24" and lists 24 lines; ludo.guide lists 23. Settled: 23 fixed copies plus 1 conditional second Tenpenny Tower copy that appears during the feral ghoul attack (row 12) = 24 pickups. Why 23 and not 25 like the other titles is stated by no page: that the game simply places fewer. Located: 23 of 23 fixed (plus the conditional repeat) at container level. Source key: L = ludo.guide with GamerGuides (one source); W = Fallout wiki; U = UHS Barter list. Every row `vector: item`, `[coordinates unknown]`, English only. Rows are in UHS order; row 12 is the conditional repeat and is not one of the 23.
+Expected total: the wiki types table says "23-24" and the per-title page says "only 23 copies ... (24 with the Tenpenny Tower glitch [clarification needed]) as opposed to the regular 25"; UHS states "All 24" and lists 24 lines; ludo.guide lists 23. Settled: 23 fixed copies plus 1 conditional second Tenpenny Tower copy that appears during the feral ghoul attack (row 12) = 24 pickups. Why 23 and not 25 like the other titles is stated by no page; the game may simply place fewer. Located: 23 of 23 fixed (plus the conditional repeat) at container level. Source key: L = ludo.guide with GamerGuides (one source); W = Fallout wiki; U = UHS Barter list. Every row `vector: item`, `[coordinates unknown]`, English only. Rows are in UHS order; row 12 is the conditional repeat and is not one of the 23.
 _source: P2-research 2026-12-09, refs p2:29,35,39,45,47 · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Hypothesis -- unverified]
 
 **Rows with two or more publications** (18 rows)
@@ -495,13 +495,13 @@ _source: P2-research 2026-12-09, refs p2:39,47 · capture: web_fetch · confiden
 Row 5 gate: L and U say Head of State; W says Head of State and The Waters of Life; U adds the first two sets of main quests; container differs (table versus boards by a mattress).
 _source: P2-research 2026-12-09, refs p2:35,39,45,47 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game_ [Contradicted across sources -- see notes]
 
-Rows 7, 14, 16: nearest-place names differ among the three lineages but the descriptions agree (northernmost shack with a burned book; burned books by a bed or mattress, where L sends you on from the Dean's Electronics truck east of Andale, U names "Treehouse and truck" and W names the treehouse between Andale and Fairfax Ruins; barrel container by Mama Dolce's). I treat each as one copy; the identity is because no page connects the names.
+Rows 7, 14, 16: nearest-place names differ among the three lineages but the descriptions agree (northernmost shack with a burned book; burned books by a bed or mattress, where L sends you on from the Dean's Electronics truck east of Andale, U names "Treehouse and truck" and W names the treehouse between Andale and Fairfax Ruins; barrel container by Mama Dolce's). Each is treated as one copy; the identity is unverified because no page connects the names.
 _source: P2-research 2026-12-09, refs p2:35,39,45,47 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Hypothesis -- unverified]
 
 Row 20: two lineages (W, U) say on top of the safe, one (L) says inside it with an Average lock.
 _source: P2-research 2026-12-09, refs p2:35,39,45,47 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
-Reward value: ludo.guide states "+3 bonus to your Barter skill", contradicting the wiki +1 (+2 with Comprehension) and UHS's 1 point., `vector: mechanic`,.
+Reward value: ludo.guide states "+3 bonus to your Barter skill", contradicting the wiki +1 (+2 with Comprehension) and UHS's 1 point.
 _source: P2-research 2026-12-09, refs p2:35,39,50 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 Ownership: no row is flagged "must be stolen" in the wiki. No PERK or LEVEL copy; no BOMB copy.
@@ -528,4 +528,4 @@ _source: P2-research 2026-12-09, refs p2:29,43 · capture: web_fetch · confiden
 Paradise Lost is the 26th Speech skill book that UHS counts: "25 of the 26 Speech skill books are named 'Lying, Congressional Style.' The one you can get in the Museum of History is called 'Paradise Lost.'". So the 25 Lying copies and Paradise Lost are separate items, and Motivational Secrets of the Stars is a 27th that is not placed.
 _source: P2-research 2026-12-09, refs p2:21 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-## Slice gaps (SB4)
+## Gaps

@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-16
 **research_run:** P1 2026-12-09 (addiction rules, radiation items); P4 2026-12-16 (food, drink, alcohol, chem and medical item tables, addiction numbers row by row, cures; source numbers resolve in `sources/p4_references.md`)
 
-What P1 captured: the addiction and withdrawal rules and the radiation items. System rules are in `mechanics.md`; Nuka-Cola Quantum details in `items/collectibles.md`. Source numbers resolve in `sources/p1_references.md`.
+What this file covers: the addiction and withdrawal rules and the radiation items. System rules are in `mechanics.md`; Nuka-Cola Quantum details in `items/collectibles.md`. Source numbers resolve in `sources/p1_references.md`.
 
 ## Withdrawal table (Fallout 3)
 
@@ -167,7 +167,7 @@ _source: P4-research 2026-12-16, refs p4:3,14,18 · capture: web_fetch · confid
 
 ### Addiction numbers row by row (P4)
 
-Source: the wiki's "Addiction" page, Fallout 3 section, against its own New Vegas table on the same page (entry 4; one publication; the held withdrawal table above was not opened by the research run). How the page defines the numbers: "Risk is a base chance of addiction per use, and only applies to alcohol items in Fallout 3. UMON is an accumulating chance of addiction. Duration is the length of time required to pass without consuming the drug for the accumulated UMON value to be reduced." "An accumulated value of 75 seems to equate to +1% addiction chance (added, not multiplied), whereas a value of 175 seems to be equivalent to a +100% chance" (the page's own hedge, "seems"). "Items not listed in this table are not addictive in Fallout 3; this includes Rad-X, RadAway, and some other substances."
+Source: the wiki's "Addiction" page, Fallout 3 section, against its own New Vegas table on the same page (entry 4; one publication; the held withdrawal table above was not opened). How the page defines the numbers: "Risk is a base chance of addiction per use, and only applies to alcohol items in Fallout 3. UMON is an accumulating chance of addiction. Duration is the length of time required to pass without consuming the drug for the accumulated UMON value to be reduced." "An accumulated value of 75 seems to equate to +1% addiction chance (added, not multiplied), whereas a value of 175 seems to be equivalent to a +100% chance" (the page's own hedge, "seems"). "Items not listed in this table are not addictive in Fallout 3; this includes Rad-X, RadAway, and some other substances."
 _source: P4-research 2026-12-16, refs p4:4 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 | Item (class) | Fallout 3 page: risk / duration / UMON / withdrawal | New Vegas page: same fields | Same? |
@@ -188,7 +188,7 @@ _source: P4-research 2026-12-16, refs p4:4 · capture: web_fetch · confidence: 
 
 _source: P4-research 2026-12-16, refs p4:4 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-Result: the Fallout 3 column matches the New Vegas column on 11 of 12 shared rows; Ultrajet differs in the Strength penalty, and the Quantum row exists only for Fallout 3. That the two games' numbers are identical is also what a copy would produce, so the match does not prove independence. SuperCheats' items page gives only yes or no and contradicts the wiki on four rows (Berry, Grape and Orange Mentats and Fire ant nectar listed addictive); it gives no chances or withdrawals. Both pages list plain Mentats as addictive, so the P1 patch-changelog claim of a 0% chance is not supported by either.
+Result: the Fallout 3 column matches the New Vegas column on 11 of 12 shared rows; Ultrajet differs in the Strength penalty, and the Quantum row exists only for Fallout 3. That the two games' numbers are identical is also what a copy would produce, so the match does not prove independence. SuperCheats' items page gives only yes or no and contradicts the wiki on four rows (Berry, Grape and Orange Mentats and Fire ant nectar listed addictive); it gives no chances or withdrawals. Both pages list plain Mentats as addictive, so the patch-changelog claim of a 0% chance is not supported by either.
 _source: P4-research 2026-12-16, refs p4:4,18 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
 Cures and rules: addiction in Fallout 3 "is permanent"; a doctor cures it for caps (50 caps): Doc Church (Megaton), Doctor Preston (Rivet City), Doctor Barrows (Underworld), Cutter (Paradise Falls), Doctor Banfield (Tenpenny Tower), Red (Big Town), Lucy (Little Lamplight) and the random wasteland doctor; Sawbones (Citadel) also, for 50 caps; Butcher (Ranger compound) cannot. Doctors cure radiation for 100 caps (same list, without Sawbones). House improvement: "Owning a house in either Megaton or Tenpenny Tower enables no-cost addiction removal if the My First Laboratory house improvement is installed".
@@ -212,7 +212,7 @@ The Pitt: Slop.
 _source: P4-research 2026-12-16, refs p4:3 and p3:201 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:the-pitt_ [Single source -- verify · class:community-wiki]
 
 Broken Steel: Aqua Cura, Aqua Pura, Holy water.
-_source: P4-research 2026-12-16, refs p4:3 and p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki] [Single source -- verify · class:community-wiki]
+_source: P4-research 2026-12-16, refs p4:3 and p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
 ### Where the wiki and SuperCheats disagree (consumables)
 

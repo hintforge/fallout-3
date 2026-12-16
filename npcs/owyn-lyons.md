@@ -17,7 +17,7 @@ Leader of the Brotherhood of Steel in the Capital Wasteland; quest-giver for Pic
 Elder Lyons opens the Citadel's Vault-Tec computer to find a G.E.C.K. and hands out the final quest. His daughter is Sentinel Sarah Lyons (not Sergeant RL-3). He keeps a very-hard-locked safe in the Citadel's B ring that holds the unique weapon Smuggler's End.
 _source: P1-research 2026-12-09, refs 100,108,110,113,302 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: owyn-lyons · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 
-## Additions at P3
+## Add-on notes
 
 In `sections/dlc_broken_steel.md` (Quest 1, bugs): Lyons may vanish from the Citadel (breaks the questline; load an earlier save); several console fixes are documented. Save before finishing the quest (achievement can mis-award on the 360).
 _source: P3-research 2026-12-16, refs p3:408 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel · missable: yes · entity: owyn-lyons · entity-status: friendly_ [Single source -- verify · class:community-wiki]

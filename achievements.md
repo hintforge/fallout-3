@@ -2,11 +2,10 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**stub_source:** Xbox <!-- Xbox 360 list via vgtimes.com, kept as a checklist (the PC and Xbox lists are said to be identical with separate platform ids; the PC list ran through Games for Windows LIVE). This Steam build (1.7.0.4) has NO readable achievement tracking: see "Steam tracking finding" below. -->
+**stub_source:** Xbox <!-- Xbox 360 list via vgtimes.com (the PC and Xbox lists are said to be identical with separate platform ids; the PC list ran through Games for Windows LIVE). This Steam build (1.7.0.4) has NO readable achievement tracking: see "Steam tracking finding" below. -->
 **stub_fetched:** 2026-12-09
-**stub_count:** 72 (50 base game resolved at P1; 22 add-on entries at P3: 19 resolved, 3 unreachable and recorded in `limitations.md`)
-**recount:** partially verified against the platform's equivalent list, 22 of 22 add-on names (P3, 2026-12-16). The Steam Community stats page (https://steamcommunity.com/stats/22370/achievements) was fetched again and returned "No stats are available at this time.", so no live Steam list exists to compare. The 22 add-on names were compared with the Xbox 360 / Games for Windows LIVE list that TrueAchievements prints (all 72 names, fetched in full 2026-12-16; add-on counts 4, 4, 6, 4 and 4) and with StrategyWiki: name sets equal, 0 missing, 0 extra (the stub's three-dot "This Galaxy Ain't Big Enough..." is the page's single-character ellipsis; "Walking With Spirits" and "Into The Pitt" are spelled with capitals on TrueAchievements and in lower case on StrategyWiki). Receipt: the build's completeness check. P1 text, kept: the Steam stats page returned the same message at the P1 research run and at P1 ingestion (2026-12-09). The 50 base-game names match the Xbox 360 / Games for Windows LIVE list on StrategyWiki (50 achievements, 1,000 points) and TrueAchievements (50 base, 1,000 Gamerscore) and the other lists read.
-**completeness receipt:** the build's completeness check (a working note that is not part of this guide)
+**stub_count:** 72 (50 base game, 22 add-on: 19 resolved, 3 unreachable and recorded in `limitations.md`)
+**recount:** partially verified against the platform's equivalent list, 22 of 22 add-on names (2026-12-16). The Steam Community stats page (https://steamcommunity.com/stats/22370/achievements) was fetched again and returned "No stats are available at this time.", so no live Steam list exists to compare. The 22 add-on names were compared with the Xbox 360 / Games for Windows LIVE list that TrueAchievements prints (all 72 names, fetched in full 2026-12-16; add-on counts 4, 4, 6, 4 and 4) and with StrategyWiki: name sets equal, 0 missing, 0 extra (the stub's three-dot "This Galaxy Ain't Big Enough..." is the page's single-character ellipsis; "Walking With Spirits" and "Into The Pitt" are spelled with capitals on TrueAchievements and in lower case on StrategyWiki). The Steam stats page returned the same message on 2026-12-09. The 50 base-game names match the Xbox 360 / Games for Windows LIVE list on StrategyWiki (50 achievements, 1,000 points) and TrueAchievements (50 base, 1,000 Gamerscore) and the other lists read.
 
 ## Why this file exists
 
@@ -758,7 +757,7 @@ _source: P3-research 2026-12-16, refs p3:402,404 · capture: web_fetch · confid
 
 ## Unreachable (DLC; three entries)
 
-Three of the 22 add-on achievements could not be resolved because the research run did not read the page that holds the detail. They stay `scaffold` with `deferred-to: limitations`; each is recorded in `limitations.md` ("P3 ingestion log") with what blocked research. P3 is the last phase of this cascade, so nothing remains deferred to a later phase.
+Three of the 22 add-on achievements could not be resolved because the research did not read the page that holds the detail. They stay `scaffold`; each is recorded in `limitations.md` with what blocked research.
 
 ### Among the Stars
 - **achievement:** among-the-stars
@@ -802,20 +801,20 @@ Three of the 22 add-on achievements could not be resolved because the research r
 
 ## Sources
 
-- Canonical Steam list (returned no data on 2026-12-09, at the research run and at ingestion): https://steamcommunity.com/stats/22370/achievements
-- Mirror used at Stage 0: https://vgtimes.com/games/fallout-3/achievements-and-trophies/xbox-360/ plus the five per-DLC pages beneath it.
-- Lists read at P1: https://www.trueachievements.com/game/Fallout-3/achievements ; https://strategywiki.org/wiki/Fallout_3/Achievements_and_trophies ; https://www.gamepressure.com/fallout3/list-of-achievements/z5168f ; https://www.gamerevolution.com/guides/42160-fallout-3-achievements-list ; https://www.playstationlifestyle.net/2009/03/26/trophy-guide-fallout-3 ; walkthrough https://www.trueachievements.com/walkthroughfull.aspx?walkthroughid=99
+- Canonical Steam list (returned no data on 2026-12-09): https://steamcommunity.com/stats/22370/achievements
+- Mirror: https://vgtimes.com/games/fallout-3/achievements-and-trophies/xbox-360/ plus the five per-DLC pages beneath it.
+- Lists read: https://www.trueachievements.com/game/Fallout-3/achievements ; https://strategywiki.org/wiki/Fallout_3/Achievements_and_trophies ; https://www.gamepressure.com/fallout3/list-of-achievements/z5168f ; https://www.gamerevolution.com/guides/42160-fallout-3-achievements-list ; https://www.playstationlifestyle.net/2009/03/26/trophy-guide-fallout-3 ; walkthrough https://www.trueachievements.com/walkthroughfull.aspx?walkthroughid=99
 - Per-achievement sources are in each entry's `source` line (numbers resolve in `sources/p1_references.md`; `refs p3:` numbers in `sources/p3_references.md`).
-- Fetched at P3 ingestion (2026-12-16) for the platform recount: https://www.trueachievements.com/game/Fallout-3/achievements (72 names, full list) and https://strategywiki.org/wiki/Fallout_3/Achievements_and_trophies; the Steam stats page again returned no stats.
+- Fetched 2026-12-16 for the platform recount: https://www.trueachievements.com/game/Fallout-3/achievements (72 names, full list) and https://strategywiki.org/wiki/Fallout_3/Achievements_and_trophies; the Steam stats page again returned no stats.
 
-## Coverage check (P1 ingestion)
+## Coverage check (base game)
 
-Base game: 50 stubs -- 50 resolved at walkthrough grade (one with a source conflict, The G.O.A.T. Whisperer; five counter achievements at tip grade: Doesn't Play Well with Others, Slayer of Beasts, Silver-Tongued Devil, Data Miner, Keys are for Cowards) -- 0 deferred -- 0 unreachable. Coverage line: partially verified; names unverified against the live platform list because no Steam list exists (see header). The mechanical set-completeness receipt is in the build's completeness check.
+Base game: 50 stubs -- 50 resolved at walkthrough grade (one with a source conflict, The G.O.A.T. Whisperer; five counter achievements at tip grade: Doesn't Play Well with Others, Slayer of Beasts, Silver-Tongued Devil, Data Miner, Keys are for Cowards) -- 0 deferred -- 0 unreachable. Coverage line: partially verified; names unverified against the live platform list because no Steam list exists (see header).
 
-## Coverage check (P4 ingestion, 2026-12-16)
+## Coverage check (add-ons, 2026-12-16)
 
-P4 (core gear) touched one entry: Weaponsmith (the seven schematic weapons, their components and sellers; no change to its trigger). Counts are unchanged: 72 stubs, 69 resolved, 3 unreachable. Set-completeness re-run in the build's completeness check ("P4 re-run"): expected 72, actual 72, missing 0, extra 0, duplicates 0, overlay keys 27, `overlay_without_entry` 0. Recount: all 72 names compared with the TrueAchievements Xbox 360 / Games for Windows LIVE list fetched 2026-12-16 (72 live, 0 missing, 0 extra); the Steam stats page again returned no stats. Coverage line: verified against the platform's equivalent list (72 of 72); unverified against a live Steam list.
+Add-ons: 22 stubs -- 19 resolved (Operation: Anchorage 4, The Pitt 4, Broken Steel 6, Point Lookout 3, Mothership Zeta 2) -- 3 unreachable (Among the Stars: the quest page was not read; Alien Archivist: the alien captive recording list was not read; Bog Walker: a collection whose Point Lookout location list was not read), all recorded in `limitations.md` with `deferred-to: limitations`. Resolution grade: quest-completion entries rest on the Fandom wiki and, for most, a second publication (Gamepressure or Gamer Guides); Mill Worker's contested threshold (10 or 100 ingots) is settled at 100 by the platform lists' own text. Coverage line: partially verified against the platform's equivalent list (the Xbox 360 / Games for Windows LIVE names on TrueAchievements, 22 of 22 add-on names, set equal); unverified against a live Steam list (none exists). Set-completeness check: expected 72, actual 72, missing 0, extra 0, duplicates 0; overlay keys 27, without entry 0.
 
-## Coverage check (P3 ingestion, 2026-12-16)
+## Coverage check (core gear, 2026-12-16)
 
-Add-ons: 22 stubs -- 19 resolved (Operation: Anchorage 4, The Pitt 4, Broken Steel 6, Point Lookout 3, Mothership Zeta 2) -- 0 deferred to a later phase (P3 is the last) -- 3 unreachable (Among the Stars: the quest page was not read; Alien Archivist: the alien captive recording list was not read; Bog Walker: a collection whose Point Lookout location list was not read), all recorded in `limitations.md` with `deferred-to: limitations`. Resolution grade: quest-completion entries rest on the Fandom wiki and, for most, a second publication (Gamepressure or Gamer Guides); Mill Worker's contested threshold (10 or 100 ingots) is settled at 100 by the platform lists' own text. Coverage line: partially verified against the platform's equivalent list (the Xbox 360 / Games for Windows LIVE names on TrueAchievements, 22 of 22 add-on names, set equal); unverified against a live Steam list (none exists). Mechanical receipt (expected 72, actual 72, missing 0, extra 0, duplicates 0; overlay keys 27, without entry 0): the build's completeness check, section "P3 re-run".
+The core-gear research touched one entry: Weaponsmith (the seven schematic weapons, their components and sellers; no change to its trigger). Counts are unchanged: 72 stubs, 69 resolved, 3 unreachable. Set-completeness re-run: expected 72, actual 72, missing 0, extra 0, duplicates 0, overlay keys 27, `overlay_without_entry` 0. Recount: all 72 names compared with the TrueAchievements Xbox 360 / Games for Windows LIVE list fetched 2026-12-16 (72 live, 0 missing, 0 extra); the Steam stats page again returned no stats. Coverage line: verified against the platform's equivalent list (72 of 72); unverified against a live Steam list.

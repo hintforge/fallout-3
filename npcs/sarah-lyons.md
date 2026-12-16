@@ -21,7 +21,7 @@ _source: P1-research 2026-12-09, refs 108,329 · capture: web_fetch · confidenc
 
 The finale is the last chance to do side quests; see `sections/missables.md`.
 
-## Additions at P3
+## Add-on notes
 
 In `sections/dlc_broken_steel.md` (Names kept apart): Broken Steel revisits base-game places and people: the Citadel, Elder Lyons, Sarah Lyons ("Sentinel Lyons"), Liberty Prime, Raven Rock and the Enclave.
 _source: P3-research 2026-12-16, refs p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel · entity: sarah-lyons · entity-status: friendly_ [Single source -- verify · class:community-wiki]

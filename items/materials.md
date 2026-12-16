@@ -10,7 +10,7 @@ _source: P1-research 2026-12-09, refs 303,306,308,309 · capture: web_fetch · c
 Mechanic: one schematic copy builds the weapon at 75% of your Repair skill, two copies 100%, three copies 125% (maximum 100% condition); copies beyond three do nothing. For the bottlecap mine and the Nuka-grenade, extra schematics produce more items per component set instead. A trophy guide says each schematic gives at least 2 chances, some 4.
 _source: P1-research 2026-12-09, refs 303,306,326 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Conflict found at P2: a 2008 text FAQ says one schematic gives a weapon whose condition is 50% of your Repair skill, two equal Repair, three 125% (capped at 100%), not the 75% / 100% / 125% above. Both values are kept (gamepressure only advises at least two schematics). The P2 copy-by-copy list is at the end of this file.
+Conflict: a 2008 text FAQ says one schematic gives a weapon whose condition is 50% of your Repair skill, two equal Repair, three 125% (capped at 100%), not the 75% / 100% / 125% above. Both values are kept (gamepressure only advises at least two schematics). The copy-by-copy list is at the end of this file.
 _source: P2-research 2026-12-09, refs p2:94,88 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
 | Schematic | Junk components | Sources (container level) |
@@ -25,7 +25,7 @@ _source: P2-research 2026-12-09, refs p2:94,88 · capture: web_fetch · confiden
 
 _source: P1-research 2026-12-09, refs 303,306 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 
-(TrueAchievements copies part of the wiki's text; the two-publication count is the report's, kept.)
+(TrueAchievements copies part of the wiki's text.)
 
 No schematic is forced missable (each has a world or merchant source), but merchant sources depend on caravan travel and are not fixed addresses. The Vault 101 clinic Rock-It copy is lost once Vault 101 is sealed after Trouble on the Homefront.
 _source: P1-research 2026-12-09, refs 303,306 · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Hypothesis -- unverified]
@@ -36,17 +36,17 @@ _source: P1-research 2026-12-09, refs 303,306 · capture: derived · confidence:
 > **Cross-system dependency** -- see `dependencies.md` SEQ-007.
 > **Cross-system dependency** -- see `dependencies.md` PON-014.
 
-**Slice W1, part 2. Result: 23 of 23 schematic copies located at container level (7 kinds: Rock-It Launcher 4, Bottlecap mine 4, Dart gun 3, Deathclaw gauntlet 3, Nuka-grenade 3, Railway rifle 3, Shishkebab 3). Four independent English publications give the same total of 23 and the same kind-by-kind counts: gamepressure, GamerGuides (one source), Super Cheats, and the 2008 GameRevolution FAQ.**
+**Result: 23 of 23 schematic copies located at container level (7 kinds: Rock-It Launcher 4, Bottlecap mine 4, Dart gun 3, Deathclaw gauntlet 3, Nuka-grenade 3, Railway rifle 3, Shishkebab 3). Four independent English publications give the same total of 23 and the same kind-by-kind counts: gamepressure, GamerGuides (one source), Super Cheats, and the 2008 GameRevolution FAQ.**
 _source: P2-research 2026-12-09, refs p2:88,89,90,91,92,93,94 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · achievement: weaponsmith · achievement-hidden: unknown · trigger_type: collection_ [Confirmed: 4 sources, 1 language]
 
-What the copies do (FAQ, single source): 1 schematic gives a weapon whose condition is 50% of your Repair skill; 2 schematics: equal to Repair; 3 schematics: 125% of Repair, capped at 100%. vector: mechanic. Gamepressure gives the part lists (identical to the FAQ's) and says "at least two schematics" are recommended.
+What the copies do (FAQ, single source): 1 schematic gives a weapon whose condition is 50% of your Repair skill; 2 schematics: equal to Repair; 3 schematics: 125% of Repair, capped at 100%. Gamepressure gives the part lists (identical to the FAQ's) and says "at least two schematics" are recommended.
 _source: P2-research 2026-12-09, refs p2:88,94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · achievement: weaponsmith · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:editorial-en]
 
 Coordinates. Two sources print them: the FAQ as Lat/Lon (Latitude -30 to 20, Longitude -20 to 30) and Super Cheats as LAT/LON; they agree for 12 of the 14 places that both give. The two disagreements are flagged in the rows. Wandering-trader copies, the Wounded Deathclaw encounter and the Museum of History have none.
 _source: P2-research 2026-12-09, refs p2:90,94 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
 Question asked: is a copy also sold or found loose? Answer from the four sources: yes for six kinds. Sold by a trader: Rock-It 2 (Crazy Wolfgang, Moira Brown), Nuka-grenade 1 (Doc Hoff), Shishkebab 1 (Lucky Harith), Bottlecap mine 1 (Knick-Knack), Dart gun 1 (Lydia Montenegro), Railway rifle 1 (Tulip). Found loose on a workbench, table, floor or body: Bottlecap mine (Jocko's), Dart gun (MDPL-05), Railway rifle (MDPL-13), Shishkebab (Outcast shack), Nuka-grenade (Cliffside Cavern), Deathclaw gauntlet (F. Scott Key campground; wounded Wastelander). Quest rewards: Bottlecap mine (Moira), Dart gun (Head of State), Deathclaw gauntlet (Rivet City), Nuka-grenade (Girdershade), Railway rifle (Rivet City), Shishkebab (Meresti). No source lists a 24th copy, and none lists a copy that is both sold and loose. The only disputed copy is Moira's Bottlecap mine (reward in three sources, "buy it" in GamerGuides).
-_source: P2-research 2026-12-09, derived from earlier-phase corpus (no page address) · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · achievement: weaponsmith · achievement-hidden: unknown · trigger_type: collection · entity: moira-brown · entity-status: friendly_
+_source: P2-research 2026-12-09, derived from other claims in this guide (no page address) · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · achievement: weaponsmith · achievement-hidden: unknown · trigger_type: collection · entity: moira-brown · entity-status: friendly_
 > see npcs/moira-brown.md for full summary
 
 **Rows with two or more publications** (15 rows)
@@ -100,10 +100,10 @@ _source: P2-research 2026-12-09, refs p2:88,89,90,94 · capture: web_fetch · co
 
 _source: P2-research 2026-12-09, refs p2:88,90,91,92,93,94 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Contradicted across sources -- see notes]
 
-Rivet City longitude: the FAQ prints 18/-17 for Rivet City (and 13/-17 for Jefferson Memorial, 08/-14 for the Citadel); Super Cheats prints LAT 18, LON 17. One of the two has a sign error. The FAQ's value puts Rivet City 5 latitude ticks from the Jefferson Memorial (13/-17); Super Cheats' value puts it 4 longitude ticks from the Temple of the Union (13/15 in both sources). that the FAQ is right.
+Rivet City longitude: the FAQ prints 18/-17 for Rivet City (and 13/-17 for Jefferson Memorial, 08/-14 for the Citadel); Super Cheats prints LAT 18, LON 17. One of the two has a sign error. The FAQ's value puts Rivet City 5 latitude ticks from the Jefferson Memorial (13/-17); Super Cheats' value puts it 4 longitude ticks from the Temple of the Union (13/15 in both sources). Unverified: that the FAQ is right.
 _source: P2-research 2026-12-09, refs p2:90,94 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Hypothesis -- unverified]
 
-Meresti trainyard longitude: FAQ 07 (matching its Agatha's house 01/08 and Vance's items at -01/07); Super Cheats -11. that Super Cheats has a typo.
+Meresti trainyard longitude: FAQ 07 (matching its Agatha's house 01/08 and Vance's items at -01/07); Super Cheats -11. Unverified: that Super Cheats has a typo.
 _source: P2-research 2026-12-09, refs p2:90,94 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Hypothesis -- unverified]
 
 Vault 101 copy: GamerGuides, Super Cheats and the FAQ say the Bible verse plaque; gamepressure says "hidden stash in the clinic" (Vault 101 has a clinic). Treated as a wording error in one source.
@@ -116,7 +116,7 @@ _source: P2-research 2026-12-09, refs p2:88,89,90,94 · capture: web_fetch · co
 Deathclaw gauntlet Rivet City quest: FAQ and Super Cheats name a freeform quest "Council Seat"; GamerGuides describes it as Bannon's side quest without a name; gamepressure "solving Bannon's problem". Same copy.
 _source: P2-research 2026-12-09, refs p2:88,90,92,94 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Confirmed: 4 sources, 1 language]
 
-Slice gaps (schematics): no video, Reddit or non-English page read (gamepressure is a Polish publisher but the page read is the English edition); Fandom per-weapon schematic pages not read; wandering-trader copies have no fixed coordinates by nature; the Wounded Deathclaw encounter zone id differs between sources (FAQ 0.13, Super Cheats EXP-1.16) and the FAQ's own coordinates for it are N/A. [location inventory incomplete] for coordinates only: the four random-encounter or traveling-trader entries (rows 1, 12, 15, 21) and the Museum of History row (20) have no coordinates in any source; every copy has a container-level location.
+Gaps: no video, Reddit or non-English page read (gamepressure is a Polish publisher but the page read is the English edition); Fandom per-weapon schematic pages not read; wandering-trader copies have no fixed coordinates by nature; the Wounded Deathclaw encounter zone id differs between sources (FAQ 0.13, Super Cheats EXP-1.16) and the FAQ's own coordinates for it are N/A. [location inventory incomplete] for coordinates only: the four random-encounter or traveling-trader entries (rows 1, 12, 15, 21) and the Museum of History row (20) have no coordinates in any source; every copy has a container-level location.
 
 ## Workbenches, components and sellers (P4)
 

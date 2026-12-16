@@ -8,7 +8,7 @@
 
 This file is the corpus's roster for the named entities in this class -- the player-facing index of "who / what is in this class, and where do I read about each one." For `npcs/`, the class covers any named individual NPC regardless of `entity-status` (hostile, friendly, convertible, party, neutral); hostility is a state, not a class identity. Companions are filed here with `entity-status: party`.
 
-The reader consults this file when the player asks roster-shaped questions ("who can I recruit," "what NPCs are there"); per-entity detail lives in `npcs/<entity-id>.md`. P1 wrote per-entity files for the first 22 NPCs below (main-quest cast, the eight permanent companions, Moira Brown, Lucas Simms, Harold); P3 added 14 add-on NPCs (the last 14 rows, from `ashur` to `wernher`; three are hidden names). Other named NPCs are listed under the roster for later per-entity files.
+The reader consults this file when the player asks roster-shaped questions ("who can I recruit," "what NPCs are there"); per-entity detail lives in `npcs/<entity-id>.md`. Per-entity files cover the main-quest cast, the eight permanent companions, Moira Brown, Lucas Simms, Harold and 14 add-on NPCs; nine names are hidden and listed in the second table. Other named NPCs are listed under the roster for later per-entity files.
 
 ## Roster
 
@@ -62,7 +62,7 @@ _source: derived from the claims in this guide's other files · capture: derived
 
 ## Named NPCs without a per-entity file yet
 
-Named in P1 but with too little detail for a file; a P2 or P3 pass may promote them. First encounter in brackets: Scribe Rothchild (Citadel laboratory), Mayor MacCready (Little Lamplight), Colin Moriarty (Megaton, Moriarty's Saloon), Eulogy Jones and Grouse (Paradise Falls), Mister Burke (Megaton), Allistair Tenpenny (Tenpenny Tower), Agatha (Meresti Trainyard), Sierra Petrovita and Ronald Laren (Girdershade), Dr. Zimmer, Harkness and Abraham Washington (Rivet City), Hannibal Hamlin (Underworld area), Sonora Cruz (Regulator HQ), Daniel Littlehorn (Littlehorn & Associates), Red (Big Town), Sydney (National Archives), the AntAgonizer and the Mechanist (Canterbury Commons), Evan King (Arefu), Dr. Lesko, Vance, Susan Lancaster, Leroy Walker, Tulip, Ellen DeLoria, Officer Gomez, Garza, Paladin Gunny. Temporary companions: Initiate Pek, Bumble, Cherry, Shorty, Rory Maclaren, Doctor Li, Red, Sarah Lyons, Sticky, Sydney, Paladin Hoss.
+Named here with too little detail for a file of their own. First encounter in brackets: Scribe Rothchild (Citadel laboratory), Mayor MacCready (Little Lamplight), Colin Moriarty (Megaton, Moriarty's Saloon), Eulogy Jones and Grouse (Paradise Falls), Mister Burke (Megaton), Allistair Tenpenny (Tenpenny Tower), Agatha (Meresti Trainyard), Sierra Petrovita and Ronald Laren (Girdershade), Dr. Zimmer, Harkness and Abraham Washington (Rivet City), Hannibal Hamlin (Underworld area), Sonora Cruz (Regulator HQ), Daniel Littlehorn (Littlehorn & Associates), Red (Big Town), Sydney (National Archives), the AntAgonizer and the Mechanist (Canterbury Commons), Evan King (Arefu), Dr. Lesko, Vance, Susan Lancaster, Leroy Walker, Tulip, Ellen DeLoria, Officer Gomez, Garza, Paladin Gunny. Temporary companions: Initiate Pek, Bumble, Cherry, Shorty, Rory Maclaren, Doctor Li, Red, Sarah Lyons, Sticky, Sydney, Paladin Hoss.
 
 ## Pointer rules
 

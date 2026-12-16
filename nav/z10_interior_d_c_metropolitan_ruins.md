@@ -12,17 +12,17 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places
 
-Places: 10.01 Tenleytown/Friendship Station (Chevy Chase North); 10.02 Metro Junction (Chevy Chase East); 10.03 Galaxy News Radio (GNR plaza). UHS fast-travel names: Chevy Chase North, Chevy Chase East, GNR Building Plaza. Fills the earlier phase's "z10 contents unknown".
+Places: 10.01 Tenleytown/Friendship Station (Chevy Chase North); 10.02 Metro Junction (Chevy Chase East); 10.03 Galaxy News Radio (GNR plaza). UHS fast-travel names: Chevy Chase North, Chevy Chase East, GNR Building Plaza.
 _source: P2-research 2026-12-09, refs p2:94,136,149 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources, 1 language]
 
 ## Entry and exit edges
 
-Edges: (Megaton, GNR plaza) hub-spoke; (GNR plaza, Museum of Technology) story-gate; (GNR plaza, Washington Monument) optional (earlier phase). PONR: none stated.
-_source: P2-research 2026-12-09, derived from earlier-phase corpus (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
+Edges: (Megaton, GNR plaza) hub-spoke; (GNR plaza, Museum of Technology) story-gate; (GNR plaza, Washington Monument) optional. PONR: none stated.
+_source: P2-research 2026-12-09, derived from other claims in this guide (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
 ## Sequential gates
 
-Gates: from Megaton the GNR plaza is reached by the metro or by the surface route through Farragut West (earlier phase); Farragut West: the Metro Utility gate key (first aid kit near one of its two doors); the GNR plaza fight with a behemoth and Brotherhood (5.8); Three Dog holds the Weapons cache key.
+Gates: from Megaton the GNR plaza is reached by the metro or by the surface route through Farragut West; Farragut West: the Metro Utility gate key (first aid kit near one of its two doors); the GNR plaza fight with a behemoth and Brotherhood; Three Dog holds the Weapons cache key.
 _source: P2-research 2026-12-09, refs p2:122,149,156 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: three-dog · entity-status: friendly_ [Confirmed: 3 sources, 1 language]
 > see npcs/three-dog.md for full summary
 

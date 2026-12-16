@@ -87,7 +87,7 @@ _source: P1-research 2026-12-09, refs 106 · capture: web_fetch · confidence: m
 > Brotherhood of Steel (Lyons') holds the Citadel (Pentagon), Arlington Library, the GNR plaza squad and the Washington Monument. The Brotherhood Outcasts (Outcast outpost, Fort Independence) are a separate faction. Fort Constantine, Fort Bannister (Talon Company base), the National Guard Depot and the SatCom arrays are military or Enclave ruins, not Brotherhood sites.
 > _source: P1-research 2026-12-09, refs 105,106 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: lore · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-Kept apart from this grid, and covered at P3 in the "Add-on areas (added at P3)" section below: the five DLC areas (an Alaska-set simulation, a Pittsburgh area, a Maryland coastal area, an alien ship), the Adams Air Force Base and the Presidential metro that Broken Steel adds.
+Kept apart from this grid, and covered in the "Add-on areas" section below: the five DLC areas (an Alaska-set simulation, a Pittsburgh area, a Maryland coastal area, an alien ship), the Adams Air Force Base and the Presidential metro that Broken Steel adds.
 
 **Edges** (main-quest spine and its branches; every settlement-to-settlement link is also a fast-travel edge once both are discovered, see Support Topology):
 
@@ -201,14 +201,14 @@ _source: P1-research 2026-12-09, refs 100,109,111,113,118 · capture: web_fetch 
 No New Game Plus: no page read states it.
 _source: P1-research 2026-12-09, refs 108 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Hypothesis -- unverified]
 
-## Location disambiguation (added at P2)
+## Location disambiguation
 
 Names that share words or are easily confused, kept apart. Ids are Prima's `zone.sub` ids; where a source prints a different id the Prima id is kept (see the last paragraph).
 
-**Numbered Vaults (six marked on the map, plus one not marked).** Vault 101 (8.01, the player's home; leave it and the prologue ends); Vault 112 (Tranquility Lane simulation, entered from Smith Casey's garage; not marked by the Vault locations computer; earlier phase) (earlier phase); Vault 87 (4.06; Finding the Garden of Eden; StrategyWiki says its front door cannot be opened and it "can only be accessed from Lamplight Caverns"); Vault 106 (5.12, hallucinogen vault); Vault 108 (6.06, cloning vault); Vault 92 (3.01, music vault, Agatha's Song). The wiki armor table also lists cut jumpsuits for Vault 87 and Vault 92 that are not in play. The "Vault-Tec Headquarters" (Vernon Square, zone 12) is a corporate building, not a Vault.-; Vault 112's status is an earlier-phase fact (earlier phase).
+**Numbered Vaults (six marked on the map, plus one not marked).** Vault 101 (8.01, the player's home; leave it and the prologue ends); Vault 112 (Tranquility Lane simulation, entered from Smith Casey's garage; not marked by the Vault locations computer); Vault 87 (4.06; Finding the Garden of Eden; StrategyWiki says its front door cannot be opened and it "can only be accessed from Lamplight Caverns"); Vault 106 (5.12, hallucinogen vault); Vault 108 (6.06, cloning vault); Vault 92 (3.01, music vault, Agatha's Song). The wiki armor table also lists cut jumpsuits for Vault 87 and Vault 92 that are not in play. The "Vault-Tec Headquarters" (Vernon Square, zone 12) is a corporate building, not a Vault.
 _source: P2-research 2026-12-09, refs p2:94,105,127,129,130,131,132,134,138,147 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 
-**Monuments and museums.** Jefferson Memorial (9.14, in the exterior ruins zone)(earlier phase) versus Lincoln Memorial (zone 17, entered through the "Lincoln Memorial Maintenance Room"; held by slavers; the Head of State quest) versus Washington Monument (zone 17). Museum of History (17.07 in the FAQ, which gives Underworld the same id; two entrances listed on the StrategyWiki zone 17 page as 1707A and 1707B; Lincoln artifacts, 5.7) versus Museum of Technology (zone 17, Copernicus Planetarium; Jiggs' Loot; the earlier-phase edge from the GNR plaza). The National Archives (zone 17, front and rear entrances; Button Gwinnett; the FAQ prints 17.11 for its sub-basement in the mini-nuke list and 7.11 in the unique-items list, see 5.4) and the Arlington Public Library (9.18; Scribe Yearling; the Ink container; not the National Archives). Capitol Building has two entrances in two zones (west entrance in The Mall, FAQ 17.14; east entrance in Seward Square). The "White House" is a crater and a utility tunnel (FAQ 15.02 "White House Utility Tunnel"), not a building to enter by the front.
+**Monuments and museums.** Jefferson Memorial (9.14, in the exterior ruins zone) versus Lincoln Memorial (zone 17, entered through the "Lincoln Memorial Maintenance Room"; held by slavers; the Head of State quest) versus Washington Monument (zone 17). Museum of History (17.07 in the FAQ, which gives Underworld the same id; two entrances listed on the StrategyWiki zone 17 page as 1707A and 1707B; Lincoln artifacts) versus Museum of Technology (zone 17, Copernicus Planetarium; Jiggs' Loot; reached from the GNR plaza). The National Archives (zone 17, front and rear entrances; Button Gwinnett; the FAQ prints 17.11 for its sub-basement in the mini-nuke list and 7.11 in the unique-items list) and the Arlington Public Library (9.18; Scribe Yearling; the Ink container; not the National Archives). Capitol Building has two entrances in two zones (west entrance in The Mall, FAQ 17.14; east entrance in Seward Square). The "White House" is a crater and a utility tunnel (FAQ 15.02 "White House Utility Tunnel"), not a building to enter by the front.
 _source: P2-research 2026-12-09, refs p2:78,85,94,123,135,141,143,144 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 4 sources, 1 language]
 
 **Metro stations and underground names.** Many station names repeat across zones; the underground is zone U ("Linking Underground"), with the stations' surface mouths listed in the surface zones. Examples kept apart (ids only where the FAQ or a page order gives one; "page order" = the StrategyWiki list position, which matches the FAQ in zones 9, 10, 12, 16 and 19 and is shifted by one in places in zones 13, 14, 15, 17 and 18): Farragut West Metro Station (9.02), Tenleytown/Friendship Station (page order 10.01, "Chevy Chase North"), Metro Junction (page order 10.02 Chevy Chase East; other junction listings in the Dupont Circle and Vernon Square zones), Museum Station (two listings in zone 17), Metro Central (zone 15 exterior), Freedom Street Station (zone 15 and a second listing in zone 12), Dupont Circle Station and Foggy Bottom Station (Dupont West) in zone 11, Foggy Bottom Station (exterior) in zone 14, Anacostia Crossing Station (9.16, and "Seward Sq Southeast" in zone 18), Falls Church/Mason District Metro (zones 19 and 20), Arlington/Falls Church Metro (zone 16 South and zone 19 North), Marigold Station (9.10, and "Falls Church Metro" 19.01), Franklin Station (zone 20), Jury Street Metro Station (5.13, a surface settlement in the wasteland, not a D.C. metro)-. Warrington Station (7.13, reached from the Tenpenny Tower generator room) versus Warrington Trainyard (7.12); Meresti Trainyard (5.05, with a metro station inside) versus Northwest Seneca Station (5.02, a ruined train station with an underground passage to the Meresti Trainyard); Friendship Heights Metro Station (6.10) versus the National Guard Depot (6.11, "a little bit to the east"). "Flooded Metro" appears twice (9.05 and 9.17) and "Irradiated Metro" twice (9.12 and L'Enfant South 21.04). Sewers: Sewer Waystation (9.03), Tepid Sewers (9.07), County Sewer Mainline (a separate area) and Dry Sewer (11.07) are different places.
@@ -226,7 +226,7 @@ _source: P2-research 2026-12-09, refs p2:133 · capture: web_fetch · confidence
 **Places that share words.** Springvale (8.02, a ruined village with a water tower and a ranch) versus Springvale School (5.14, "Springvale Elementary", a raider-held school with an ant tunnel to Vault 101's outside). Greener Pastures Disposal Site (3.06), Jalbert Brothers Waste Disposal (4.09), Hazmat Disposal Site L5 (zone 17; StrategyWiki's zone 21 page prints "Hazmat Disposal Site 15" for L'Enfant Plaza, a probable typo) are three different waste sites. Mason Dixon Salvage (1.09) versus the Mason District (zone 20). The power stations: MDPL-05 (1.02), MDPL-21 (2.03), MDPL-13 (2.09), MDPL-16 (3.05), MDPL Mass Relay Station (4.03), VAPL-58 (4.10), VAPL-66 (7.06), VAPL-84 (7.08). Radio towers: KB5 (1.06), WKML (1.11), LP8 (2.06), KX-B8-11 (3.08), KT8 (4.04), Yankee Bravo (6.G), Papa November (7.A), Sierra Victor (7.L), Oscar Tango (8.B). Hotels: Weatherly Hotel (Rivet City), The Statesman Hotel (12.08), the Pennsylvania Avenue "Hotel" (zone 15), La Maison Beauregard (14.08 in the FAQ, Georgetown). Two "Dave" places: the Republic of Dave (3.03) and Dukov's Place (9.08) are separate.
 _source: P2-research 2026-12-09, refs p2:94,127,129,130,131,134,138,140,141,143,146,147 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-## Edges added at P2
+## More edges
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-008.
 > **Cross-system dependency** -- see `dependencies.md` DEP-009.
@@ -241,7 +241,7 @@ _source: P2-research 2026-12-09, refs p2:94,127,129,130,131,134,138,140,141,143,
 > **Cross-system dependency** -- see `dependencies.md` SEQ-009.
 > **Cross-system dependency** -- see `dependencies.md` SEQ-010.
 
-Place-to-place edges the P2 zone files carry that the first edge table (P1, main-quest spine) does not. Main-quest edges are in that first table; every edge in a `nav/<zone>.md` file appears in one of the two tables.
+Place-to-place edges the zone files carry that the first edge table (the main-quest spine) does not. Main-quest edges are in that first table; every edge in a `nav/<zone>.md` file appears in one of the two tables.
 
 | From | To | Type | Direction | Condition | Point of no return | Notes | tier |
 |---|---|---|---|---|---|---|---|
@@ -255,8 +255,8 @@ Place-to-place edges the P2 zone files carry that the first edge table (P1, main
 | Arefu | Meresti Trainyard | optional | bidirectional | Blood Ties | point-of-divergence | selling blood packs to Vance | progression |
 | Canterbury Commons | AntAgonizer's Lair | optional | bidirectional | The Superhuman Gambit | point-of-divergence | the two costume outcomes are exclusive | progression |
 | Friendship Heights Metro Station (6.10) | Tenleytown/Friendship Station (z10) | fast-travel | bidirectional | discover one marker in the region | none | mouth of the interior ruins from zone 6 | none |
-| Murder Pass | Vault 87 | story-gate | bidirectional | Finding the Garden of Eden route (the other way in is Little Lamplight) | missable-trigger | same Vault 87 access as the P1 Little Lamplight row | progression |
-| GNR plaza | Washington Monument | optional | bidirectional | open world | none | the P1 table has the story route through the Museum of Technology | none |
+| Murder Pass | Vault 87 | story-gate | bidirectional | Finding the Garden of Eden route (the other way in is Little Lamplight) | missable-trigger | same Vault 87 access as the Little Lamplight row | progression |
+| GNR plaza | Washington Monument | optional | bidirectional | open world | none | the first table has the story route through the Museum of Technology | none |
 | Tenpenny Tower | Warrington Station | optional | bidirectional | key to the Tenpenny generator room | none | from the tower exterior | progression |
 | Farragut West Metro Station (9.02) | Tenleytown/Friendship Station, then Chevy Chase North | hub-spoke | bidirectional | none | none | the other exterior mouths are Anacostia Crossing, Irradiated Metro and Tepid Sewers | none |
 | Anacostia Crossing (9.16) | Anacostia Crossing Station, then Seward Square Southeast or Museum Station | hub-spoke | bidirectional | none | none |  | none |
@@ -271,7 +271,7 @@ Place-to-place edges the P2 zone files carry that the first edge table (P1, main
 
 _source: P2-research 2026-12-09, refs p2:53,55,75,78,85,128,129,131,132,133,149,156 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-## Add-on areas (added at P3)
+## Add-on areas
 
 The five add-ons are not rows of the zone grid above; each has its own entry point into the base map, its own place names and (except Broken Steel) its own map. Per-add-on entry, zone names and the link to the base map are in `nav/dlc_<name>.md`; quests in `sections/dlc_<name>.md`. Counted by publication the Fandom family is one source, so these rows are single-source at most.
 
@@ -285,7 +285,7 @@ The five add-ons are not rows of the zone grid above; each has its own entry poi
 
 _source: P3-research 2026-12-16, refs p3:1,2,8,201,204,405,406,409,601,602,608,610,801,802 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:operation-anchorage,dlc:the-pitt,dlc:broken-steel,dlc:point-lookout,dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
-## Edges added at P3
+## Add-on edges
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-021.
 > **Cross-system dependency** -- see `dependencies.md` DEP-022.
@@ -418,21 +418,21 @@ _source: P3-research 2026-12-16, refs p3:803 · capture: web_fetch · confidence
 
 ## Support Topology
 
-Saving, resting, fast travel and hub access. Written at P2 from the Fallout wiki fast-travel and bed pages, UHS Hints, a Russian travel article and two forum threads; the save-blocking rules were not found. [location inventory incomplete]
+Saving, resting, fast travel and hub access. Written from the Fallout wiki fast-travel and bed pages, UHS Hints, a Russian travel article and two forum threads; the save-blocking rules were not found. [location inventory incomplete]
 
 ### 2.1 How saving works
 
 **Three kinds of save are in play: manual saves, quicksave (F5) and autosaves.** Players describe quicksave as "a simple F5 and you save in a few seconds without accessing any menus", with quickload to return. A second poster warns that quicksaves "can crash the game and possibly eventually lead to save-file corruption" and recommends the CASM mod, which saves at a set interval. (CASM is a mod; this guide covers vanilla; named only as the source's advice.)
 _source: P2-research 2026-12-09, refs p2:154 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
 
-**Autosave triggers (player reports, not an official list).** "The game autosaves when you enter a new area"; another poster sets autosaves "every time I rest / sleep / fast travel / or load into a new area" and says "I've never had any problems". on whether the triggers are fixed or optional: one poster says "there's nothing you can do except turn it off", the other describes four separate triggers that can be set. Search snippets (pages not read, see Sources found but not read) add a separate autosave when leaving Vault 101 for the first time, a toggle for fast-travel autosaves, and an autosave file that is separate from manual slots; none of those pages was read this run, so these are.
+**Autosave triggers (player reports, not an official list).** "The game autosaves when you enter a new area"; another poster sets autosaves "every time I rest / sleep / fast travel / or load into a new area" and says "I've never had any problems". The two posters differ on whether the triggers are fixed or optional: one says "there's nothing you can do except turn it off", the other describes four separate triggers that can be set. Search snippets (pages not read, see Sources found but not read) add a separate autosave when leaving Vault 101 for the first time, a toggle for fast-travel autosaves, and an autosave file that is separate from manual slots; none of those pages was read, so these are unconfirmed.
 _source: P2-research 2026-12-09, refs p2:153 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
-**Practical advice that recurs:** "letting the game overwrite saves is a bad idea"; keep a manual save as the return point; autosave "can screw you over by saving you right next to a deathclaw". each.
+**Practical advice that recurs:** "letting the game overwrite saves is a bad idea"; keep a manual save as the return point; autosave "can screw you over by saving you right next to a deathclaw" (one forum poster each).
 _source: P2-research 2026-12-09, refs p2:153,154 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
 
 **Per-zone save points: none are fixed.** The game has no save rooms or save objects in the pages read; saving is anywhere. In-zone locations are therefore the rest spots in 2.2. Not applicable per zone.
-_source: P2-research 2026-12-09, derived from earlier-phase corpus (no page address) · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
+_source: P2-research 2026-12-09, derived from other claims in this guide (no page address) · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 ### 2.2 Beds and resting
 
@@ -442,15 +442,15 @@ _source: P2-research 2026-12-09, refs p2:151 · capture: web_fetch · confidence
 Well Rested: sleeping an hour or more in an owned bed (the Megaton house, the Tenpenny Tower suite, or a rented room) gives +10 percent experience for 12 hours; queen-sized clean beds "will always give a Well Rested bonus", one in the Tenpenny suite. StrategyWiki: the Megaton house gives "a 10% exp bonus" and has a lab to make chems, an owned bed, storage and a robot butler.
 _source: P2-research 2026-12-09, refs p2:134,151 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Rentable beds (120 caps each): Megaton, Moriarty's Saloon (Nova); Rivet City, Weatherly Hotel; Underworld, Carol's Place. Places named as resting spots by StrategyWiki: Five Axles Rest Stop (after clearing three raiders), MDPL Mass Relay Station (once the raider and Torcher are dead; three clean beds are in its raider base), Rockbreaker's Last Gas (after killing Jitters and Fluffy), Grisly Diner (after clearing raiders; mines around), Mason Dixon Salvage (after the super mutants and the captive), Mount Mabel Campground, The Silver Lining Drive-In. each; the per-zone beds not named in those pages are `[location inventory incomplete]`.
+Rentable beds (120 caps each): Megaton, Moriarty's Saloon (Nova); Rivet City, Weatherly Hotel; Underworld, Carol's Place. Places named as resting spots by StrategyWiki: Five Axles Rest Stop (after clearing three raiders), MDPL Mass Relay Station (once the raider and Torcher are dead; three clean beds are in its raider base), Rockbreaker's Last Gas (after killing Jitters and Fluffy), Grisly Diner (after clearing raiders; mines around), Mason Dixon Salvage (after the super mutants and the captive), Mount Mabel Campground, The Silver Lining Drive-In. Each is named on one page only; the per-zone beds not named in those pages are `[location inventory incomplete]`.
 _source: P2-research 2026-12-09, refs p2:127,129,130,151 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-Hub rest: Megaton house (z08), Tenpenny suite (z07; exists only on the bomb-detonated branch, 5.2), Rivet City and Underworld rented rooms (z09 and z17 Underworld).
+Hub rest: Megaton house (z08), Tenpenny suite (z07; exists only on the bomb-detonated branch), Rivet City and Underworld rented rooms (z09 and z17 Underworld).
 _source: P2-research 2026-12-09, refs p2:134,151 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 
 ### 2.3 Fast travel
 
-**Unlock.** A location can be fast-traveled to only after it is "formally discovered": reaching or entering it marks it on the Pip-Boy world map with a pictogram; a location only "mentioned" (grey marker) cannot be fast-traveled to; the Explorer perk (level 20) reveals all markers but does not make them travel destinations. for the playground.ru statements ("Вы еще не нашли эту локацию").
+**Unlock.** A location can be fast-traveled to only after it is "formally discovered": reaching or entering it marks it on the Pip-Boy world map with a pictogram; a location only "mentioned" (grey marker) cannot be fast-traveled to; the Explorer perk (level 20) reveals all markers but does not make them travel destinations. The playground.ru page states the same ("Вы еще не нашли эту локацию").
 _source: P2-research 2026-12-09, refs p2:148,150,152 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 2 languages] [translated from: Russian]
 
 **Restrictions.** Not inside a location, not in the air (mid-fall), not while overencumbered, not near or fighting enemies; playground.ru adds: if enemies are near the hero (or their marks are on the compass) travel fails, and a loading-screen interior (a house, hut, metro) blocks travel until you step outside, with exceptions such as Megaton itself. Exception noted by StrategyWiki: from the Temple of the Union "you can't use Fast travel to leave the area".
@@ -465,8 +465,8 @@ _source: P2-research 2026-12-09, refs p2:152 · capture: web_fetch · confidence
 **Interior destinations that exist as fast-travel targets inside the D.C. ruins.** UHS lists 9 regions and about 40 named targets (Chevy Chase North/East, GNR Building Plaza, Dupont West/Northeast/East/Station, Georgetown West/North/South/East, Mall Northwest/Lincoln Memorial/Mall Southwest/Museum of History/Washington Monument/Museum of Technology/National Archives/Mall Northeast/Capitol Building, L'Enfant Plaza/South, White House/Penn Ave NW/N/S/East/Metro Central, Seward Sq NW/North Metro/Ranger Compound/SE, Takoma Industrial/Takoma Park, Vernon Square North/East/Station, Vault-Tec HQ, Statesman Hotel, Our Lady of Hope Hospital). UHS numbers each target on its Zone 9 map (Chevy Chase North is "13 in Zone 6"; the rest run 21 to 63). To open the network "all you need to do is use the above information to discover one fast-travel location within each interior region".
 _source: P2-research 2026-12-09, refs p2:149 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-**Network shape (map-system class).** Surface hubs by discovery: Vault 101, Megaton, Rivet City, the Citadel, the GNR plaza, with the metro exterior mouths as the entry points to the interior (z09/z06 per 1). Returns to hubs are by fast travel to any discovered hub marker; no teleport or vehicle was found in the pages read.
-_source: P2-research 2026-12-09, derived from earlier-phase corpus (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
+**Network shape (map-system class).** Surface hubs by discovery: Vault 101, Megaton, Rivet City, the Citadel, the GNR plaza, with the metro exterior mouths as the entry points to the interior (z09/z06). Returns to hubs are by fast travel to any discovered hub marker; no teleport or vehicle was found in the pages read.
+_source: P2-research 2026-12-09, derived from other claims in this guide (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
 ### 2.4 Hubs and access
 
@@ -485,8 +485,8 @@ _source: P2-research 2026-12-09, refs p2:134,151 · capture: web_fetch · confid
 | Rivet City | z09 (9.15) | fast travel | Weatherly Hotel room (120 caps) | none |
 | The Citadel | z09 (9.11) | fast travel after the main-quest visit; entered on a main-quest visit | `[location inventory incomplete]` | late-game |
 | GNR plaza | z10 (10.03) | metro from Farragut West or the surface route | `[location inventory incomplete]` | none |
-| Underworld | z17 (Museum of History) | from the Museum of History (earlier phase edge) | Carol's Place (120 caps) | none |
-| Little Lamplight | z04 (4.08) | story-gate (earlier phase) | `[location inventory incomplete]` | progression |
+| Underworld | z17 (Museum of History) | from the Museum of History | Carol's Place (120 caps) | none |
+| Little Lamplight | z04 (4.08) | story-gate | `[location inventory incomplete]` | progression |
 
 _source: P2-research 2026-12-09, refs p2:149,151 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
@@ -506,7 +506,7 @@ _source: P2-research 2026-12-09, refs p2:134,151 · capture: web_fetch · confid
 |---|---|---|---|---|
 | z02 | none named | Oasis: single approach | beds | none |
 | z03 | Grisly Diner (after clearing) | no fast travel out of the Temple of the Union | beds | none |
-| z04 | Five Axles, MDPL Mass Relay, Rockbreaker's | Vault 87 only via Lamplight (earlier phase) | Little Lamplight beds | progression |
+| z04 | Five Axles, MDPL Mass Relay, Rockbreaker's | Vault 87 only via Lamplight | Little Lamplight beds | progression |
 | z05 | none named | normal | beds | none |
 | z06 | none named | normal | beds | none |
 | z07 | Tenpenny suite (queen bed) | normal | beds elsewhere | none |
@@ -523,13 +523,13 @@ _source: P2-research 2026-12-09, refs p2:129,130,149,151 · capture: web_fetch �
 
 _source: P2-research 2026-12-09, refs p2:127 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Single source -- verify · class:community-wiki]
 
-**Slice gaps (S2).** The official rule for where saving is blocked, exact autosave options in the PC settings screen, fast-travel behavior in Vault 101 and inside the Citadel, and bed lists per zone were not found. No video or Reddit source. Non-English: one Russian page.
+**Gaps.** The official rule for where saving is blocked, exact autosave options in the PC settings screen, fast-travel behavior in Vault 101 and inside the Citadel, and bed lists per zone were not found. No video or Reddit source. Non-English: one Russian page.
 
 ## Locks and Keys
 
 Every item-keyed or condition-keyed gate the P2 sources name (60 rows) and the skill- or check-gated locks (17 rows). Every row names its key or unlock condition, or says `key: unknown`. Merchant stock keys, personal containers and about 90 room keys on the wiki key page are not itemised. Source numbers resolve in `sources/p2_references.md`. [location inventory incomplete]
 
-**Lock-difficulty scale and the Very Easy threshold.** The wiki states: "The skill must be at least the lock rating to try, and locks are rated at increments: Very Easy - 15%, Easy - 25%, Average - 50%, Hard - 75%, and Very Hard - 100%"; forcing a lock succeeds with chance (skill minus the lock rating plus 10 percent). The brief's earlier phase had a game ini file and a search snippet saying Very Easy 0. This run reached no ini file; the Very Easy threshold is therefore (wiki 15, brief's earlier read 0) and stays unresolved. Affects only Very Easy rows, such as the Museum of History prison door and the Depot's locked cabinet. Also: the "force lock" mechanic named by The Enclave Wiki for the Repair bobblehead (5.1) is a real game mechanic described on the Lockpick page, so the Repair-bobblehead mechanism is no longer a lone claim in kind, only in the specific door.
+**Lock-difficulty scale and the Very Easy threshold.** The wiki states: "The skill must be at least the lock rating to try, and locks are rated at increments: Very Easy - 15%, Easy - 25%, Average - 50%, Hard - 75%, and Very Hard - 100%"; forcing a lock succeeds with chance (skill minus the lock rating plus 10 percent). One older source (a game ini file) gives 0 for Very Easy and the wiki gives 15; the threshold is unresolved. Affects only Very Easy rows, such as the Museum of History prison door and the Depot's locked cabinet. Also: the "force lock" mechanic named by The Enclave Wiki for the Repair bobblehead is a real game mechanic described on the Lockpick page, so the Repair-bobblehead mechanism is no longer a lone claim in kind, only in the specific door.
 _source: P2-research 2026-12-09, refs p2:75,83,99,157 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
 ### 3A. Item-keyed and condition-keyed gates
@@ -547,14 +547,14 @@ _source: P2-research 2026-12-09, refs p2:75,83,99,157 · capture: web_fetch · c
 | 18 | z04, Broadcast Tower KT8 drainage chamber: secure hatch | Encryption key (00039265) used at the terminal | z04, the chamber: on a desk | yes |  | none |
 | 24 | z05, Hamilton's Hideaway: jail door to weapons cache | Weapons cache key (00071F01) | z05 / z10: Three Dog (Galaxy News Radio) | yes | needs the Galaxy News Radio quest progress | progression |
 | 27 | z05, Meresti Trainyard: Vance's sword cabinet | Vance's sword cabinet key (0007087B) | z05: Vance | yes | holds Vampire's Edge (FAQ) | none |
-| 30 | z06, National Guard Depot: Bunker Access Terminal (Keller bunker) | the four-digit Keller code (digits are on the transcripts; see items/key_items.md) | z02..z09: five transcripts (5.6) | yes | glitch alternative on the wiki page | progression |
+| 30 | z06, National Guard Depot: Bunker Access Terminal (Keller bunker) | the four-digit Keller code (digits are on the transcripts; see items/key_items.md) | z02..z09: five transcripts | yes | glitch alternative on the wiki page | progression |
 | 31 | z06, National Guard Depot: armory utility door | switch on the upper level of the depot offices | z06 | yes | cannot be picked ("activated elsewhere") | none |
 | 36 | z07, Evergreen Mills: the behemoth's electrified gate | switch off the generator outside the door | z07, Evergreen Mills | yes |  | progression |
-| 41 | z08, Megaton: Simms' house and the armory | Housekey - Lucas Simms (000430CC) or an Average lock | z08: Lucas Simms | yes | the Strength bobblehead is upstairs (5.1) | none |
+| 41 | z08, Megaton: Simms' house and the armory | Housekey - Lucas Simms (000430CC) or an Average lock | z08: Lucas Simms | yes | the Strength bobblehead is upstairs | none |
 | 44 | z08, Fort Independence: front doors and fence gate; storage | Fort Independence access (00072C2A) from Protector Casdin, Defender Morgan or Defender Rockfowl; Fort Ind. storage key (000B2C44, a footlocker on the lower level); the weapons room is a Hard door | z08, Fort Independence | yes |  | none |
 | 49 | z09, Anchorage Memorial: cellar stash behind the refrigerator | Anchorage stash key (000AC37A) | z09: utility closet shelf at the service entrance | yes | same closet holds The Tenderizer (FAQ) | none |
 | 51 | z09, Rivet City: Broken Bow door (Pinkerton) | Lockpick 100 on the starboard door, or the underwater door | z09 | yes | switch on the inside of the Very Hard exit door | progression |
-| 57 | z17, Capitol Building: Hall of Columns locked supply room | Lockpick Hard 75, key: unknown (5.2) | z17 | yes |  | progression |
+| 57 | z17, Capitol Building: Hall of Columns locked supply room | Lockpick Hard 75, key: unknown | z17 | yes |  | progression |
 
 _source: P2-research 2026-12-09, refs p2:23,25,26,28,53,72,73,74,75,76,94,103,120,121,122,127,129,130,131,132,156 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 3 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 
@@ -562,7 +562,7 @@ _source: P2-research 2026-12-09, refs p2:23,25,26,28,53,72,73,74,75,76,94,103,12
 
 | # | Lock location (zone; description) | Key / condition required | Key source (zone; container or holder) | Visible before the key? | Notes | tier |
 |---|---|---|---|---|---|---|
-| 1 | z01, Fort Constantine CO Quarters cellar: door to the Launch Control Bunker | Ted Strayer's special key (MS14TedsKey, 0002B8DA) | z09, Rivet City: Ted Strayer (payment, Speech threat, Strength 6 or Toughness, or loot) | yes (door in the cellar named by) | quest You Gotta Shoot 'Em in the Head | progression |
+| 1 | z01, Fort Constantine CO Quarters cellar: door to the Launch Control Bunker | Ted Strayer's special key (MS14TedsKey, 0002B8DA) | z09, Rivet City: Ted Strayer (payment, Speech threat, Strength 6 or Toughness, or loot) | yes (door in the cellar) | quest You Gotta Shoot 'Em in the Head | progression |
 | 2 | z01, Fort Constantine Launch Control Bunker: door onward to bomb storage | Dukov's special key (0002B8DB) | z09, Dukov's Place: Dukov or Cherry | yes | Speech very hard, payment, Black Widow perk, or Cherry trade | progression |
 | 3 | z01, Fort Constantine bomb storage: door beyond Tara's body to the T-51b chamber | Dave's special key (0002BF5A) | z03, Republic of Dave: Dave, or his body at Old Olney after Election Day | yes | stasis field must also be shut off | progression |
 | 6 | z03, Republic of Dave: Dave's safe | Dave's special key | as row 3 | not stated |  | progression |
@@ -573,9 +573,9 @@ _source: P2-research 2026-12-09, refs p2:23,25,26,28,53,72,73,74,75,76,94,103,12
 | 13 | z02, Oasis: door from the wasteland and the door to Harold's area | Key to Oasis (MS10OasisMasterKey) | z02, Oasis: Tree Father Birch | yes |  | none |
 | 14 | z02, Oasis: door from Harold's area to Damp Caves and from Oasis to Oasis Caverns | Key to Oasis Caves (MS10CavesKey) | z02, Oasis: Branchtender Cypress | yes | quest Oasis | none |
 | 17 | z01, Broadcast Tower KB5: underground room first door | Lockpick 50 | skill | yes (grate) |  | none |
-| 19 | z04, Fort Bannister: Jabsco's footlocker, safe and storage room | Jabsco's key (000B25B4) or an Average lock on the Fort Bannister Main storage room (5.2 row, Fat Man locker) | z04, Fort Bannister: Commander Jabsco | yes |  | none |
-| 20 | z04, Little Lamplight gate | Speech check, the Child at Heart perk, or completing Rescue from Paradise (earlier phase); no item key | z02 (Paradise Falls) for the quest route | yes |  | progression |
-| 21 | z04, Vault 87 back door | MacCready or Joseph as escort, or via Murder Pass (earlier phase) | z04 | yes | StrategyWiki: "can only be accessed from Lamplight Caverns" | progression |
+| 19 | z04, Fort Bannister: Jabsco's footlocker, safe and storage room | Jabsco's key (000B25B4) or an Average lock on the Fort Bannister Main storage room (Fat Man locker) | z04, Fort Bannister: Commander Jabsco | yes |  | none |
+| 20 | z04, Little Lamplight gate | Speech check, the Child at Heart perk, or completing Rescue from Paradise; no item key | z02 (Paradise Falls) for the quest route | yes |  | progression |
+| 21 | z04, Vault 87 back door | MacCready or Joseph as escort, or via Murder Pass | z04 | yes | StrategyWiki: "can only be accessed from Lamplight Caverns" | progression |
 | 23 | z05, Germantown Police HQ: Red's cell | Germantown jailors key (00044533) | z05: a super mutant inside | yes | Big Trouble in Big Town | none |
 | 25 | z05, Vault 106: Overseer's Office doors | Vault 106 master key (00074D55) | z05: beside a terminal in the Lab at the very bottom of the Vault | yes |  | none |
 | 26 | z05, Springvale School: library and basement (ant tunnels) | Springvale library key (00088328) and Springvale basement key (00088326) | z05: raider miniboss in the library; raider leader on the top level | yes |  | none |
@@ -588,7 +588,7 @@ _source: P2-research 2026-12-09, refs p2:23,25,26,28,53,72,73,74,75,76,94,103,12
 | 37 | z07, Tenpenny Tower: Warrington Station door from the tower exterior | Key to Tenpenny generator room (00022643) | z07: Chief Gustavo or Herbert Dashwood, after you learn about the basement | not stated | quest Tenpenny Tower | progression |
 | 38 | z07, Tenpenny Tower: Dashwood's safe | Dashwood's safe key (000BD6B0) | z07: Herbert Dashwood | yes | A Manhandled Manservant | none |
 | 39 | z07, Tenpenny Tower: Tenpenny's suite | Allistair Tenpenny's suite key (000747D4) | z07: Tenpenny, a guard, Gustavo, a table in the penthouse | yes |  | none |
-| 40 | z07, Smith Casey's garage to Vault 112 | the switch in the second room (earlier phase) | z07 | not stated |  | progression |
+| 40 | z07, Smith Casey's garage to Vault 112 | the switch in the second room | z07 | not stated |  | progression |
 | 42 | z08, Vault 101: Overseer's Office | Overseer's Office key (0002E0B4) | z08: the Overseer; the Overseer's/Amata's apartment | yes | Escape! | progression |
 | 43 | z08, Vault 101: the room where Stanley Armstrong and Andy are met | Vault 101 utility key (0005688C) | z08: Stanley Armstrong during Escape! | yes |  | progression |
 | 45 | z08, Andale: basement and garden shed | Andale basement key (0002E375, Jack Smith); Andale shed key (0001A335, Bill Wilson) | z08, Andale | yes | Our Little Secret | none |
@@ -601,8 +601,8 @@ _source: P2-research 2026-12-09, refs p2:23,25,26,28,53,72,73,74,75,76,94,103,12
 | 55 | z10, Farragut West Metro: two utility doors | Metro Utility gate key (00054E9E) | z10 / z09: a first aid kit near one of its doors | yes |  | none |
 | 56 | z17, Museum of Technology: Copernicus Planetarium gun cabinet; a custodian door | Gun locker key (000C8592; safe in the security office); Custodian key (00062072; a desk in the museum) | z17 | yes | Jiggs' Loot | none |
 | 58 | z19, L.O.B. Enterprises East Wing: CEO office safe | LOB Enterprises CEO key (0001CF8A) | z19: the CEO office | yes |  | none |
-| 59 | z01, Raven Rock: cell locker and caged deathclaw | Lockpick 50 (earlier phase); the Enclave's deathclaw cage key (000BCC4C) is carried by certain Enclave officers | z01: Enclave officers | yes |  | story |
-| 60 | z09, Jefferson Memorial: entry in Take it Back! | main-quest story-gate; no key (earlier phase) | z09 | yes | base-game point of no return | story |
+| 59 | z01, Raven Rock: cell locker and caged deathclaw | Lockpick 50; the Enclave's deathclaw cage key (000BCC4C) is carried by certain Enclave officers | z01: Enclave officers | yes |  | story |
+| 60 | z09, Jefferson Memorial: entry in Take it Back! | main-quest story-gate; no key | z09 | yes | base-game point of no return | story |
 
 _source: P2-research 2026-12-09, refs p2:76,77,79,127,130,156 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
@@ -610,7 +610,7 @@ _source: P2-research 2026-12-09, refs p2:76,77,79,127,130,156 · capture: web_fe
 
 | # | Lock location (zone; description) | Key / condition required | Key source (zone; container or holder) | Visible before the key? | Notes | tier |
 |---|---|---|---|---|---|---|
-| 22 | z05, Evan King's house, Arefu | Lockpick 50 (Average); never force-lock (5.1) | skill | yes | holds the Repair bobblehead | none |
+| 22 | z05, Evan King's house, Arefu | Lockpick 50 (Average); never force-lock | skill | yes | holds the Repair bobblehead | none |
 
 _source: P2-research 2026-12-09, refs p2:53,56,98,99,127 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · missable: yes_ [Confirmed: 5 sources, 1 language]
 
@@ -620,9 +620,9 @@ _source: P2-research 2026-12-09, refs p2:53,56,98,99,127 · capture: web_fetch �
 
 | # | Lock location | Skill check | Result and notes | tier |
 |---|---|---|---|---|
-| 6 | Skill-book containers (5.2): Springvale School ant tunnels (Very Hard), Capitol Hall of Columns (Hard), Corvega truck footlocker (Very Hard, key: driver's key), Reclining Groves barn footlocker (Very Hard, key: Scavenger's key), Fort Bannister Main (Average), Rivet City Broken Bow (Lockpick 100), Vernon Square East sewer door (Average) | as stated | the Driver's key (0001DD0F) lies under a whiskey bottle and milk crate by a skeleton north-east of the truck; the Scavenger's key (0004589B) under the wrecked bus behind the barn | none |
-| 9 | z17 Museum of History: Action Abe door | Very Hard (100); a wall hole bypasses | 5.7 | none |
-| 12 | z02 Paradise Falls entrance; z03 Republic of Dave; z04 Little Lamplight; z02 Eulogy's Pad | Speech / karma / caps gates (sections 1 and 5.1) | entry choices, no item key | progression |
+| 6 | Skill-book containers: Springvale School ant tunnels (Very Hard), Capitol Hall of Columns (Hard), Corvega truck footlocker (Very Hard, key: driver's key), Reclining Groves barn footlocker (Very Hard, key: Scavenger's key), Fort Bannister Main (Average), Rivet City Broken Bow (Lockpick 100), Vernon Square East sewer door (Average) | as stated | the Driver's key (0001DD0F) lies under a whiskey bottle and milk crate by a skeleton north-east of the truck; the Scavenger's key (0004589B) under the wrecked bus behind the barn | none |
+| 9 | z17 Museum of History: Action Abe door | Very Hard (100); a wall hole bypasses |  | none |
+| 12 | z02 Paradise Falls entrance; z03 Republic of Dave; z04 Little Lamplight; z02 Eulogy's Pad | Speech / karma / caps gates | entry choices, no item key | progression |
 | 14 | z09 Rivet City Broken Bow underwater route | Swim | alternative to Lockpick 100 | progression |
 
 _source: P2-research 2026-12-09, refs p2:23,24,25,26,53,81,85,94,98,120,128,156 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
@@ -635,9 +635,9 @@ _source: P2-research 2026-12-09, refs p2:23,24,25,26,53,81,85,94,98,120,128,156 
 | 2 | z02 SatCom NN-03d north-west tower; MDPL-21 scoped .44 safe | skill 75 (Lockpick 75, or Science 75 for the MDPL-21 terminal safe) | StrategyWiki | none |
 | 3 | z04 MDPL Mass Relay Station safe; Rockbreaker's shack Victory Rifle | Lockpick or Science 100; Lockpick 100 |  | none |
 | 5 | z01 Fort Constantine personnel offices: Hard-locked storage room on the ground floor, east side | Lockpick 75 (Hard) | Grognak the Barbarian copy | none |
-| 7 | z03 Old Olney generator-room closet door | Very Hard (100) | holds mini-nukes (5.8) | none |
+| 7 | z03 Old Olney generator-room closet door | Very Hard (100) | holds mini-nukes | none |
 | 8 | z17 National Archives sub-basement gate | Very Hard | one mini-nuke (FAQ) | none |
-| 10 | z17 Museum of History: prison door to the display case | Very Easy (threshold unresolved, see above) | 5.7 | none |
+| 10 | z17 Museum of History: prison door to the display case | Very Easy (threshold unresolved, see above) |  | none |
 | 11 | z06 National Guard Depot: a locked cabinet (Very Easy) and a wall safe (Average); the terminal for the turret (Average) | as stated |  | none |
 | 13 | z04 Vault 87 rad barrier | none: StrategyWiki says the front door cannot be opened | "can only be accessed from Lamplight Caverns" | progression |
 | 15 | z01 Raven Rock (optional destruction) | Speech or Science | StrategyWiki only | story |
@@ -650,13 +650,13 @@ _source: P2-research 2026-12-09, refs p2:75,76,77,83,94,127,128,130 · capture: 
 
 | # | Lock location | Skill check | Result and notes | tier |
 |---|---|---|---|---|
-| 4 | z05 Arefu, Evan King's house | Lockpick 50 | karma-free to pick; force-lock risk (5.1) | none |
+| 4 | z05 Arefu, Evan King's house | Lockpick 50 | karma-free to pick; force-lock risk | none |
 
 _source: P2-research 2026-12-09, refs p2:53,56,98,99,127 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · missable: yes_ [Confirmed: 5 sources, 1 language]
 
-### 3C. Add-on locks and keys (added at P3)
+### 3C. Add-on locks and keys
 
-Locks, keys and checks the five add-on sources name. Every row names its key or unlock condition, or says `key: unknown`; the lists are not complete (the result named the pages it could not read). Source numbers resolve in `sources/p3_references.md`. [location inventory incomplete]
+Locks, keys and checks the five add-on sources name. Every row names its key or unlock condition, or says `key: unknown`; the lists are not complete (the pages it could not read are not listed). Source numbers resolve in `sources/p3_references.md`. [location inventory incomplete]
 
 **Operation: Anchorage**
 
@@ -741,33 +741,33 @@ _source: P3-research 2026-12-16, refs p3:801,803 · capture: web_fetch · confid
 
 ## Map data
 
-Coordinates and map resources for a later interactive map. Per-place pairs are in each `nav/<zone>.md` file (section Map data). Places in zones 10 to 21 and the underground have `[coordinates unknown]`.
+Coordinates and map resources. Per-place pairs are in each `nav/<zone>.md` file (section Map data). Places in zones 10 to 21 and the underground have `[coordinates unknown]`.
 
 ### 4.1 Coordinate system
 
 The in-game world map is a square: "the Capital Wasteland was constructed to be a perfect square, so the map border and the playable area match almost exactly" (Joshua Sawyer, Formspring, 13 October 2011). (a developer's forum reply, quoted by the wiki).
 _source: P2-research 2026-12-09, refs p2:152 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-The FAQ states the printed grid: "there are 51 ticks on each end, going from -30 to 20 for the Latitude, and -20 to 30 for the Longitude" and uses pairs written "Lat/Lon" (for example Megaton -01/-06, Rivet City 18/-17). Prima's page prints the same pairs as zone id plus "latitude N and longitude M" (5.1). Both are one lineage (5.1). The map is 50 units on each side (ticks -30 to 20 and -20 to 30 give 51 tick marks).
+The FAQ states the printed grid: "there are 51 ticks on each end, going from -30 to 20 for the Latitude, and -20 to 30 for the Longitude" and uses pairs written "Lat/Lon" (for example Megaton -01/-06, Rivet City 18/-17). Prima's page prints the same pairs as zone id plus "latitude N and longitude M". Both are one lineage. The map is 50 units on each side (ticks -30 to 20 and -20 to 30 give 51 tick marks).
 _source: P2-research 2026-12-09, refs p2:51,94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-**Axis meaning (upgraded from the 5.1 hypothesis).** The first number runs west to east and the second runs south to north. Evidence from three independent descriptions that are not printed coordinates: (1) the Fallout wiki says the Keller tape 1 pylon shack is reached by "following the electric towers" north of the VAPL-58 Power Station and that VAPL-58 is "directly southwest of Arefu"; the FAQ's pairs are VAPL-58 -14/03, the Wastelander Pylon -14/05 and Arefu -11/06, which put the pylon 2 units north of VAPL-58 and Arefu 3 units east and 3 north of it; (2) the wiki says the Hallowed Moors Cemetery is "north of Big Town": 5.04 is -04/09 and Big Town 5.10 is -04/03, the same first number and a larger second number; (3) the wiki says the Grisly Diner is "two squares east and slightly south of Greener Pastures disposal site": the pairs are 3.07 13/20 and 3.06 07/21, six units east and one unit south, matching about 3 units per "square". (two wiki pages are one site; Gamer Guides' and ludo.guide's text agrees on the pylon) that the first number is the east-west axis (larger = east) and the second the north-south axis (larger = north). This replaces the of 5.1; model analysis -- 2026-12-15.
+**Axis meaning.** The first number runs west to east and the second runs south to north. Evidence from three independent descriptions that are not printed coordinates: (1) the Fallout wiki says the Keller tape 1 pylon shack is reached by "following the electric towers" north of the VAPL-58 Power Station and that VAPL-58 is "directly southwest of Arefu"; the FAQ's pairs are VAPL-58 -14/03, the Wastelander Pylon -14/05 and Arefu -11/06, which put the pylon 2 units north of VAPL-58 and Arefu 3 units east and 3 north of it; (2) the wiki says the Hallowed Moors Cemetery is "north of Big Town": 5.04 is -04/09 and Big Town 5.10 is -04/03, the same first number and a larger second number; (3) the wiki says the Grisly Diner is "two squares east and slightly south of Greener Pastures disposal site": the pairs are 3.07 13/20 and 3.06 07/21, six units east and one unit south, matching about 3 units per "square". Gamer Guides' and ludo.guide's text agrees on the pylon (the two wiki pages count as one site). So the first number is the east-west axis (larger = east) and the second the north-south axis (larger = north).
 _source: P2-research 2026-12-09, refs p2:72,73,74,94 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
 Scale: about 3 map units per "square" in the wiki's distance wording. The origin is not at the map corner: x runs -30 to 20 and y runs -20 to 30, so the point (0, 0) lies 30 units from the west edge and 20 from the south edge.
 _source: P2-research 2026-12-09, refs p2:74,94,102 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-Defects found in the FAQ's printed pairs: Old Olney's generator-room mini-nuke prints "10/-26" where its Fat Man row prints 10/26; Fort Independence prints -06/-13 in the mini-nuke list and "-03-13" (missing slash) in the unique-weapons list.; this table uses 10/26 and -06/-13.
+Defects found in the FAQ's printed pairs: Old Olney's generator-room mini-nuke prints "10/-26" where its Fat Man row prints 10/26; Fort Independence prints -06/-13 in the mini-nuke list and "-03-13" (missing slash) in the unique-weapons list; this table uses 10/26 and -06/-13.
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
-Nuka-Cola, bobblehead and key-item locations carry the same pairs in 5.1, 5.4, 5.6 and 5.8; the zone ids in 4.2 above are from the FAQ's lists. Relative positions in words (for places without pairs): Grisly Diner is "just over a square north of the Temple of the Union"; the Alien crash site lies "west of Greener Pastures and north of MDPL-13"; Fort Constantine lies between SatCom NW-05a and NN-03d; Deathclaw Sanctuary lies between Broadcast Tower KB5 and Dickerson Tabernacle Chapel. each.
+Nuka-Cola, bobblehead and key-item locations carry the same pairs; the zone ids above are from the FAQ's lists. Relative positions in words (for places without pairs): Grisly Diner is "just over a square north of the Temple of the Union"; the Alien crash site lies "west of Greener Pastures and north of MDPL-13"; Fort Constantine lies between SatCom NW-05a and NN-03d; Deathclaw Sanctuary lies between Broadcast Tower KB5 and Dickerson Tabernacle Chapel.
 _source: P2-research 2026-12-09, refs p2:74,76,94,97,129 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 ### Published map resources (names and URLs only)
 
 | Resource | URL | Apparent content | Read? |
 |---|---|---|---|
-| Fallout wiki, Fallout 3 world map (interactive map linked from the World map page) | https://fallout.fandom.com/wiki/Fallout_3_world_map (page named by; the older host fallout.gamepedia.com/Fallout_3_map was seen in a search result) | marked locations on the wiki's map | not fetched; only the World map overview was read |
+| Fallout wiki, Fallout 3 world map (interactive map linked from the World map page) | https://fallout.fandom.com/wiki/Fallout_3_world_map (the older host fallout.gamepedia.com/Fallout_3_map was seen in a search result) | marked locations on the wiki's map | not fetched; only the World map overview was read |
 | gamepressure.com, Maps of the world | https://www.gamepressure.com/fallout3/main-maps/z01645; sectors: https://www.gamepressure.com/fallout3/guide/z11646 (1-2), https://www.gamepressure.com/fallout3/sector-3-sector-4/z31648, https://www.gamepressure.com/fallout3/sector-5-sector-6/zc164a, https://www.gamepressure.com/fallout3/sector-9-sector-10/z0164e (7-8 not seen); location list: https://www.gamepressure.com/fallout3/alphabetical-list-of-primary-locations/zc1650 | ten sector maps and an alphabetical list with sector numbers | list read; map pages not read |
 | UHS Eastern Ruins Map | https://www.uhs-hints.com/uhsweb/hints/fallout3/1026 | image of the interior regions' interconnections | text read; image not viewed |
 | Fallout Wiki talk page "Fallout 3 world map" (map with mouse-overs mentioned) | https://fallout.fandom.com/wiki/Talk:Fallout_3_world_map | named in a search result | not read |
@@ -775,30 +775,30 @@ _source: P2-research 2026-12-09, refs p2:74,76,94,97,129 · capture: web_fetch �
 | Nexus Mods image "Real-Life Fallout 3 Map" | https://nexusmods.com/fallout3/images/28583 | overlay image | not read |
 | The Vault archive wiki, Fallout 3 locations | https://fallout-archive.fandom.com/wiki/Fallout_3_locations | location list with a link to the interactive map | not read |
 | ShadowsDieAway's FAQ map (the author's own map referenced for the lat/lon) | not given by the FAQ text | the map the printed pairs belong to | not seen |
-| Interactive Flash Map (ModDB) and Gamer Guides maps | https://www.moddb.com/games/fallout-3/addons/fallout-3-flash-map; https://gamerguides.com/fallout-3/maps | see Known companion tools | per the earlier phase |
-| GRYOnline.pl atlas (sectors) | not re-fetched; the 5.2 gap note says the world map and sectors 7 and 8 list places only | place lists by sector | per the earlier phase |
+| Interactive Flash Map (ModDB) and Gamer Guides maps | https://www.moddb.com/games/fallout-3/addons/fallout-3-flash-map; https://gamerguides.com/fallout-3/maps | see Known companion tools | not re-checked |
+| GRYOnline.pl atlas (sectors) | not re-fetched; an earlier note says the world map and sectors 7 and 8 list places only | place lists by sector | not re-checked |
 
 ### 4.4 Fast-travel unlock conditions (summary)
 
-Discovery of the place (entering or reaching its marker) is the rule for every place in 4.2; mentioned-only places are grey and not selectable; Explorer (level 20) reveals markers but not travel. Special cases found: Temple of the Union (no fast travel out); Vault 101 re-entry only in Trouble on the Homefront (earlier phase); Little Lamplight and Vault 87 behind story gates (earlier phase); interior D.C. regions each need one discovered marker, with Takoma Park only through Vernon Square; unmarked secondary locations (letters A-P and similar) have no marker. The 163 marked-location count and the 162 versus 163 Lawbringer detail are from the earlier phase and not re-checked here.
+Discovery of the place (entering or reaching its marker) is the rule for every place in 4.2; mentioned-only places are grey and not selectable; Explorer (level 20) reveals markers but not travel. Special cases found: Temple of the Union (no fast travel out); Vault 101 re-entry only in Trouble on the Homefront; Little Lamplight and Vault 87 behind story gates; interior D.C. regions each need one discovered marker, with Takoma Park only through Vernon Square; unmarked secondary locations (letters A-P and similar) have no marker. The 163 marked-location count and the 162 versus 163 Lawbringer detail are from earlier research and not re-checked here.
 _source: P2-research 2026-12-09, refs p2:129,148,149,150,152 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Hypothesis -- unverified] [translated from: Russian]
 
-**Slice gaps (M1).** The FAQ author's map and the wiki's interactive map were not viewed; no source gives coordinates for zones 10 to 21; gamepressure's sector partition could not be tied to the Prima grid; the grid origin is inferred from tick ranges. No video source. Non-English: none for coordinates (the Polish publisher's English edition only).
+**Gaps.** The FAQ author's map and the wiki's interactive map were not viewed; no source gives coordinates for zones 10 to 21; gamepressure's sector partition could not be tied to the Prima grid; the grid origin is inferred from tick ranges. No video source. Non-English: none for coordinates (the Polish publisher's English edition only).
 
 ## DLC list
 
-- Operation: Anchorage -- covered at P3: `nav/dlc_operation_anchorage.md`, `sections/dlc_operation_anchorage.md`.
-- The Pitt -- covered at P3: `nav/dlc_the_pitt.md`, `sections/dlc_the_pitt.md`.
-- Broken Steel -- covered at P3: `nav/dlc_broken_steel.md`, `sections/dlc_broken_steel.md`.
-- Point Lookout -- covered at P3: `nav/dlc_point_lookout.md`, `sections/dlc_point_lookout.md`.
-- Mothership Zeta -- covered at P3: `nav/dlc_mothership_zeta.md`, `sections/dlc_mothership_zeta.md`.
+- Operation: Anchorage -- covered in `nav/dlc_operation_anchorage.md`, `sections/dlc_operation_anchorage.md`.
+- The Pitt -- covered in `nav/dlc_the_pitt.md`, `sections/dlc_the_pitt.md`.
+- Broken Steel -- covered in `nav/dlc_broken_steel.md`, `sections/dlc_broken_steel.md`.
+- Point Lookout -- covered in `nav/dlc_point_lookout.md`, `sections/dlc_point_lookout.md`.
+- Mothership Zeta -- covered in `nav/dlc_mothership_zeta.md`, `sections/dlc_mothership_zeta.md`.
 
 Edges are under "Edges added at P3" and locks under "3C. Add-on locks and keys" in this file. Optional add-on content (the intel suitcases, steel ingots, alien recordings, Bog Walker, the add-on perks and the one-shot choices) is listed with its window in `sections/missables.md` (M54 to M75).
 
 Broken Steel changes the main-quest ending and raises the level cap beyond the base-game cap of 20 (to 30; `items/upgrades.md`).
 _source: P1-research 2026-12-09, refs 101,102,108 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
-## Content-category inventory (confirmed at P1)
+## Content-category inventory
 
 | Category | Verdict | Rationale / coverage |
 |---|---|---|

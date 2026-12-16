@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places, gates and edges (stub zone)
 
-Places: 16.01 Arlington / Wasteland Metro (Cemetery North); 16.02 Arlington Utility (Cemetery North); 16.03 Arlington House (Luck bobblehead cellar, 5.1); 16.04 Arlington / Falls Church Metro (Cemetery South); 16.05 Mama Dolce's Processed Foods (People's Republic of America Radio source). Gates: GamerGuides routes the player Marigold Metro to Falls Church Metro to Arlington/Falls Church Metro for the Luck bobblehead; fast-travel targets are Arlington Cemetery North or South.
+Places: 16.01 Arlington / Wasteland Metro (Cemetery North); 16.02 Arlington Utility (Cemetery North); 16.03 Arlington House (Luck bobblehead cellar); 16.04 Arlington / Falls Church Metro (Cemetery South); 16.05 Mama Dolce's Processed Foods (People's Republic of America Radio source). Gates: GamerGuides routes the player Marigold Metro to Falls Church Metro to Arlington/Falls Church Metro for the Luck bobblehead; fast-travel targets are Arlington Cemetery North or South.
 _source: P2-research 2026-12-09, refs p2:53,55,94,142 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 4 sources, 1 language]
 
 ## Map data: printed coordinates

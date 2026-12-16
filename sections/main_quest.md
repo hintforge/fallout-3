@@ -202,7 +202,7 @@ _source: P1-research 2026-12-09, refs 108,329 · capture: web_fetch · confidenc
 Final choices: activate Project Purity yourself, send Sarah Lyons, or let it explode. The code is 2-1-6; the modified FEV may be inserted. Karma: +600 for activating Purity yourself, -1000 for infecting it with FEV. Doing nothing and letting the purifier explode still completes the quest and its achievement. The German route text confirms Autumn in the rotunda, Sarah arriving, and code 216.
 _source: P1-research 2026-12-09, refs 101,108,125,329 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · achievement: take-it-back · achievement-hidden: unknown · trigger_type: progression_ [Confirmed: 3 sources, 2 languages] [translated from: German]
 
-With Broken Steel only: send Sergeant RL-3, Charon or Fawkes instead (the wiki's page for this quest says that without Broken Steel every companion refuses and that with it Fawkes, RL-3 and Charon agree; the Broken Steel quest pages the P3 run read do not mention it).
+With Broken Steel only: send Sergeant RL-3, Charon or Fawkes instead (the wiki's page for this quest says that without Broken Steel every companion refuses and that with it Fawkes, RL-3 and Charon agree; the Broken Steel quest pages read do not mention it).
 _source: P1-research 2026-12-09, refs 102,108 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:broken-steel · entity: sergeant-rl-3 · entity-status: party_ [Single source -- verify · class:community-wiki]
 > see npcs/sergeant-rl-3.md for full summary
 

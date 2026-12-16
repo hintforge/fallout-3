@@ -8,7 +8,7 @@
 
 This file is the corpus's roster for the named entities in this class -- the player-facing index of "who / what is in this class, and where do I read about each one." For `factions/`, the class covers group entities the player has a relationship with.
 
-The reader consults this file when the player asks roster-shaped questions ("what factions are there"); per-entity detail lives in `factions/<entity-id>.md`. The Fallout wiki names 40+ factions and religions; P1 wrote files for the six that carry gameplay rules.
+The reader consults this file when the player asks roster-shaped questions ("what factions are there"); per-entity detail lives in `factions/<entity-id>.md`. The Fallout wiki names 40+ factions and religions; This guide has files for the six that carry gameplay rules.
 
 ## Roster
 

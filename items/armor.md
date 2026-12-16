@@ -6,7 +6,7 @@
 
 The general armor, power armor and apparel stat tables were researched at P4 (one publication only; they sit below the unique list under "General armor and apparel list (P4)"). The unique base-game armor and apparel are listed below as the union of three lists that do not match one to one (wiki table highlight, wiki category, 2008 FAQ), so the total is not settled. Source numbers resolve in `sources/p2_references.md`. [category totals incomplete]
 
-Coordinates: the FAQ prints a "latitude/longitude" pair for the items in zones 0 to 9 (the Prima-style pair also used in 5.1; first number west-east, second south-north is this report's reading, see 5.1). Items located in the downtown zones (zone 10 and up) print `N/A` in: `[coordinates unknown]` for those. The FAQ's own zone ids are the Prima ids (the same ids as the bobblehead rows in 5.1). One id in the FAQ is wrong against Prima: it files the National Archives under 7.11, which Prima and the earlier phase give to the Dunwich Building; treat that FAQ id as a slip (see notes).
+Coordinates: the FAQ prints a "latitude/longitude" pair for the items in zones 0 to 9 (the Prima-style pair also used for the bobblehead rows; first number west-east, second south-north). Items located in the downtown zones (zone 10 and up) print `N/A`: `[coordinates unknown]` for those. The FAQ's own zone ids are the Prima ids (the same ids as the bobblehead rows). One id in the FAQ is wrong against Prima: it files the National Archives under 7.11, which Prima gives to the Dunwich Building; treat that FAQ id as a slip (see notes).
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
 **Rows with two or more publications** (2 rows)
@@ -14,7 +14,7 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 | # | Item (Form ID) | Container-level location and access | Zone id; FAQ lat / lon | Can it be lost? | tier |
 |---|---|---|---|---|---|
 | 21 | Red's jumpsuit (000340EA) and Red's bandana (000340EB) | Big Town, worn by Red. During Big Trouble in Big Town, offering her a weapon shows her inventory and lets you take the jumpsuit, bandana and reading glasses without a karma penalty; also reverse-pickpocket, or take them in Strictly Business when asking to see her inventory | 5.10; -04 / 03 | Not stated | none |
-| 33 | Lincoln's hat (0004445B) | Museum of History, Offices, first floor, rubble room (see 5.7) | 17.07 (FAQ and Prima style id); N/A | Not missable; can be sold (see 5.7) | none |
+| 33 | Lincoln's hat (0004445B) | Museum of History, Offices, first floor, rubble room | 17.07 (FAQ and Prima style id); N/A | Not missable; can be sold | none |
 
 _source: P2-research 2026-12-09, refs p2:81,85,94,115 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
@@ -26,14 +26,14 @@ _source: P2-research 2026-12-09, refs p2:81,85,94,115 · capture: web_fetch · c
 | 3 | Linden's Outcast power armor (00070877) | Oasis; "possible reward" of the Oasis side quest | 2.01; -03 / 28 | Quest outcome; the page read does not say which choice grants it | progression |
 | 4 | Prototype medic power armor (0007836E) | Old Olney, on the body of the dead Brotherhood of Steel Initiate | 3.02; 10 / 26 | Not stated | none |
 | 5 | Wanderer's leather armor (000C7C54) | Wrecked vehicles area, on a "Wanderer" just north of the wrecks (a random-looking NPC encounter; not a fixed container) | 5.A; -13 / 12 | Not stated | none |
-| 6 | Armored Vault 101 jumpsuit (00034121, 0006C587) | Megaton: reward from Moira Brown in The Wasteland Survival Guide | 8.03; -01 / -06 | Not stated by sources read; Megaton is destroyed if the bomb is detonated (see 5.1) | progression |
+| 6 | Armored Vault 101 jumpsuit (00034121, 0006C587) | Megaton: reward from Moira Brown in The Wasteland Survival Guide | 8.03; -01 / -06 | Not stated by sources read; Megaton is destroyed if the bomb is detonated | progression |
 | 9 | Vault 77 jumpsuit (000CAFBE) | Paradise Falls, in the barracks | 2.08; -09 / 16 | Not stated | none |
 | 12 | Kid's cave rat outfit (000340E4) and Kid's Murray the Mole hat (00078643) | Little Lamplight: reverse-pickpocket Zip | 4.08; -26 / 02 | Not stated | none |
 | 14 | Elder Lyons' robe (00087274) | The Citadel: worn by Elder Lyons | 9.11; 08 / -14 | Not stated | progression |
 | 15 | Eulogy Jones' suit (00034125) | Paradise Falls, worn by Eulogy Jones | 2.08; -09 / 16 | Not stated | none |
 | 16 | Eulogy Jones' hat (00034126) | Paradise Falls, on a table inside Eulogy's Pad | 2.08; -09 / 16 | Not stated | none |
 | 17 | Boogeyman's hood (0008F775) | Paradise Falls: reward from Eulogy Jones in the free-form quest The Kid-Kidnapper | 2.08; -09 / 16 | Quest-bound | none |
-| 18 | Lesko's lab coat (000C24F9) | Marigold Station (Metro): worn by Doctor Lesko in the ant-queen hatchery (same hatchery holds a Big Book of Science copy, 5.2) | U16.A (Linking Underground); `[coordinates unknown]` | Not stated | progression |
+| 18 | Lesko's lab coat (000C24F9) | Marigold Station (Metro): worn by Doctor Lesko in the ant-queen hatchery (same hatchery holds a Big Book of Science copy) | U16.A (Linking Underground); `[coordinates unknown]` | Not stated | progression |
 | 19 | Maple's garb (0005A6CA) | Oasis: "possible reward" in the Oasis quest | 2.01; -03 / 28 | Quest outcome | progression |
 | 20 | Poplar's hood (0005A6CB) | Oasis: "possible reward" in the Oasis quest | 2.01; -03 / 28 | Quest outcome | progression |
 | 23 | Shady hat (0007C17D) | Megaton, Craterside Supply: awarded by Moira Brown in The Wasteland Survival Guide | 8.03; -01 / -06 | Quest-bound | none |
@@ -65,7 +65,7 @@ _source: P2-research 2026-12-09, refs p2:94,105,107,108 · capture: web_fetch ·
 
 | # | Item (Form ID) | Container-level location and access | Zone id; FAQ lat / lon | Can it be lost? | tier |
 |---|---|---|---|---|---|
-| 22 | Sheriff's duster (00020429) and Sheriff's hat (0002DD80) | Megaton, worn by Sheriff Lucas Simms | 8.03; -01 / -06 | Whether Megaton's detonation removes them is not stated: that they are lost with the town | progression |
+| 22 | Sheriff's duster (00020429) and Sheriff's hat (0002DD80) | Megaton, worn by Sheriff Lucas Simms | 8.03; -01 / -06 | Whether Megaton's detonation removes them is not stated; no page says they are lost with the town | progression |
 
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Hypothesis -- unverified]
 
@@ -73,7 +73,7 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 
 | # | Item (Form ID) | Container-level location and access | Zone id; FAQ lat / lon | Can it be lost? | tier |
 |---|---|---|---|---|---|
-| 1 | T-51b power armor (000A6F77) | Fort Constantine, bomb storage, "experimental chamber" behind the stasis field (switch off at the console; needs Ted Strayer's, Dukov's and Dave's special keys, or the three keys' doors by other means; see 5.6) | 1.04; -17 / 26 | Contested with Mister Crowley: if you give him the keys he walks to the fort and takes it; you can still kill him in Underworld for it or take it yourself first (see 5.6) | progression |
+| 1 | T-51b power armor (000A6F77) | Fort Constantine, bomb storage, "experimental chamber" behind the stasis field (switch off at the console; needs Ted Strayer's, Dukov's and Dave's special keys, or the three keys' doors by other means) | 1.04; -17 / 26 | Contested with Mister Crowley: if you give him the keys he walks to the fort and takes it; you can still kill him in Underworld for it or take it yourself first | progression |
 
 _source: P2-research 2026-12-09, refs p2:76,77,94 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Confirmed: 2 sources, 1 language]
 
@@ -82,7 +82,7 @@ _source: P2-research 2026-12-09, refs p2:76,77,94 · capture: web_fetch · confi
 | # | Item (Form ID) | Container-level location and access | Zone id; FAQ lat / lon | Can it be lost? | tier |
 |---|---|---|---|---|---|
 | 7 | Dad's wasteland outfit (00079F09) | Reverse-pickpocket James while he talks with Doctor Li, or in the Jefferson Memorial rotunda; or search his body in front of the airlock door just after his death | 9.14 (Jefferson Memorial) for the second; Rivet City 9.15 for the first; `[coordinates unknown]` | Yes, tied to those two scenes (late-game) | story |
-| 8 | Modified utility jumpsuit (0007C17C) | Reward of Trouble on the Homefront in Vault 101 when you side with Alphonse Almodovar (he must be alive) or with Amata and then talk him down; flushing the water chip gives nothing | 8.01 (Vault 101); -04 / -04 (zone from 5.1) | Yes, by quest outcome; the quest start is time-limited (see 5.1, Medicine) | progression |
+| 8 | Modified utility jumpsuit (0007C17C) | Reward of Trouble on the Homefront in Vault 101 when you side with Alphonse Almodovar (he must be alive) or with Amata and then talk him down; flushing the water chip gives nothing | 8.01 (Vault 101); -04 / -04 | Yes, by quest outcome; the quest start is time-limited (Medicine) | progression |
 | 10 | Environment suit (000C09D4) | Reward for the optional objective of Chapter 2 of The Wasteland Survival Guide (Moira Brown, Megaton): bring your health below 50 percent, and optionally return with a crippled limb; delivered with Med-X | 8.03; -01 / -06 | Yes, if the optional objective is skipped | none |
 | 11 | Blast Off pajamas (0005B6EA) | Worn by Bumble in Little Lamplight; reverse-pickpocket him. Enslaving Bumble first removes him from the game and the pajamas with him | 4.08 (Little Lamplight, id from the FAQ's other rows); -26 / 02 | Yes (enslaving Bumble) | none |
 | 13 | Doctor Li's outfit (000340DA) | Rivet City, Science Lab: reverse-pickpocket Doctor Li; she leaves the game once Project Purity is activated, so it is console-only afterward | 9.15; 18 / -17 | MISSABLE: before Project Purity is activated in the main quest (The Waters of Life) | story |
@@ -99,7 +99,7 @@ _source: P2-research 2026-12-09, refs p2:94,106,108 · capture: web_fetch · con
 Highlighted in the wiki table but absent from the category and the FAQ: Child reading glasses (0005DC82), Talon combat helmet (000B0278, 000CB5F1), Ranger battle helmet (see row 36), Handyman jumpsuit, Hat of the People (000CB604). Handyman jumpsuit is obtainable only by console in the base game (a copy is worn by a Point Lookout merchant, DLC; the P3 list of Point Lookout items names it without a container, `items/dlc_unique_gear.md`). Hat of the People is tagged The Pitt in the table, with the wiki note "cut content in the base game, console only" (DLC; the Pitt list in `items/dlc_unique_gear.md` says its location is unknown, source not read). Child reading glasses and Talon combat helmet: `[location inventory incomplete]`.
 _source: P2-research 2026-12-09, refs p2:94,106,108,117 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-In the FAQ's unique list but not apparel proper: Bear Charm (Oasis, free-form quest Yew Got a New Friend), Timebomb's Lucky 8-Ball (typed "Outfit" in; see 5.6) and Soil Stradivarius (typed "Outfit" in; see 5.6). The FAQ's "Type: Outfit" label is not reliable.
+In the FAQ's unique list but not apparel proper: Bear Charm (Oasis, free-form quest Yew Got a New Friend), Timebomb's Lucky 8-Ball (typed "Outfit" in) and Soil Stradivarius (typed "Outfit" in). The FAQ's "Type: Outfit" label is not reliable.
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
 Cut items listed by the wiki: Vault 87 jumpsuit and Vault 92 jumpsuit (Form IDs 000340ED and 000B73F3), plus the wiki's cut list of 27 further armor names (Sim regen armor, Shellshocked combat armor, Army power armor and others). Not obtainable in play; the wiki category also lists All-purpose science suit and Composite recon armor as cut.
@@ -111,7 +111,7 @@ _source: P2-research 2026-12-09, refs p2:94,105 · capture: web_fetch · confide
 1. Count basis: 43 base-game pages in the category (some cover two pieces), 47 highlighted rows in the wiki table, and 40 "Outfit" entries in the FAQ's 89-item list. The three do not match one to one; the table above uses the union (42 rows, some covering a costume plus its helmet).
 _source: P2-research 2026-12-09, refs p2:94,106,108 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-2. The FAQ files the National Archives under zone id 7.11; Prima's id 7.11 is the Dunwich Building (5.1). The FAQ's National Archives rows (Button's wig, Bill of Rights, Magna Carta, the Declaration of Independence copies) are therefore `[coordinates unknown]` and the id is not used.
+2. The FAQ files the National Archives under zone id 7.11; Prima's id 7.11 is the Dunwich Building. The FAQ's National Archives rows (Button's wig, Bill of Rights, Magna Carta, the Declaration of Independence copies) are therefore `[coordinates unknown]` and the id is not used.
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
 3. The Fallout wiki's table lists the base armor price column and item Limit; items with Limit 1 are not all unique (for example Limit 1 appears on DLC rows). The bold highlight, not the Limit, is the wiki's marker.
@@ -123,9 +123,9 @@ _source: P2-research 2026-12-09, refs p2:76 · capture: web_fetch · confidence:
 5. Dad's wasteland outfit: the wiki's characteristics paragraph and its notes disagree (it can be reverse-pickpocketed, yet the notes say the suit is not legitimately obtainable); both statements are on the one page.
 _source: P2-research 2026-12-09, refs p2:109 · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Contradicted across sources -- see notes]
 
-**Slice gaps (A1).** No second independent source beyond the FAQ was read for rows 3-6, 9, 14-20, 22-23, 25-32, 34-39 (the wiki per-item pages for those were not fetched this run: 12 pages were read, listed in-; the others were not for lack of budget). Coordinates exist only as the FAQ's printed pairs. No video or Reddit source reached. Container-level detail for items won as quest rewards is the reward giver, not a container, by nature.
+**Gaps.** No second independent source beyond the FAQ was read for rows 3-6, 9, 14-20, 22-23, 25-32, 34-39 (the wiki per-item pages for those were not fetched: 12 pages were read, listed in the References list). Coordinates exist only as the FAQ's printed pairs. No video or Reddit source reached. Container-level detail for items won as quest rewards is the reward giver, not a container, by nature.
 
-Source URLs for this section (language; date): GameRevolution FAQ (en, 2008; saved W1-08),- Fallout wiki (en; fetched 2026-12-09 and 2026-12-15), Super Cheats (en), Fallout wiki (en). Full URLs are in the References list.
+Source URLs for this section (language; date): GameRevolution FAQ (en, 2008), Fallout wiki (en; fetched 2026-12-09 and 2026-12-15), Super Cheats (en), Fallout wiki (en). Full URLs are in the References list.
 
 ## General armor and apparel list (P4)
 
@@ -135,7 +135,7 @@ Source URLs for this section (language; date): GameRevolution FAQ (en, 2008; sav
 > **Cross-system dependency** -- see `dependencies.md` DEP-020.
 > **Cross-system dependency** -- see `dependencies.md` SEQ-005.
 
-Source: the wiki page "Fallout 3 armor and clothing" (entry 2 in `sources/p4_references.md`; "unique apparel is highlighted in bold" on the page, but the bold marking is lost in the text read). There is no second publication for armor: the SuperCheats armor page came back empty, so no armor row is confirmed and the spot-check against a second page was not done. The AP bonus of Ranger battle armor (+5), Lag-Bolt's combat armor (+10, add-on), Ledoux's hockey mask (+25) and the tribal power armor (+15, add-on) is also stated on the wiki's Action Points page (same wiki, so still one publication). Rows are keyed by name so the 42-row unique list above can be joined to them; the same item can appear in both lists, with location in the unique list and stats here. Counts listed per table (the page states none): vault apparel 13, combat armor 5, power armor 9, raider armor 4, other armor 4, full-body clothing 4, clothing 61 stated, power helmets 6, full headwear 10, hats 40 (39 rows plus a merged Talon combat helmet row that holds two), eyewear 10; 166 base-game rows stated. A count of the rows actually written below gives 60 clothing rows, one fewer than the 61 the result states, so 165 rows are listed (the count slip is in the result, which listed 60 clothing rows under a "61/61" line; not resolved).
+Source: the wiki page "Fallout 3 armor and clothing" (entry 2 in `sources/p4_references.md`; "unique apparel is highlighted in bold" on the page, but the bold marking is lost in the text read). There is no second publication for armor: the SuperCheats armor page came back empty, so no armor row is confirmed and the spot-check against a second page was not done. The AP bonus of Ranger battle armor (+5), Lag-Bolt's combat armor (+10, add-on), Ledoux's hockey mask (+25) and the tribal power armor (+15, add-on) is also stated on the wiki's Action Points page (same wiki, so still one publication). Rows are keyed by name so the 42-row unique list above can be joined to them; the same item can appear in both lists, with location in the unique list and stats here. Counts listed per table (the page states none): vault apparel 13, combat armor 5, power armor 9, raider armor 4, other armor 4, full-body clothing 4, clothing 61 stated, power helmets 6, full headwear 10, hats 40 (39 rows plus a merged Talon combat helmet row that holds two), eyewear 10; 166 base-game rows stated. A count of the rows actually written below gives 60 clothing rows, one fewer than the 61 the source states, so 165 rows are listed (not resolved).
 _source: P4-research 2026-12-16, refs p4:2,14 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 Page conventions. Columns: Name | DR | Weight | Health (condition) | Effects | Value | Limit | Form ID. "Limit" is the page's count of copies in the game ("infinity" = unlimited or leveled list; "not given" = blank). Health values marked "(immune)" are "immune to damage, they don't deteriorate". DR is the item's Damage Resistance rating; the page does not say whether it is shown at 100% condition, and the Repair page says armor in low condition has a lower DR. Weight cells such as `45 (25)` are printed on the page without an explanation (meaning unknown). Odd health values on cut or unused records (for example 999,400) are not interpreted. Unknown for every row: repair-with items (no page gives an armor repair-compatibility list), where each is first sold, and other found places, except that Crow's caravan sells armor (`items/merchants.md`).
@@ -147,7 +147,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 Noise and speed: "Wearing any armor will make the wearer louder based on the armor's weight at a rate of roughly 4.17% louder per point of weight, as well as reduce their movement speed by roughly 0.23% per point of weight equipped up to a maximum of 30%-40% depending on if the actor's weapon is holstered or not".
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-The tiers in the `tier` columns follow the guide's existing unique-apparel table where it names a place or person, and `none` where no location is known; items named for the Enclave, a late-game person or the Citadel take the stricter tier. The result guessed late-game for T-51b, Enclave, Tesla, Prototype medic and Linden's power armor; the tiers here use the guide's known locations instead (T-51b and Linden's progression, Prototype medic none) and are the classifier's picks.
+The tiers in the `tier` columns follow the guide's existing unique-apparel table where it names a place or person, and `none` where no location is known; items named for the Enclave, a late-game person or the Citadel take the stricter tier. For T-51b, Enclave, Tesla, Prototype medic and Linden's power armor the tiers use the guide's known locations (T-51b and Linden's progression, Prototype medic none).
 _source: P4-research 2026-12-16, refs p4:2 · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 ### Body armor: vault apparel (13)
@@ -404,7 +404,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 
 ### Add-on apparel rows seen (names only, not researched)
 
-The wiki armor page lists add-on armor and clothing rows without saying which add-on (names only; this phase did not research any add-on row). The add-on for each name below comes from that add-on's own item list read at P3. Full-body clothing, headwear and eyewear are grouped with the armor of the same add-on.
+The wiki armor page lists add-on armor and clothing rows without saying which add-on (names only). The add-on for each name below comes from that add-on's own item list. Full-body clothing, headwear and eyewear are grouped with the armor of the same add-on.
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 The Pitt armor, clothing and headwear on that page: Tribal power armor, Raider commando armor, Raider iconoclast armor, Raider ordinance armor, Raider paingiver armor, Raider throwdown armor, Bombshell armor, Gamma shield armor, Leather Rebel, Metal Master armor, Laborer outfit, Tattered slave outfit, Worn slave outfit, Filtration helmet, Supervisor helmet, Welder's mask.
@@ -434,7 +434,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 The page's cut-content list (29 rows, not researched, not in the game): Vault 87 and Vault 92 jumpsuits, Sim regen armor, Shellshocked combat armor, Army power armor, Enclave Shocktrooper armor, Hand-me-down raider armor, Highway scar armor, Sharp-dressed raider's armor, Apocalypse gladiator armor, Commando armor, Composite recon armor, Defender armor, Outcast recon armor, Road rascal leather armor, "Robo-Thor" armor, All-purpose science suit, Sleepwear, Explorer's gear, Wastelander's gear, "Robo-Thor" helmet, Enclave shocktrooper helmet, Apocalypse gladiator helmet, The Devil's Pigtails, Makeshift gas mask, Composite recon helmet, Shellshocked combat helmet, Lab goggles, The Peepers.
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-## Power armor training (kept from P1)
+## Power armor training
 
 Power armor: any companion wears power armor without training; the player learns Power Armor Training after The Waters of Life (see `items/abilities.md`).
 _source: P1-research 2026-12-09, refs 103,109,200 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]

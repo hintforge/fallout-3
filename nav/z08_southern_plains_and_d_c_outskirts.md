@@ -17,12 +17,12 @@ _source: P2-research 2026-12-09, refs p2:94,134 · capture: web_fetch · confide
 
 ## Entry and exit edges
 
-Edges: (Vault 101, wasteland) one-way, PONR chapter-bound (leaving ends the prologue) (earlier phase); (Vault 101 outside, Vault 101) re-entry only during Trouble on the Homefront (earlier phase); (Megaton, GNR plaza) hub-spoke, via Metro or surface (Farragut West) (earlier phase); fast travel to Megaton after discovery. Megaton house: a bed that gives the Well Rested bonus (see section 2). PONR: the Megaton bomb choice is a point-of-divergence (The Power of the Atom); detonating destroys the town (5.1).
+Edges: (Vault 101, wasteland) one-way, PONR chapter-bound (leaving ends the prologue); (Vault 101 outside, Vault 101) re-entry only during Trouble on the Homefront; (Megaton, GNR plaza) hub-spoke, via Metro or surface (Farragut West); fast travel to Megaton after discovery. Megaton house: a bed that gives the Well Rested bonus (see section 2). PONR: the Megaton bomb choice is a point-of-divergence (The Power of the Atom); detonating destroys the town.
 _source: P2-research 2026-12-09, refs p2:53,97,100,148,151 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes_ [Confirmed: 3 sources, 1 language]
 
 ## Sequential gates
 
-Gates: Vault 101 prologue (Baby Steps, Growing Up Fast, Future Imperfect, Escape!) then the Overseer's Office key and the utility key (Stanley Armstrong during Escape!); Vault 101 re-entry only in Trouble on the Homefront (earlier phase); Megaton: door keys for the player's house (Simms; My Megaton house key) and Simms' house (Average lock); Fort Independence: access key held by Protector Casdin and two defenders, a Hard-locked weapons room on the lower level, a storage key; Andale: basement key (Jack Smith) and shed key (Our Little Secret); Red Racer Factory: the Surgeon's key opens two safes and Stefan's cage; Nuka-Cola Plant: the Research Department safe key from Milo.
+Gates: Vault 101 prologue (Baby Steps, Growing Up Fast, Future Imperfect, Escape!) then the Overseer's Office key and the utility key (Stanley Armstrong during Escape!); Vault 101 re-entry only in Trouble on the Homefront; Megaton: door keys for the player's house (Simms; My Megaton house key) and Simms' house (Average lock); Fort Independence: access key held by Protector Casdin and two defenders, a Hard-locked weapons room on the lower level, a storage key; Andale: basement key (Jack Smith) and shed key (Our Little Secret); Red Racer Factory: the Surgeon's key opens two safes and Stefan's cage; Nuka-Cola Plant: the Research Department safe key from Milo.
 _source: P2-research 2026-12-09, refs p2:53,94,156 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 1 language]
 
 ## Map data: printed coordinates

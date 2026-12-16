@@ -10,7 +10,7 @@ Per-copy locations for the skill-book titles that teach Melee Weapons, Explosive
 
 ## Grognak the Barbarian (Melee Weapons; +1 point, +2 with Comprehension)
 
-Located 25 of 25 expected. Expected total 25: the wiki lists 25 rows, UHS states "All 25" and lists 25, ludo.guide and GamerGuides list 25. The 2008 player FAQ knew only 17 and is used only as a cross-check. Source key for the tables: L = ludo.guide with its parent text on GamerGuides (one source); W = Fallout wiki; U = UHS Hints (id "z/sub" = world-map zone and location number); F = 2008 GameRevolution player FAQ. Every row is `vector: item`; `spoiler: none` unless a row says otherwise; no page gives map coordinates, so every row is `[coordinates unknown]`. Row numbers are this report's own; the order follows the UHS list by zone. Flags use the legend above (OWNED, QUEST, PERK, BOMB, LOCK/KEY); "none" = no source reports a gate.
+Located 25 of 25 expected. Expected total 25: the wiki lists 25 rows, UHS states "All 25" and lists 25, ludo.guide and GamerGuides list 25. The 2008 player FAQ knew only 17 and is used only as a cross-check. Source key for the tables: L = ludo.guide with its parent text on GamerGuides (one source); W = Fallout wiki; U = UHS Hints (id "z/sub" = world-map zone and location number); F = 2008 GameRevolution player FAQ. Every row is `vector: item`; `spoiler: none` unless a row says otherwise; no page gives map coordinates, so every row is `[coordinates unknown]`. Row numbers are local to this file; the order follows the UHS list by zone. Flags use the legend above (OWNED, QUEST, PERK, BOMB, LOCK/KEY); "none" = no source reports a gate.
 _source: P2-research 2026-12-09, refs p2:9,10,13,16,19 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 4 sources, 1 language]
 
 **Rows with two or more publications** (20 rows)
@@ -68,7 +68,7 @@ _source: P2-research 2026-12-09, refs p2:9,10,13,16,19 · capture: web_fetch · 
 
 Notes for Grognak the Barbarian.
 
-G1, anchor disagreement (row 11): W files the Yankee Bravo drainage-chamber copy under Corvega Factory (north-north-west of the factory, sewer grate) while L files it under Canterbury Commons (west of the Yankee Bravo tower) and U gives the id z6/d "Drainage Chamber". All three describe a drainage chamber with a ham radio and a shelf; I treat it as one copy and keep the label Contradicted because the named nearest place differs.
+G1, anchor disagreement (row 11): W files the Yankee Bravo drainage-chamber copy under Corvega Factory (north-north-west of the factory, sewer grate) while L files it under Canterbury Commons (west of the Yankee Bravo tower) and U gives the id z6/d "Drainage Chamber". All three describe a drainage chamber with a ham radio and a shelf; It is treated as one copy and keep the label Contradicted because the named nearest place differs.
 _source: P2-research 2026-12-09, refs p2:9,10,13,16,19 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Hypothesis -- unverified]
 
 G2 (row 3): L names Deathclaw Sanctuary, W names Broadcast Tower KB5, U names "raider car stack fortifications" in zone 1; the F entry "south-east of WKML Broadcast Station in a makeshift shelter on top of some books on a table" is unmatched in the other sources (U row 2 has "on top of ruined books on table" at the Silver Lining shack, so it may duplicate row 2); it is not counted as an extra copy.
@@ -77,7 +77,7 @@ _source: P2-research 2026-12-09, refs p2:9 · capture: web_fetch · confidence: 
 G3 (row 7), gate text differs: L says "after completing Head of State"; W says "only available after finishing the Head of State and The Waters of Life quests"; U says after the first two sets of main quests and Head of State. The raider occupation is the shared fact; the exact quest set is disputed.
 _source: P2-research 2026-12-09, refs p2:10,13,16,19 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Confirmed: 3 sources, 1 language]
 
-G4, reward values: ludo.guide states "+3% Critical Hit damage" for each Grognak copy, which contradicts the wiki (+1 Melee Weapons, +2 with Comprehension); the earlier phase's +1 point value stands. The same ludo.guide page family states "+3 Guns skill" for Guns and Bullets, again contradicting the wiki., `vector: mechanic`,.
+G4, reward values: ludo.guide states "+3% Critical Hit damage" for each Grognak copy, which contradicts the wiki (+1 Melee Weapons, +2 with Comprehension); the +1 point value stands. The same ludo.guide page family states "+3 Guns skill" for Guns and Bullets, again contradicting the wiki.
 _source: P2-research 2026-12-09, refs p2:10,11,13,14 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 G5, theft: W marks Andale, Jericho's House and the Scavenger's shelf as stolen items; L does not mention ownership.
@@ -88,7 +88,7 @@ _source: P2-research 2026-12-09, refs p2:9 · capture: web_fetch · confidence: 
 
 ## Duck and Cover! (Explosives; +1 point, +2 with Comprehension)
 
-Expected total: 25 placed copies (wiki "25", form ID 0006A80C; UHS: "All 25 Explosives skill books"). There is no respawning "25-∞" source for this title: the two titles that show "25-∞" on the wiki overview are Big Book of Science and U.S. Army: 30 Handy Flamethrower Recipes. Located count: 25 of 25 at container level; ludo.guide and GamerGuides (one source), the wiki and UHS each list 25 rows and the rows match one to one; the 2008 FAQ lists 20 lines, 18 of which map to rows (two FAQ-only lines are listed after the table). One copy is level-gated or unreachable (row 8, disputed). No bomb, perk or quest-reward flag applies to this title. The level-9 gate is a single-wiki claim and no page read says what happens to a character already above level 9 when the area is first entered. ludo.guide states "+3 Explosives", contradicting the wiki's +1 (+2 with Comprehension). The form ID range differs from the other books (0006A80C against 0003403x to 00034048); whether that reflects a later-added record is.
+Expected total: 25 placed copies (wiki "25", form ID 0006A80C; UHS: "All 25 Explosives skill books"). There is no respawning "25-∞" source for this title: the two titles that show "25-∞" on the wiki overview are Big Book of Science and U.S. Army: 30 Handy Flamethrower Recipes. Located count: 25 of 25 at container level; ludo.guide and GamerGuides (one source), the wiki and UHS each list 25 rows and the rows match one to one; the 2008 FAQ lists 20 lines, 18 of which map to rows (two FAQ-only lines are listed after the table). One copy is level-gated or unreachable (row 8, disputed). No bomb, perk or quest-reward flag applies to this title. The level-9 gate is a single-wiki claim and no page read says what happens to a character already above level 9 when the area is first entered. ludo.guide states "+3 Explosives", contradicting the wiki's +1 (+2 with Comprehension). The form ID range differs from the other books (0006A80C against 0003403x to 00034048); whether that reflects a later-added record is not stated.
 _source: P2-research 2026-12-09, refs p2:1,4,7,9,29,30 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 **Rows with two or more publications** (19 rows)
@@ -97,7 +97,7 @@ _source: P2-research 2026-12-09, refs p2:1,4,7,9,29,30 · capture: web_fetch · 
 |---|---|---|---|---|---|
 | 1 | Alexandria Arms (UHS 9/18) | Alexandria Arms, first floor, southern-most room | Bookshelf next to a fire hose box | none | none |
 | 2 | Charnel House (UHS 7/2) | Ruined house, upper floor (wiki: across the plank bridge; UHS: near the north-eastern corner) | On the floor of the upper level | none | none |
-| 3 | The Citadel (UHS 9/15) | Citadel Laboratory, lower floor restroom, east side per UHS | Small wooden crate inside a toilet stall | none (Citadel entry is story-gated; the earlier phase records the access chain) | progression |
+| 3 | The Citadel (UHS 9/15) | Citadel Laboratory, lower floor restroom, east side per UHS | Small wooden crate inside a toilet stall | none (Citadel entry is story-gated; the access chain is in `nav/architecture.md`) | progression |
 | 6 | Evergreen Mills (UHS 7/4) | Foundry (entry area) | Roof of the covered walkway in the south-western corner (ludo.guide: metal room on the western side); drop down from the upper stairs or walkway; next to a corpse | none | none |
 | 7 | F. Scott Key Trail & Campground (UHS 7/9) | Campground | Picnic table, the middle of three in a row (ludo.guide: north of the trailer) | none | none |
 | 11 | Germantown Police HQ area (UHS "Ruined house", 5/c) | Bombed-out house south-south-west of the HQ (wiki: road south of the fence-maze entrance, west to a house beside two ruined houses) | Wooden shelf or bookshelf | none | none |
@@ -170,9 +170,9 @@ _source: P2-research 2026-12-09, refs p2:4,7,9 · capture: web_fetch · confiden
 Access chain pointers (navigation only, solved elsewhere): Fort Constantine bunker (Ted Strayer's key), Citadel (story-gated), Vault 92, National Archives sub-basement (Very Hard gate).
 _source: P2-research 2026-12-09, refs p2:1,4,7,9,30 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 4 sources, 1 language]
 
-Slice gaps for 5.2 (SB2). (1) Non-English source: no per-copy page for these three titles was readable. The Fandom wiki pages in Russian, Polish and German for "Duck and Cover!" do not exist (404 pages read), no GRYOnline.pl page with book lists was found for these titles (GRYOnline pages seen in search results are the guide index and map-sector pages, not read for this slice), and the search for Russian and Polish guides returned only the same English pages. So every label above is "1 language". (2) Map coordinates: no page gives them; UHS zone and sub-ids are the only positions. (3) Video and Reddit: not reached for this slice (no video transcript tool used; no Reddit fetch tried). (4) Not independently counted: ludo.guide and GamerGuides share text and are one source; the Duck and Cover! GamerGuides page text appended a following section that was saved in condensed form only (see raw index row SB2-06). (5) Not found on any page: container respawn behaviour for these static copies, and the exact content of the level-9 gate at row 8. `[location inventory incomplete]` applies only to those two points; the 25 locations of each title are complete.
+Gaps. (1) Non-English source: no per-copy page for these three titles was readable. The Fandom wiki pages in Russian, Polish and German for "Duck and Cover!" do not exist (404 pages read), no GRYOnline.pl page with book lists was found for these titles (GRYOnline pages seen in search results are the guide index and map-sector pages, not read for this slice), and the search for Russian and Polish guides returned only the same English pages. So every label above is "1 language". (2) Map coordinates: no page gives them; UHS zone and sub-ids are the only positions. (3) Video and Reddit: not reached for this slice (no video transcript tool used; no Reddit fetch tried). (4) Not independently counted: ludo.guide and GamerGuides share text and are one source; the Duck and Cover! GamerGuides page text appended a following section that was saved in condensed form only. (5) Not found on any page: container respawn behaviour for these static copies, and the exact content of the level-9 gate at row 8. `[location inventory incomplete]` applies only to those two points; the 25 locations of each title are complete.
 
-Sources found but not read by SB2: a YouTube skill-book walkthrough was not searched for; the Nexus Mods page https://www.nexusmods.com/fallout3/mods/16341 (a mod page that appeared in search results mentioning Duck and Cover! at Fort Constantine, not a vanilla source) and https://www.gry-online.pl/S024.asp?ID=813 (GRYOnline.pl Fallout 3 guide index; seen in search results, not opened, no book list known).
+Sources found but not read: a YouTube skill-book walkthrough was not searched for; the Nexus Mods page https://www.nexusmods.com/fallout3/mods/16341 (a mod page that appeared in search results mentioning Duck and Cover! at Fort Constantine, not a vanilla source) and https://www.gry-online.pl/S024.asp?ID=813 (GRYOnline.pl Fallout 3 guide index; seen in search results, not opened, no book list known).
 
 ## Guns and Bullets (Small Guns; +1 point, +2 with Comprehension)
 
@@ -277,7 +277,7 @@ _source: P2-research 2026-12-09, refs p2:33,38,44,46 · capture: web_fetch · co
 | # | UHS id | Place (building or interior) | Container or spot, access inside | Flags | tier |
 |---|---|---|---|---|---|
 | 5 | z2/c | Abandoned Tent north-east of Mason Dixon Salvage | On a metal shelf between two ammunition boxes (W) | none | none |
-| 7 | z4/7 | Vault 87, reactor chamber level (L files it as "Little Lamplight - Reactor Chamber") | Small wooden crate or box on the ground near a mannequin or stone statue, in the south-western corner of the level beyond a closed door (L); W: "box near a stone statue in the reactor chamber"; U: "small box next to mannequin near vault entrances" (U adds "on a main quest") | none reported; reachable only through the Vault 87 route (Little Lamplight or Murder Pass, per the earlier phase's edge list) | progression |
+| 7 | z4/7 | Vault 87, reactor chamber level (L files it as "Little Lamplight - Reactor Chamber") | Small wooden crate or box on the ground near a mannequin or stone statue, in the south-western corner of the level beyond a closed door (L); W: "box near a stone statue in the reactor chamber"; U: "small box next to mannequin near vault entrances" (U adds "on a main quest") | none reported; reachable only through the Vault 87 route (Little Lamplight or Murder Pass, per the edge list in `nav/architecture.md`) | progression |
 | 18 | z8/b | Calverton village ruins (U) = "Near Jury Street Metro station, south of the unmarked Calverton church, in a broken house; reached by walking east from Evergreen Mills" (W) = "VAPL-84 Power Station Area, rubble of destroyed houses north of the power station, near a church with two books and a truck with another book" (L, which counts four books in a small area) | U: on top of wooden shelves in the south-western house remains; L: on a counter near large destroyed books; W gives no container | none | none |
 
 _source: P2-research 2026-12-09, refs p2:33,38,44,46 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Contradicted across sources -- see notes]
@@ -292,7 +292,7 @@ _source: P2-research 2026-12-09, refs p2:29,33,38,44,46 · capture: web_fetch ·
 
 Notes for Nikola Tesla and You.
 
-Row 7, place name: L files the copy under "Little Lamplight - Reactor Chamber" while W and U file it under Vault 87; the crate or box near a mannequin or statue, in a reactor chamber, matches. I treat it as one copy (Vault 87 is reached through Little Lamplight, so the anchor is wrong by one hop in L).; the identity itself is because no page cross-references the two names.
+Row 7, place name: L files the copy under "Little Lamplight - Reactor Chamber" while W and U file it under Vault 87; the crate or box near a mannequin or statue, in a reactor chamber, matches. It is treated as one copy (Vault 87 is reached through Little Lamplight, so the anchor is wrong by one hop in L). The identity itself is unverified because no page cross-references the two names.
 _source: P2-research 2026-12-09, refs p2:29,33,38,44,46 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Contradicted across sources -- see notes]
 
 Row 18, three anchors (Calverton village, near the Jury Street Metro station, VAPL-84 Power Station area) and two containers (shelves versus counter); all three mention the Calverton church or a nearby church. Matched by me; one copy.
@@ -363,7 +363,7 @@ _source: P2-research 2026-12-09, refs p2:34,40,44,48 · capture: web_fetch · co
 
 Notes for Pugilism Illustrated.
 
-Row 9: L's "Little Lamplight - Living Quarters" equals W's and U's "Vault 87 living quarters, Average-locked room" by description (Average lock, upper level, shelf); same anchor mistake as Tesla row 7., identity.
+Row 9: L's "Little Lamplight - Living Quarters" equals W's and U's "Vault 87 living quarters, Average-locked room" by description (Average lock, upper level, shelf); same anchor mistake as Tesla row 7.
 _source: P2-research 2026-12-09, refs p2:34,40,44,48 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Contradicted across sources -- see notes]
 
 Row 2: L's anchor (Abandoned Car Fort) differs from W and U (SatCom Array NW-07c, zone 1); all describe an internment truck on the highway. Treated as one truck.
@@ -372,7 +372,7 @@ _source: P2-research 2026-12-09, refs p2:34,40,44,48 · capture: web_fetch · co
 Rows 19, 21, 23: same place, different room corner or table-versus-counter wording; the copy count does not change.
 _source: P2-research 2026-12-09, refs p2:34,40,44,48 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 3 sources, 1 language]
 
-Reward value: ludo.guide states "+3 Unarmed" while the wiki states +1 (+2 with Comprehension) and UHS says 1 point. The earlier phase's +1 stands;, `vector: mechanic`, `spoiler: none`. This is a ludo.guide error, the only Fallout 3 source read that gives a +3 figure for this book.
+Reward value: ludo.guide states "+3 Unarmed" while the wiki states +1 (+2 with Comprehension) and UHS says 1 point. The +1 stands. This is a ludo.guide error, the only Fallout 3 source read that gives a +3 figure for this book.
 _source: P2-research 2026-12-09, refs p2:34,40,50 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 Ownership: only the wiki flags rows 10 and 20 as "must be stolen"; L and U do not.
@@ -383,7 +383,7 @@ _source: P2-research 2026-12-09, refs p2:29 · capture: web_fetch · confidence:
 
 ## Flamethrower Recipes count (25 vs 30)
 
-Verdict: 25 fixed copies plus one respawning copy, so the number is "25 fixed, unlimited by respawn"; 30 is not a count of copies. `vector: item`, `spoiler: none`. The 25 container-level rows were done by the earlier phase and are not repeated; the check below only counts and compares.
+Conclusion: 25 fixed copies plus one respawning copy, so the number is "25 fixed, unlimited by respawn"; 30 is not a count of copies. `vector: item`, `spoiler: none`. The 25 container-level rows are not repeated here; the check below only counts and compares.
 _source: P2-research 2026-12-09, refs p2:29,36,41,49 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 3 sources, 1 language]
 
 | Source | What it says about the count | Rows it lists | Refs | tier |
@@ -397,16 +397,16 @@ _source: P2-research 2026-12-09, refs p2:29,36,41,49 · capture: web_fetch · co
 
 Findings.
 
-1. Fixed copies: all three lineages list 25 and the rows match one to one by place (checked each of the 25 wiki rows against the UHS list and the ludo.guide list; the names differ for a few: UHS "Two corpses" z2/k = wiki and ludo.guide Reclining Groves ridge by a dead mercenary; UHS "Wrecked vehicle" z3/e = the Grisly Diner bus; UHS "Raiders and truck wreck" z6/h = the Corvega Factory truck; UHS "Jackknifed red and white truck" z8/h = the truck south-east of the Jury Street church; UHS "Dot's Diner" = the Nuka-Cola Plant diner). The identity of those five matches is (description match only, no page cross-references them).
+1. Fixed copies: all three lineages list 25 and the rows match one to one by place (checked each of the 25 wiki rows against the UHS list and the ludo.guide list; the names differ for a few: UHS "Two corpses" z2/k = wiki and ludo.guide Reclining Groves ridge by a dead mercenary; UHS "Wrecked vehicle" z3/e = the Grisly Diner bus; UHS "Raiders and truck wreck" z6/h = the Corvega Factory truck; UHS "Jackknifed red and white truck" z8/h = the truck south-east of the Jury Street church; UHS "Dot's Diner" = the Nuka-Cola Plant diner). The identity of those five matches is unverified (description match only, no page cross-references them).
 _source: P2-research 2026-12-09, refs p2:29,36,41,49 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Hypothesis -- unverified]
 
-2. Why "30" appears: the book's own title is "30 Handy Flamethrower Recipes". The ludo.guide page repeats the title number as a copy count in its summary ("all 30 ... books") while listing 25; this is a title echo, my reading (model analysis, 2026-12-09), not a source claim of 30 placed copies.
+2. Why "30" appears: the book's own title is "30 Handy Flamethrower Recipes". The ludo.guide page repeats the title number as a copy count in its summary ("all 30 ... books") while listing 25; this is a title echo (model analysis, 2026-12-09), not a source claim of 30 placed copies.
 _source: P2-research 2026-12-09, refs p2:36 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-3. Why a count above 25 is possible: one raider in Bethesda Offices East carries a copy and respawns (wiki: every 72 in-game hours; UHS: every 3 to 5 days). The two respawn intervals differ; no page tests either. on the interval only.
+3. Why a count above 25 is possible: one raider in Bethesda Offices East carries a copy and respawns (wiki: every 72 in-game hours; UHS: every 3 to 5 days). The two respawn intervals differ; no page tests either.
 _source: P2-research 2026-12-09, refs p2:41,49 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
-5. Reward text differs: ludo.guide says each book "increases your Flamethrower damage by 5%"; the wiki says +1 Big Guns (+2 with Comprehension); UHS says 1 point. The wiki also notes that a copy used in Fallout: New Vegas shows "+3"; that is a different game and not used here. The earlier phase's +1 stands.,.
+5. Reward text differs: ludo.guide says each book "increases your Flamethrower damage by 5%"; the wiki says +1 Big Guns (+2 with Comprehension); UHS says 1 point. The wiki also notes that a copy used in Fallout: New Vegas shows "+3"; that is a different game and not used here. The +1 stands.
 _source: P2-research 2026-12-09, refs p2:36,41,50 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 6. One row detail that differs: the Anchorage Memorial door needs Repair 35 plus a door component (ludo.guide) or Repair 95, or 35 with the door component (wiki). Not needed for the count.

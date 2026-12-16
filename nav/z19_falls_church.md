@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places, gates and edges (stub zone)
 
-Places: Marigold Station (Falls Church Metro); Falls Church/Mason District Metro; Office Building (#1); Office Building (#2); Arlington / Falls Church Metro (North); LOB Enterprises (19.06). LOB East Wing CEO office: the LOB Enterprises CEO key opens its safe (Zhu-Rong pistol case, 5.8).
+Places: Marigold Station (Falls Church Metro); Falls Church/Mason District Metro; Office Building (#1); Office Building (#2); Arlington / Falls Church Metro (North); LOB Enterprises (19.06). LOB East Wing CEO office: the LOB Enterprises CEO key opens its safe (Zhu-Rong pistol case).
 _source: P2-research 2026-12-09, refs p2:94,145,156 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 3 sources, 1 language]
 
 ## Map data: printed coordinates

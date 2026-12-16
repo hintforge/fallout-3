@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places, gates and edges (stub zone)
 
-Places: Capitol Building East Entrance; Penn Ave / Seward Sq Metro (Seward Square North); Office Building (Talon Artillery Strike Point); Sewer (Seward Square); Anacostia Crossing Station (Seward Sq Southeast); Reilly's Rangers Compound (18.05 in the FAQ). Edges: (Anacostia Crossing, Anacostia Crossing Station, Seward Sq. Southeast). Reilly's Rangers: the quest source of the Ranger battle armor (5.4).
+Places: Capitol Building East Entrance; Penn Ave / Seward Sq Metro (Seward Square North); Office Building (Talon Artillery Strike Point); Sewer (Seward Square); Anacostia Crossing Station (Seward Sq Southeast); Reilly's Rangers Compound (18.05 in the FAQ). Edges: (Anacostia Crossing, Anacostia Crossing Station, Seward Sq. Southeast). Reilly's Rangers: the quest source of the Ranger battle armor.
 _source: P2-research 2026-12-09, refs p2:94,144,149 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · entity: talon-company · entity-status: unspecified_ [Confirmed: 3 sources, 1 language]
 > see factions/talon-company.md for full summary
 

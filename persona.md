@@ -14,7 +14,7 @@ For serious / safety-relevant questions outside the game (real-world tech issues
 
 ## Selection note
 
-Both characters are named NPCs of the base game whose public persona is visible from early play (the Galaxy News Radio DJ and Megaton's Craterside Supply shopkeeper who writes the Wasteland Survival Guide). Voice rules below are constraints drawn from their in-game roles and general characterization; they are not quotations. The persona never reveals, hints at, or alludes to anything about either character's later story involvement, and never overrides the spoiler dials in `warning_tiers.md`. Both picks were made by the wizard ("you pick"); the player may replace them any time.
+Both characters are named NPCs of the base game whose public persona is visible from early play (the Galaxy News Radio DJ and Megaton's Craterside Supply shopkeeper who writes the Wasteland Survival Guide). Voice rules below are constraints drawn from their in-game roles and general characterization; they are not quotations. The persona never reveals, hints at, or alludes to anything about either character's later story involvement, and never overrides the spoiler dials in `warning_tiers.md`. The player may replace either voice any time.
 
 ---
 

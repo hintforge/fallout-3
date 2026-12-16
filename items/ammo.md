@@ -51,7 +51,7 @@ _source: P4-research 2026-12-16, refs p4:5,6 · capture: web_fetch · confidence
 Assigned to Broken Steel: Precision Gatling laser (electron charge pack), Rapid-torch flamer and Slo-burn flamer (flamer fuel).
 _source: P4-research 2026-12-16, refs p4:5,6 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-Add-on weapons the ammunition page names without an add-on, placed here by the add-on's own item list read at P3. Broken Steel: Tesla cannon (electron charge pack), Heavy incinerator (flamer fuel), Tri-beam laser rifle (microfusion cell).
+Add-on weapons the ammunition page names without an add-on, placed here by the add-on's own item list. Broken Steel: Tesla cannon (electron charge pack), Heavy incinerator (flamer fuel), Tri-beam laser rifle (microfusion cell).
 _source: P4-research 2026-12-16, refs p4:5 and p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
 Broken Steel: Callahan's Magnum (.44).

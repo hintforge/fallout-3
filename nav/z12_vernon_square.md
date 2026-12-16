@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places, gates and edges (stub zone)
 
-Places: Metro Junction (Vernon Square North); Vault-Tec Headquarters (Guest Relations); Vernon East / Takoma Park (Vernon Square East); Sewer Entrance; Metro Junction (Vernon Square Station); Freedom Street Station (Vernon Square Station); Our Lady of Hope Hospital; The Statesman Hotel (12.08); Sewer. Edge: (Vernon Square East, Takoma Park) via Vernon East/Takoma Park metro. Gates: the Sewer Entrance beside the Cinema has a storage-room door at Average lock holding a Dean's Electronics copy (5.2); the crater sewer under the crashed rocket holds a skill book in a high-radiation room (5.2). The Takoma behemoth is reached only through Vernon Square East.
+Places: Metro Junction (Vernon Square North); Vault-Tec Headquarters (Guest Relations); Vernon East / Takoma Park (Vernon Square East); Sewer Entrance; Metro Junction (Vernon Square Station); Freedom Street Station (Vernon Square Station); Our Lady of Hope Hospital; The Statesman Hotel (12.08); Sewer. Edge: (Vernon Square East, Takoma Park) via Vernon East/Takoma Park metro. Gates: the Sewer Entrance beside the Cinema has a storage-room door at Average lock holding a Dean's Electronics copy; the crater sewer under the crashed rocket holds a skill book in a high-radiation room. The Takoma behemoth is reached only through Vernon Square East.
 _source: P2-research 2026-12-09, refs p2:94,122,138,149 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 4 sources, 1 language]
 
 ## Map data: printed coordinates

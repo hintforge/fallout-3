@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run, nothing to compare it against; many rows are incomplete: the result named which locations it could not read; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; many rows are incomplete; refs resolve in `sources/p3_references.md`)
 
 The add-on rows that the base-game weapon list (`items/weapons.md`: 39 base-game unique weapons) and armor list (`items/armor.md`) leave out. The general weapon, armor and ammunition lists (P4) are in `items/weapons.md`, `items/armor.md` and `items/ammo.md`, where the add-on names the P4 pages list are kept as names only. A `missable` column holds the row's missable overlay. Collectibles (suitcases, ingots, Quantum bottles) are in `items/dlc_collectibles.md`.
 
@@ -88,7 +88,7 @@ _source: P3-research 2026-12-16, refs p3:405,409 · capture: web_fetch · confid
 | Ritual knife | caves beneath the ritual site, stuck in a skull on the sacrificing table near The Krivbeknih, after starting The Dark Heart of Blackhall | no, but quest-gated | | progression |
 | The Dismemberer | reward from Plik after Plik's Safari (Coastal grotto) | no | | progression |
 | Backwater rifle | Chinese intelligence bunker under the Calvert Mansion greenhouse; on a shelf next to the door in the downstairs room (Fandom) or the shelf opposite the terminal (Gamer Guides) | no | | progression |
-| Toy knife | not read; `unknown` (brief: south of Turtledove Detention Camp) [unlock-chain incomplete -- container/tier unknown] | | | progression |
+| Toy knife | not read; `unknown` (one source: south of Turtledove Detention Camp) [unlock-chain incomplete -- container/tier unknown] | | | progression |
 
 _source: P3-research 2026-12-16, refs p3:9,603,604,605,606 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
 

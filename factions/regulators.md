@@ -24,10 +24,10 @@ _source: P1-research 2026-12-09, refs 101,200,203,301,304,328 · capture: web_fe
 
 `reputation/karma.md`, `factions/talon-company.md`.
 
-## Additions at P2
+## Also in other files
 
-Back-pointers from the P2 pass: each entry names the file that holds the full claim.
+Each entry names the file that holds the full claim.
 
-In `items/skill_books_noncombat.md`: Row 25: ludo.guide and GamerGuides say a bus; the wiki and UHS say a jackknifed freeway truck, east of Regulator HQ and north-north-east of the Wheaton Armory. Same stretch of elevated highway. The Regulator HQ map marker exists only with the Lawbringer perk (earlier-phase fact), so the wiki's "closest marker" label is perk-dependent while the book itself is not perk-gated.
+In `items/skill_books_noncombat.md`: Row 25: ludo.guide and GamerGuides say a bus; the wiki and UHS say a jackknifed freeway truck, east of Regulator HQ and north-north-east of the Wheaton Armory. Same stretch of elevated highway. The Regulator HQ map marker exists only with the Lawbringer perk, so the wiki's "closest marker" label is perk-dependent while the book itself is not perk-gated.
 _source: P2-research 2026-12-09, refs p2:23,25,26,28 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · entity: regulators · entity-status: unspecified_ [Hypothesis -- unverified]
 

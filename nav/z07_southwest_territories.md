@@ -17,12 +17,12 @@ _source: P2-research 2026-12-09, refs p2:94,133 · capture: web_fetch · confide
 
 ## Entry and exit edges
 
-Edges: (Smith Casey's garage, Vault 112) story-gate; (Vault 112, Tranquility Lane) one-way; (Tenpenny Tower, Warrington Station) optional via the generator-room key (earlier phase for the first two).
+Edges: (Smith Casey's garage, Vault 112) story-gate; (Vault 112, Tranquility Lane) one-way; (Tenpenny Tower, Warrington Station) optional via the generator-room key.
 _source: P2-research 2026-12-09, refs p2:156 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
 ## Sequential gates
 
-Gates: Evergreen Mills: slave pen key (raider; a locker in the north-east guard house), Foundry storage key (desk on the top floor), Madame's key (brothel); the behemoth cage's electrified gate is switched off at the generator outside. Tenpenny Tower: suite key from Burke or the player's own suite key; the key to the Tenpenny generator room (Chief Gustavo or Herbert Dashwood after you learn of the basement) opens the door to Warrington Station from the tower exterior. Smith Casey's garage to Vault 112: the switch in the second room (earlier phase) (earlier phase). F. Scott Key: a deathclaw guards the Deathclaw gauntlet schematic. Dunwich Building: the Virulent Underchambers need a straight drop; the Melee Weapons bobblehead is up the second staircase.
+Gates: Evergreen Mills: slave pen key (raider; a locker in the north-east guard house), Foundry storage key (desk on the top floor), Madame's key (brothel); the behemoth cage's electrified gate is switched off at the generator outside. Tenpenny Tower: suite key from Burke or the player's own suite key; the key to the Tenpenny generator room (Chief Gustavo or Herbert Dashwood after you learn of the basement) opens the door to Warrington Station from the tower exterior. Smith Casey's garage to Vault 112: the switch in the second room. F. Scott Key: a deathclaw guards the Deathclaw gauntlet schematic. Dunwich Building: the Virulent Underchambers need a straight drop; the Melee Weapons bobblehead is up the second staircase.
 _source: P2-research 2026-12-09, refs p2:75,122,133,156 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 2 · category: mainline · spoiler: progression_ [Confirmed: 4 sources, 1 language]
 
 ## Optional branches, confusions and soft-lock warnings

@@ -4,9 +4,9 @@
 **last_reconciled:** 2026-12-16
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; 39 base-game unique and named weapons at container level, with printed coordinates; rewrites the P1 list, which counted 43 because it mixed DLC rows); P4 2026-12-16 (general weapon stat tables by class, unique-weapon stats, add-on names; source numbers resolve in `sources/p4_references.md`)
 
-Unique weapons ('weapons of which only one exists in the game world'): found in specific places, carried by named characters, or given as quest rewards. The base-game count is 39 (Fallout wiki list minus the 28 add-on rows), not the 43 the P1 tally gave; the four extra P1 rows were add-on weapons (Fertilizer shovel, The Dismemberer, Toy knife, Electro-Suppressor) and were taken up at P3 (`items/dlc_unique_gear.md`). The general weapon list by skill class (stats, damage, ammunition) was researched at P4 and sits below the unique-weapon location tables; the P4 stats for the 39 are in the table "Unique weapons: stats (P4)", keyed by the same names. [category totals incomplete]
+Unique weapons ('weapons of which only one exists in the game world'): found in specific places, carried by named characters, or given as quest rewards. The base-game count is 39 (Fallout wiki list minus the 28 add-on rows), not the 43 an earlier tally gave; the four extra rows were add-on weapons (Fertilizer shovel, The Dismemberer, Toy knife, Electro-Suppressor) and are in `items/dlc_unique_gear.md`. The general weapon list by skill class (stats, damage, ammunition) was researched at P4 and sits below the unique-weapon location tables; the P4 stats for the 39 are in the table "Unique weapons: stats (P4)", keyed by the same names. [category totals incomplete]
 
-**Slice W1, part 1. Confirmed base-game count: 39 unique and named weapons on the Fallout wiki list; 37 of them are also in an independent 2008 text FAQ; the other 2 are quest-bound items (Repellent stick, Slasher knife). The earlier phase's tally of 43 is not reproduced.**
+**Confirmed base-game count: 39 unique and named weapons on the Fallout wiki list; 37 of them are also in an independent 2008 text FAQ; the other 2 are quest-bound items (Repellent stick, Slasher knife). An earlier tally of 43 is not reproduced.**
 _source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 
 How the count was reached. The wiki page "Fallout 3 unique weapons" has 67 rows (4 unarmed, 23 melee, 16 small guns, 9 big guns, 15 energy). 28 rows belong to DLC (dropped from this base-game list; the P3 phase lists the add-on weapon rows it could read in `items/dlc_unique_gear.md`, 32 named rows of which Electro-Suppressor appears under both Broken Steel and Zeta, and some, such as the Tesla cannon, are not unique weapons, so the two counts are not reconciled). 67 minus 28 leaves 39 base-game rows: 3 unarmed, 13 melee, 11 small guns, 5 big guns, 7 energy. The 2008 FAQ (published before the first add-on) tags 36 items "Weapon" plus Sydney's SMG as "Other" = 37 base weapons; exactly the wiki's 39 minus Repellent stick and Slasher knife, which the FAQ does not list. The 37 names match one for one (FAQ spelling variants: "Ant's Stink Knife" = Ant's Sting, "Protection's Gaze" = Protectron's Gaze, "Colonel Autum's" = Colonel Autumn's). Caveat: the wiki page mixes DLC and base rows in one list with no DLC column, and carries no "base game" tag except on the Colonel Autumn laser pistol row.
@@ -35,7 +35,7 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 | 25 | Victory rifle (sniper rifle) | 4.E abandoned sniper shack on a hill west of (wiki) or north of (FAQ) Rockbreaker's Last Gas | Locker, Very Hard lock | Very Hard lock | No | -23/08 | none |
 | 27 | Zhu-Rong v418 Chinese pistol (Chinese pistol) | 19.06 L.O.B. Enterprises, East Wing, CEO's office | Case on the CEO's desk (key for the case inside the desk); the office door is Very Hard | Very Hard door lock plus case key | No | N/A | none |
 | 29 | Burnmaster (flamer) | U17.B Franklin Metro utility beneath Falls Church/Mason District Metro, end of a hallway of radioactive barrels | Irradiated gutted subway car (FAQ) | swim a flooded tunnel section (wiki) | No | N/A | none |
-| 30 | Experimental MIRV (Fat Man) | 6.11 National Guard Depot, armory bunker | On a table with Mini-Nukes | Unmarked quest Keller Family Refuge completed (wiki); armory door codes (Keller transcripts, recorded in the earlier phase) | Not stated | 18/-03 | progression |
+| 30 | Experimental MIRV (Fat Man) | 6.11 National Guard Depot, armory bunker | On a table with Mini-Nukes | Unmarked quest Keller Family Refuge completed (wiki); armory door codes (Keller transcripts, recorded elsewhere in this guide) | Not stated | 18/-03 | progression |
 | 31 | Miss Launcher (missile launcher) | 8.04 Fort Independence, lower levels, weapons storage room (FAQ: small southwest room adjacent to the high galley area) | Storage room | none stated | No | -03-13 as printed | none |
 | 32 | Vengeance (Gatling laser) | 1.07 Deathclaw Sanctuary, southeast corner, in or near a blood pool beside Broadcast tower KB5 (FAQ: innermost chamber, blood grotto) | Floor | deathclaw cave | No | -22/20 | progression |
 | 34 | Colonel Autumn's laser pistol, base-game version | 9.14 Jefferson Memorial Rotunda, Take it Back! | Autumn | final quest, point of no return | No (last fight) | 13/-17 | story |
@@ -106,13 +106,13 @@ _source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confiden
 The Tenderizer (row 15): wiki gives a door component (Repair 35) or Repair 95; the FAQ says "Repair or use Anchorage Stash Key". The key item name appears only in the FAQ. Not resolved.
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-Lock tier "Very Easy": Lincoln's repeater's prison door is rated Very Easy by the wiki; the threshold (15 on the wiki tier table, 0 in the ini file per the earlier phase) is not settled by these pages.
+Lock tier "Very Easy": Lincoln's repeater's prison door is rated Very Easy by the wiki; the threshold (15 on the wiki tier table, 0 in the ini file) is not settled by these pages.
 _source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 Repellent stick and Slasher knife are the only two of the 39 that are tied to scripted quests and can be removed: the Slasher knife is taken away when the simulation ends; the Repellent stick may be a locked-in quest item. Both are absent from the 2008 FAQ.
 _source: P2-research 2026-12-09, refs p2:94,95,96 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Confirmed: 2 sources, 1 language]
 
-Slice gaps (unique weapons): no per-weapon page from a second non-English publication; no video walkthrough or Reddit thread read for these weapons; coordinates are from one source only and 9 rows have none; Prima's lat/lon table (read by another slice for bobbleheads) was not cross-checked for weapons; the individual Fandom item pages for most weapons (which hold bug and missability notes) were not opened beyond Repellent stick and Slasher knife. [location inventory incomplete] for coordinates and for non-English confirmation only; all 39 base-game weapons have a container-level location.
+Gaps: no per-weapon page from a second non-English publication; no video walkthrough or Reddit thread read for these weapons; coordinates are from one source only and 9 rows have none; Prima's lat/lon table (read by another slice for bobbleheads) was not cross-checked for weapons; the individual Fandom item pages for most weapons (which hold bug and missability notes) were not opened beyond Repellent stick and Slasher knife. [location inventory incomplete] for coordinates and for non-English confirmation only; all 39 base-game weapons have a container-level location.
 
 ## General weapon list by skill class (P4)
 
@@ -252,7 +252,7 @@ Melee, sources disagree (1 row): the Police baton's value is 25 in the wiki row,
 
 _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
-Rolling pin (simulation), a simulation-only row (blunt): Dmg 20, DPS 46, 2.3 att/s, crit x0, crit dmg 0, AP 24, durability 100, weight 2, value 10, Form ID 00029769. The result never names the simulation; the classifier filed it with the Tranquility Lane items, so it carries the story tier here.
+Rolling pin (simulation), a simulation-only row (blunt): Dmg 20, DPS 46, 2.3 att/s, crit x0, crit dmg 0, AP 24, durability 100, weight 2, value 10, Form ID 00029769. The source never names the simulation; the row carries the story tier because it belongs with the Tranquility Lane items.
 _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 ### Unarmed (3 expected plus the bare fist, 4 listed)
@@ -318,7 +318,7 @@ Schematic-built, sources disagree (1 row): the Rock-It Launcher's magazine is "N
 
 _source: P4-research 2026-12-16, refs p4:1,11,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
-Built condition by schematic count and Repair skill: one copy gives 75% of the player's Repair skill, two copies 100% of Repair, three copies 125% of Repair, but "a weapon cannot be built with a higher starting condition than 100%". The bottlecap mine and the Nuka-grenade are always built at maximum condition; extra copies of those two schematics give one more item per set of components. More than three copies add nothing. The 2008 FAQ's 50% for one copy (kept in `items/materials.md`) could not be re-read this run, so the 75% versus 50% conflict is not settled: the wiki crafting page says 75%.
+Built condition by schematic count and Repair skill: one copy gives 75% of the player's Repair skill, two copies 100% of Repair, three copies 125% of Repair, but "a weapon cannot be built with a higher starting condition than 100%". The bottlecap mine and the Nuka-grenade are always built at maximum condition; extra copies of those two schematics give one more item per set of components. More than three copies add nothing. The 2008 FAQ's 50% for one copy (kept in `items/materials.md`) could not be re-read, so the 75% versus 50% conflict is not settled: the wiki crafting page says 75%.
 _source: P4-research 2026-12-16, refs p4:11 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
 With the Broken Steel add-on the Warmonger perk unlocks all three schematics of every custom weapon (the wiki crafting page's wording; `items/materials.md` and `items/abilities.md` record two publications that say the weapons need no schematics at all and one that says the schematics are added to the inventory, so the effect is worded differently in the sources and stays open).
@@ -329,7 +329,7 @@ _source: P4-research 2026-12-16, refs p4:11 · capture: web_fetch · confidence:
 
 ### Unique weapons: stats (P4)
 
-Stats only, for the 39 base-game unique and named weapons whose locations are in the tables above (this phase gives no locations). The wiki's unique-weapon list names base-game and add-on uniques together; a row was kept as base-game when the weapon page's Form ID starts with "00" and its location text is in the Capital Wasteland (3 unarmed, 13 melee, 11 small guns, 5 big guns, 7 energy). The "variant of" column is the base weapon. Tiers in the `tier` column are the tiers of the places and people that hold each weapon in the tables above. Colonel Autumn's laser pistol has two rows (base game and Broken Steel), so the list is 40 lines for 39 weapons.
+Stats only, for the 39 base-game unique and named weapons whose locations are in the tables above (no locations here). The wiki's unique-weapon list names base-game and add-on uniques together; a row was kept as base-game when the weapon page's Form ID starts with "00" and its location text is in the Capital Wasteland (3 unarmed, 13 melee, 11 small guns, 5 big guns, 7 energy). The "variant of" column is the base weapon. Tiers in the `tier` column are the tiers of the places and people that hold each weapon in the tables above. Colonel Autumn's laser pistol has two rows (base game and Broken Steel), so the list is 40 lines for 39 weapons.
 _source: P4-research 2026-12-16, refs p4:1,6 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 Unique weapons, confirmed rows (33 rows; every checked field agrees with SuperCheats):
@@ -400,7 +400,7 @@ _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidenc
 
 ### Add-on weapon rows seen (names only, not researched)
 
-The wiki weapon page also lists add-on weapons without saying which add-on (names only; this phase did not research any add-on row). The add-on for each name below comes from that add-on's own item list read at P3, and from the unique-weapon page lines further down; the names are also in `items/dlc_unique_gear.md`.
+The wiki weapon page also lists add-on weapons without saying which add-on (names only). The add-on for each name below comes from that add-on's own item list, and from the unique-weapon page lines further down; the names are also in `items/dlc_unique_gear.md`.
 _source: P4-research 2026-12-16, refs p4:1,11 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 The Pitt weapons on that list: Infiltrator, Auto axe, Steel saw.

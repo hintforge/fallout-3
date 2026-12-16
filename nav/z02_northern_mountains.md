@@ -17,8 +17,8 @@ _source: P2-research 2026-12-09, refs p2:94,128 · capture: web_fetch · confide
 
 ## Entry and exit edges
 
-Edges: (Citadel, Paradise Falls) fast-travel / story-gate (earlier phase: "Citadel to Paradise Falls"); (Paradise Falls, Little Lamplight) via Rescue from Paradise (conditional: skipped by a speech check or Child at Heart) (earlier phase). No PONR. Fast travel out of the zone is normal. Soft-lock: none stated.
-_source: P2-research 2026-12-09, derived from earlier-phase corpus (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
+Edges: (Citadel, Paradise Falls) fast-travel / story-gate; (Paradise Falls, Little Lamplight) via Rescue from Paradise (conditional: skipped by a speech check or Child at Heart). No PONR. Fast travel out of the zone is normal. Soft-lock: none stated.
+_source: P2-research 2026-12-09, derived from other claims in this guide (no page address) · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
 ## Sequential gates
 
@@ -28,7 +28,7 @@ _source: P2-research 2026-12-09, refs p2:53,98,102,128,156 · capture: web_fetch
 
 ## Optional branches, confusions and soft-lock warnings
 
-Optional: Oasis has three quest completion paths: Linden's power armor and Poplar's hood; Maple's garb and a missile launcher; the Barkskin perk (5.4).
+Optional: Oasis has three quest completion paths: Linden's power armor and Poplar's hood; Maple's garb and a missile launcher; the Barkskin perk.
 _source: P2-research 2026-12-09, refs p2:128 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
 ## Map data: printed coordinates

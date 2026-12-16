@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places, gates and edges (stub zone)
 
-Places: Freedom Street Station; (Penn Ave North); White House Utility Tunnel (FAQ 15.02: Fat Man and mini-nukes on a concrete island, 5.8); Sewer (Penn Ave); Metro Central (Exterior); Penn Ave / Georgetown Metro; (Penn Ave Northwest); Hotel (Brotherhood stop point); Penn Ave/The Mall Metro (Penn Ave South); Penn Ave / Seward Sq Metro (Penn Ave East). Edge: (Seward Square North Metro, Penn Ave East). Metro Central holds the Dean's Electronics round-table copy behind a locked chain gate (5.2).
+Places: Freedom Street Station; (Penn Ave North); White House Utility Tunnel (FAQ 15.02: Fat Man and mini-nukes on a concrete island); Sewer (Penn Ave); Metro Central (Exterior); Penn Ave / Georgetown Metro; (Penn Ave Northwest); Hotel (Brotherhood stop point); Penn Ave/The Mall Metro (Penn Ave South); Penn Ave / Seward Sq Metro (Penn Ave East). Edge: (Seward Square North Metro, Penn Ave East). Metro Central holds the Dean's Electronics round-table copy behind a locked chain gate.
 _source: P2-research 2026-12-09, refs p2:94,141,149 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources, 1 language]
 
 ## Map data: printed coordinates

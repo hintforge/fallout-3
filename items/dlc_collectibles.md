@@ -2,9 +2,9 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** P3 2026-12-16 (one research run, nothing to compare it against; refs resolve in `sources/p3_references.md`; the numeric tiers on each line are the tier of the content itself, the `dlc:` flag gates the add-on)
+**research_run:** 2026-12-16 (one research pass; refs resolve in `sources/p3_references.md`; the numeric tiers on each line are the tier of the content itself, the `dlc:` flag gates the add-on)
 
-Add-on collectible inventories at container level where the sources gave it. Unique weapons and apparel are in `items/dlc_unique_gear.md`; the base-game Quantum list is `items/nuka_cola_quantum.md` (its add-on rows now point here). No add-on adds a bobblehead or a skill book that any source read names (negative claims, unverified); the one skill-book lead is under Broken Steel. Where a table has a `missable` column, `yes` is the row's missable overlay (a table tag cannot carry it per row).
+Add-on collectible inventories at container level where the sources gave it. Unique weapons and apparel are in `items/dlc_unique_gear.md`; the base-game Quantum list is `items/nuka_cola_quantum.md` (its add-on rows now point here). No add-on adds a bobblehead or a skill book that any source read names (negative claims, unverified); the one skill-book lead is under Broken Steel. Where a table has a `missable` column, `yes` marks the row as missable.
 
 ## Operation: Anchorage -- intel suitcases (collection, ten; Covert Ops perk)
 
@@ -44,7 +44,7 @@ _source: P3-research 2026-12-16, refs p3:6,9,11 · capture: web_fetch · confide
 Ordering conflict: Gamer Guides numbers the Camp Delta and depot cases 7 and 8 in the order walked, Fandom puts the ice camp as 7 and depot as 8 as well; the Russian guide puts the depot as 5 (the Russian numbering follows its own route) [translated from: Russian]. The numbering is contested; the ten places agree.
 _source: P3-research 2026-12-16, refs p3:6,9,11 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:operation-anchorage_ [Contradicted across sources -- see notes]
 
-Weapon schematics, themed collections, Nuka-Cola Quantum bottles: none located for this add-on in the read sources; the 14 add-on Quantum bottles named by the base-game phase (abandoned apartments 3, Adams Air Force Base 2, Museum Authority Building 1, Calvert Mansion 1, flooded sinkhole 2, ritual site 1, trapper's shack 1, engineering core 3) are not Anchorage locations; none is attributed to Anchorage [location inventory incomplete].
+Weapon schematics, themed collections, Nuka-Cola Quantum bottles: none located for this add-on in the read sources; the 14 add-on Quantum bottles named in the base-game list (abandoned apartments 3, Adams Air Force Base 2, Museum Authority Building 1, Calvert Mansion 1, flooded sinkhole 2, ritual site 1, trapper's shack 1, engineering core 3) are not Anchorage locations; none is attributed to Anchorage [location inventory incomplete].
 _source: P3-research 2026-12-16, refs p3:1001 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
 
 ## The Pitt -- steel ingots (collection, 100; Mill Worker; hand-in rewards)
@@ -129,7 +129,7 @@ Nuka-Cola Quantum (the five Broken Steel rows; located 5 of 5):
 
 _source: P3-research 2026-12-16, refs p3:1001 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-Old Olney underground and Presidential metro appear in the Broken Steel locations list, which settles the base-game phase's unresolved owner question (Broken Steel). That makes 16 add-on bottles in the wiki table (Pitt 3, Broken Steel 5, Point Lookout 5, Mothership Zeta 3) against the page's own headline "14 additional" (the headline omits those two rows).
+Old Olney underground and Presidential metro appear in the Broken Steel locations list, which settles the open owner question (Broken Steel). That makes 16 add-on bottles in the wiki table (Pitt 3, Broken Steel 5, Point Lookout 5, Mothership Zeta 3) against the page's own headline "14 additional" (the headline omits those two rows).
 _source: P3-research 2026-12-16, refs p3:405,1001 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:broken-steel_ [Contradicted across sources -- see notes]
 
 ## Point Lookout -- Bog Walker and Quantum bottles

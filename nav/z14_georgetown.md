@@ -12,7 +12,7 @@ Edges named here are place-to-place pairs. The cross-zone graph and the main-que
 
 ## Places, gates and edges (stub zone)
 
-Places: Tepid Sewer (Georgetown West); DCTA Tunnel 014-B Potomac (flooded; a Medicine skill book, 5.2); Grocer; Radiation King; Foggy Bottom Station (Exterior); Townhome (McClellan Household); Georgetown / The Mall Metro; (Georgetown South); Lo Maison Beauregard Lobby (14.08 in the FAQ); Penn Ave / Georgetown Metro; (Georgetown East). Edges: (Tepid Sewers 9.07, Georgetown West); (Georgetown South, Mall Northwest) via Georgetown/The Mall Metro.
+Places: Tepid Sewer (Georgetown West); DCTA Tunnel 014-B Potomac (flooded; a Medicine skill book); Grocer; Radiation King; Foggy Bottom Station (Exterior); Townhome (McClellan Household); Georgetown / The Mall Metro; (Georgetown South); Lo Maison Beauregard Lobby (14.08 in the FAQ); Penn Ave / Georgetown Metro; (Georgetown East). Edges: (Tepid Sewers 9.07, Georgetown West); (Georgetown South, Mall Northwest) via Georgetown/The Mall Metro.
 _source: P2-research 2026-12-09, refs p2:94,140,149 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources, 1 language]
 
 ## Map data: printed coordinates

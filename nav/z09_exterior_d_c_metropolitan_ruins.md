@@ -17,18 +17,18 @@ _source: P2-research 2026-12-09, refs p2:94,135 · capture: web_fetch · confide
 
 ## Entry and exit edges
 
-Edges: (Rivet City, Jefferson Memorial) story-gate (earlier phase); (Jefferson Memorial, Taft Tunnel/Citadel) one-way, PONR chapter-bound (earlier phase); (Citadel, Jefferson Memorial) one-way, PONR permanent (earlier phase); (Farragut West, Tenleytown/Friendship Station, Chevy Chase North) hub-spoke; (Anacostia Crossing, Anacostia Crossing Station, Seward Square Southeast / Museum Station); (Irradiated Metro, L'Enfant South); (Tepid Sewers, Georgetown West).
+Edges: (Rivet City, Jefferson Memorial) story-gate; (Jefferson Memorial, Taft Tunnel/Citadel) one-way, PONR chapter-bound; (Citadel, Jefferson Memorial) one-way, PONR permanent; (Farragut West, Tenleytown/Friendship Station, Chevy Chase North) hub-spoke; (Anacostia Crossing, Anacostia Crossing Station, Seward Square Southeast / Museum Station); (Irradiated Metro, L'Enfant South); (Tepid Sewers, Georgetown West).
 _source: P2-research 2026-12-09, refs p2:149 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Single source -- verify · class:editorial-en]
 
 ## Sequential gates
 
-Gates: Rivet City hub: Hangar key (security) opens the marketplace doors at night; many room keys; the Broken Bow section behind a Lockpick 100 door on the starboard side or an underwater door, with a switch inside the Very Hard door on the way out; Super-Duper Mart: the pharmacy key is in a metal crate and an employee ID avoids the robot; Anchorage Memorial: the Anchorage stash key (utility closet shelf in the service entrance, with The Tenderizer) opens the cellar stash; Jefferson Memorial: Colonel Autumn and Dad's death in the rotunda (late-game); the Citadel: Armory key, Durga's supply key; Marigold Station: Grady's safe key in a fire-hose box (Grady's Package), William Brandice's key; Arlington Library: Ink container in the Media Archive (5.6).
+Gates: Rivet City hub: Hangar key (security) opens the marketplace doors at night; many room keys; the Broken Bow section behind a Lockpick 100 door on the starboard side or an underwater door, with a switch inside the Very Hard door on the way out; Super-Duper Mart: the pharmacy key is in a metal crate and an employee ID avoids the robot; Anchorage Memorial: the Anchorage stash key (utility closet shelf in the service entrance, with The Tenderizer) opens the cellar stash; Jefferson Memorial: Colonel Autumn and Dad's death in the rotunda (late-game); the Citadel: Armory key, Durga's supply key; Marigold Station: Grady's safe key in a fire-hose box (Grady's Package), William Brandice's key; Arlington Library: Ink container in the Media Archive.
 _source: P2-research 2026-12-09, refs p2:53,80,94,109,120,123,135,156 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 4 sources, 1 language]
 > see npcs/colonel-autumn.md for full summary
 
 ## Optional branches, confusions and soft-lock warnings
 
-Soft-lock: Doctor Li leaves the game once Project Purity activates (outfit missed, 5.4).
+Soft-lock: Doctor Li leaves the game once Project Purity activates (outfit missed).
 _source: P2-research 2026-12-09, refs p2:113 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story · missable: yes · entity: madison-li · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/madison-li.md for full summary
 

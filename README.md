@@ -8,7 +8,7 @@ A free hint guide for Fallout 3 (2008) that lets you keep the joy of finding you
 
 Install the [reader](https://github.com/hintforge/reader) in any AI agent that can read files on your computer, then tell it:
 
-> Load the Fallout 3 guide from github.com/hintforge/fallout-3
+> Load the guide for Fallout 3 from github.com/hintforge/fallout-3
 
 Try "I'm stuck on this quest, give me a small nudge", "what should I do before I leave Megaton" or "what am I about to miss".
 

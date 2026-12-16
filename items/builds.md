@@ -42,7 +42,7 @@ _source: P1-research 2026-12-09, refs 216 · capture: web_fetch · confidence: m
 
 ## Hybrid builds
 
-Backstabbing Sneak (GameRant): PE, AG, LK; tags Sneak, Small Guns, Melee; perks Silent Running, Thief, Finesse, Mister Sandman, Light Step, Infiltrator; silenced 10mm or a knife. Cowboy Gunslinger (GameRant): tags Small Guns, Barter, Speech; perks Gun Nut, Scoundrel, Gunslinger, Commando, Impartial Mediation (it mentions a Point Lookout weapon, P3).
+Backstabbing Sneak (GameRant): PE, AG, LK; tags Sneak, Small Guns, Melee; perks Silent Running, Thief, Finesse, Mister Sandman, Light Step, Infiltrator; silenced 10mm or a knife. Cowboy Gunslinger (GameRant): tags Small Guns, Barter, Speech; perks Gun Nut, Scoundrel, Gunslinger, Commando, Impartial Mediation (it mentions a Point Lookout weapon).
 _source: P1-research 2026-12-09, refs 213 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en]
 
 GamerGuides publishes a Broken Steel-level build (level range 22 to 30: the add-on perks are in `items/abilities.md` and the XP table in `items/upgrades.md`; its perk table is in table order, not level order). Base-game picks that overlap: Swift Learner, Bloody Mess, Paralyzing Palm, Black Widow/Lady Killer, Sniper, Grim Reaper's Sprint, Iron Fist x3, Silent Running, Ninja, Gunslinger, Robotics Expert, Concentrated Fire, Toughness, Cyborg, Strong Back, Better Criticals, Commando, Action Boy, Finesse, Life Giver.
@@ -81,7 +81,7 @@ Pairs a gear page names between a perk, a rule and an item (all from the one wik
 
 _source: P4-research 2026-12-16, refs p4:1,3,6,7,8,10,11,13,14,15,18 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-Add-on pairs (names only), each placed by the add-on's own item list read at P3. Broken Steel: Action Boy and Action Girl also stack with Lag-Bolt's combat armor (+10 AP).
+Add-on pairs (names only), each placed by the add-on's own item list. Broken Steel: Action Boy and Action Girl also stack with Lag-Bolt's combat armor (+10 AP).
 _source: P4-research 2026-12-16, refs p4:1,2,14 and p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
 The Pitt: Action Boy and Action Girl also stack with the tribal power armor (+15 AP); the Pitt Fighter perk changes the base damage of some weapons.

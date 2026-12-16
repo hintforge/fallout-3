@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-16
 **research_run:** P1 2026-12-09, extended by P2 2026-12-09 (rows M32 to M53) and P3 2026-12-16 (rows M54 to M75, the add-ons) and P4 2026-12-16 (rows M76 to M79, merchants and gear, at the end) (no single published missable list for Fallout 3 was found; the rows are assembled from per-quest text, so the set is [category totals incomplete]; Reddit and video missable lists were unreachable)
 
-Aggregated catalog of every missable item, quest, companion and achievement found at P1 -- the cross-cutting summary for "what am I about to lose if I leave this section?" Each row names its primary home (the file that holds the full claim). Source numbers resolve in `sources/p1_references.md`. Tiers: the table tag is the strictest row; each row carries its own `tier`. Rows are grouped by where the loss happens.
+Aggregated catalog of every missable item, quest, companion and achievement found -- the cross-cutting summary for "what am I about to lose if I leave this section?" Each row names its primary home (the file that holds the full claim). Source numbers resolve in `sources/p1_references.md`. Tiers: the table tag is the strictest row; each row carries its own `tier`. Rows are grouped by where the loss happens.
 
 ## Vault 101 and the prologue
 
@@ -104,10 +104,10 @@ _source: P1-research 2026-12-09, refs 306,308,309,326 · capture: web_fetch · c
 Disagreement: the PlayStation guide lists three missable bobbleheads (Medicine, Strength, Energy Weapons); the Fallout wiki and TrueAchievements list four (adding Repair).
 _source: P1-research 2026-12-09, refs 300,306,326 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · missable: yes_ [Contradicted across sources -- see notes]
 
-P2 settling of that disagreement: it is a counting-rule difference. Strength, Energy Weapons and Medicine are lost to quest or story timing; Repair only if a force-lock attempt on the Average-locked door fails (one source names the mechanism). Four can be lost. Detail in `items/bobblehead_locations.md`.
+Settled: it is a counting-rule difference. Strength, Energy Weapons and Medicine are lost to quest or story timing; Repair only if a force-lock attempt on the Average-locked door fails (one source names the mechanism). Four can be lost. Detail in `items/bobblehead_locations.md`.
 _source: P2-research 2026-12-09, refs p2:56,57,97,99,101,100 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Contradicted across sources -- see notes]
 
-## Added at P2 ingestion (per-copy, reward-choice, quest-outcome and apparel losses)
+## More missables (per-copy, reward-choice, quest-outcome and apparel losses)
 
 Each row's primary home holds the full claim with its own tier. Rows marked "random" depend on an encounter; "choice" rows are mutually exclusive outcomes.
 
@@ -138,7 +138,7 @@ Each row's primary home holds the full claim with its own tier. Rows marked "ran
 
 _source: P2-research 2026-12-09, refs p2:24,25,29,38,39,40,56,57,58,71,72,74,77,80,81,83,85,87,88,94,100,101,105,106,109,110,111,112,113,116,118,119,121 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Single source -- verify · class:community-wiki]
 
-## Add-on missables (added at P3, rows M54 to M75)
+## Add-on missables (M54 to M75)
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-006.
 > **Cross-system dependency** -- see `dependencies.md` DEP-021.
@@ -186,7 +186,7 @@ Each row is a point of no return or a one-chance item in one of the five add-ons
 
 _source: P3-research 2026-12-16, refs p3:1,3,5,6,7,204,205,210,217,401,402,405,406,408,601,608,609,610,801,802,803 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: dlc:operation-anchorage,dlc:the-pitt,dlc:broken-steel,dlc:point-lookout,dlc:mothership-zeta · missable: yes_ [Single source -- verify · class:community-wiki]
 
-## Merchants and gear (P4)
+## Merchants and gear
 
 | # | Item | What is lost | Latest safe point | Primary home | tier |
 |---|---|---|---|---|---|
