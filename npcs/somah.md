@@ -19,8 +19,11 @@ _source: P3-research 2026-12-16, refs p3:801 · capture: web_fetch · confidence
 
 ## Quests
 
-In `sections/dlc_mothership_zeta.md` (Quest 1): probe cutscene, Somah, staged brawl, two alien guards (shock batons), other cells (a dead Enclave officer; a Rivet City guard); Sally; three cylinders to blow the reactor module; grenade to Sally (frag or plasma) kills three guards; alien workers should be left alone (killing them costs Karma).
+In `sections/dlc_mothership_zeta.md` (Quest 1): probe cutscene, Somah, staged brawl, two alien guards (shock batons), other cells (a dead Enclave officer; a Rivet City guard); Sally; grenade to Sally (frag or plasma) kills three guards; alien workers should be left alone (killing them costs Karma).
 _source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta · entity: somah · entity-status: friendly_ [Single source -- verify · class:community-wiki]
+
+In `sections/dlc_mothership_zeta.md` (Quest 1, freeing Sally): three cylinders to blow the reactor module.
+_source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 3 · category: mainline · spoiler: dlc:mothership-zeta · entity: somah · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 
 In `nav/architecture.md` (Add-on edges, Mothership Zeta): holding cells to steamworks and engineering core (one-way): fistfight with Somah; free Sally by overloading three cylinders. Point of no return: killing Somah in the brawl breaks the door.
 _source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 3 · category: mainline · spoiler: dlc:mothership-zeta · entity: somah · entity-status: friendly_ [Single source -- verify · class:community-wiki]

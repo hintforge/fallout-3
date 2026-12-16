@@ -26,9 +26,12 @@ _source: P3-research 2026-12-16, refs p3:801 · capture: web_fetch · confidence
 Not of This World (xx000802; 300 XP; Spacesuit listed as reward on the add-on page; achievement, 20 points).
 _source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: dlc:mothership-zeta · achievement: not-of-this-world · achievement-hidden: unknown · trigger_type: progression_ [Single source -- verify · class:community-wiki]
 
-Probe cutscene, Somah, staged brawl, two alien guards (shock batons), other cells (a dead Enclave officer; a Rivet City guard); Sally; three cylinders to blow the reactor module; grenade to Sally (frag or plasma) kills three guards; alien workers should be left alone (killing them costs Karma).
+Probe cutscene, Somah, staged brawl, two alien guards (shock batons), other cells (a dead Enclave officer; a Rivet City guard); Sally; grenade to Sally (frag or plasma) kills three guards; alien workers should be left alone (killing them costs Karma).
 _source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta · entity: somah · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/somah.md for full summary
+
+Freeing Sally: three cylinders to blow the reactor module.
+_source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 3 · category: mainline · spoiler: dlc:mothership-zeta · entity: somah · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 
 ## Quest 2: Among the Stars
 
