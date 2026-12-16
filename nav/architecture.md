@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-16
 **research_run:** P4 2026-12-16 (content-category table rows only: weapons, ammunition, consumables); P3 2026-12-16 (add-on areas, add-on edges, 3C add-on locks and keys; the five add-ons' files are `nav/dlc_*.md` and `sections/dlc_*.md`); P1 2026-12-09 (zone graph, chapters, optional content); P2 2026-12-09 resumed 2026-12-15 (support topology, locks-and-keys, map data, location disambiguation, second edge table; per-zone gate lists are in `nav/z01_*.md` to `nav/zU_*.md`)
 
-Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists are in `nav/<zone>.md` (one file per zone id below, written at P2) and reference this file's graph. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion. Source numbers (`refs`) resolve in `sources/p1_references.md` (P1 lines, bare numbers) and `sources/p2_references.md` (P2 lines, `refs p2:` numbers).
+Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists are in `nav/<zone>.md` (one file per zone id below) and reference this file's graph. Where this file and a per-zone file disagree, the disagreement is an error in the guide. Source numbers (`refs`) resolve in `sources/p1_references.md` (bare numbers) and `sources/p2_references.md` (`refs p2:` numbers).
 
 ## Hintforge manifest
 
@@ -25,7 +25,7 @@ vector-extensions: puzzles, npcs, factions, reputation, optional_zones
 - `puzzles/` -- discrete puzzle files with hint ladders (terminal hacking, lockpicking, quest riddles), indexed by `puzzles/index.md`
 - `npcs/` -- named individual NPCs (any `entity-status`: hostile, friendly, convertible, party, neutral), indexed by `npcs/index.md`. Hostility is a state via `entity-status: hostile`, not a class identity. Generic-mob combat content continues to route via the `enemy` vector to `mechanics.md` (no folder needed for that).
 - `factions/` -- group entities the player has a relationship with, indexed by `factions/index.md`
-- `reputation/` -- reputation tracks / alignment surfaces (karma; no per-faction standing meter was found at P1, see `reputation/index.md`), indexed by `reputation/index.md`
+- `reputation/` -- reputation tracks / alignment surfaces (karma; no per-faction standing meter was found in the first pass, see `reputation/index.md`), indexed by `reputation/index.md`
 - `optional_zones/` -- side content keyed to parent zone IDs from the zone graph
 
 ## Zone Graph
@@ -34,7 +34,7 @@ vector-extensions: puzzles, npcs, factions, reputation, optional_zones
 **Localization-mechanism class:** map-system
 **Entry node:** vault_101 (the player's home Vault; the prologue ends with the Escape! quest)
 **Hub nodes:** Megaton, Rivet City, the Citadel, GNR plaza (the four settlements the main quest keeps returning to)
-**Source-language set:** English (developer), plus German and Polish with real content read at P1; Russian, Japanese and French not reached (see `limitations.md`)
+**Source-language set:** English (developer), plus German and Polish with real content read in the first pass; Russian, Japanese and French not reached (see `limitations.md`)
 
 > Game-type label confirmed: 163 marked locations on one seamless wasteland map reachable by fast travel, plus loading-screen interiors (Vaults, Metro, Raven Rock), and a mostly linear main-quest spine that can be partly skipped. Localization class confirmed: Pip-Boy world map and local map with compass quest markers; Prima gives official zone numbers with latitude and longitude.
 > _source: P1-research 2026-12-09, refs 106,100,123,125,126 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 4 sources, 3 languages]
@@ -49,13 +49,13 @@ vector-extensions: puzzles, npcs, factions, reputation, optional_zones
 | z01 | Northwest Territories | 1.01 Raven Rock, 1.04 Fort Constantine, 1.07 Deathclaw Sanctuary, 1.11 WKML Broadcast Station | none |
 | z02 | Northern Mountains | 2.08 Paradise Falls | none |
 | z03 | Northeast Territories | 3.03 Republic of Dave, 3.06 Greener Pastures Disposal Site | none |
-| z04 | Irradiated Western Plains | 4.01-4.11 (P2): Shalebridge, Five Axles Rest Stop, MDPL Mass Relay Station, Broadcast Tower KT8, Rockbreaker's Last Gas, Vault 87 (4.06), Everglow National Campground, Little Lamplight (4.08), Jalbert Brothers Waste Disposal, VAPL-58 Power Station, Fort Bannister | progression |
+| z04 | Irradiated Western Plains | 4.01-4.11: Shalebridge, Five Axles Rest Stop, MDPL Mass Relay Station, Broadcast Tower KT8, Rockbreaker's Last Gas, Vault 87 (4.06), Everglow National Campground, Little Lamplight (4.08), Jalbert Brothers Waste Disposal, VAPL-58 Power Station, Fort Bannister | progression |
 | z05 | Central Plains and Potomac | 5.07 Arefu, 5.12 Vault 106 | none |
 | z06 | Eastern Hills and D.C. Outskirts | 6.06 Vault 108, 6.07 Bethesda Ruins, 6.11 National Guard Depot | none |
 | z07 | Southwest Territories | 7.01 Yao Guai Tunnels, 7.04 Evergreen Mills, 7.11 Dunwich Building, 7.C Rockopolis (cache marker) | progression |
 | z08 | Southern Plains and D.C. Outskirts | 8.01 Vault 101, 8.03 Megaton | none |
 | z09 | Exterior D.C. Metropolitan Ruins | 9.15 Rivet City | none |
-| z10 | Interior D.C. Metropolitan Ruins | 10.01 Tenleytown/Friendship Station (Chevy Chase North), 10.02 Metro Junction (Chevy Chase East), 10.03 Galaxy News Radio (GNR plaza) (P2) | progression |
+| z10 | Interior D.C. Metropolitan Ruins | 10.01 Tenleytown/Friendship Station (Chevy Chase North), 10.02 Metro Junction (Chevy Chase East), 10.03 Galaxy News Radio (GNR plaza) | progression |
 | z11 | Dupont Circle | Metro and Dupont Circle station region | none |
 | z12 | Vernon Square | Vault-Tec HQ, Statesman Hotel, Abernathy Metro | none |
 | z13 | Takoma Park | Takoma Industrial and motor service | none |
