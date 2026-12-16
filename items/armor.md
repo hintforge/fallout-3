@@ -413,7 +413,7 @@ _source: P4-research 2026-12-16, refs p4:2 and p3:201 · capture: web_fetch · c
 The Pitt armor on that page: Ashur's power armor.
 _source: P4-research 2026-12-16, refs p4:2 and p3:201 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:the-pitt_ [Single source -- verify · class:community-wiki]
 
-Operation: Anchorage armor, clothing and headwear on that page, the simulation-only set: Winterized combat armor, Winterized combat helmet, Winterized Chinese jumpsuit, Winterized Chinese commando hat, General Jingwei's uniform, Army mechanic jumpsuit, Neural interface suit.
+Operation: Anchorage armor, clothing and headwear on that page, the simulation-only set: Winterized combat armor, Winterized combat helmet, Winterized Chinese jumpsuit, Winterized Chinese commando hat, the Chinese general's uniform, Army mechanic jumpsuit, Neural interface suit.
 _source: P4-research 2026-12-16, refs p4:2 and p3:1 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
 
 Operation: Anchorage armor, clothing and headwear on that page that can be taken out of the simulation: Winterized T-51b power armor, Winterized T-51b power helmet, Chinese stealth armor, Outcast scribe robe.

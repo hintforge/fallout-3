@@ -90,7 +90,7 @@ _source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confiden
 _source: P2-research 2026-12-09, refs p2:87,94,96 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Single source -- verify · class:community-wiki]
 
 Mixed row: Colonel Autumn's laser pistol is listed twice by the wiki (base game, and "if the Broken Steel add-on is installed"); only the base-game row is kept. The Broken Steel row also differs in stats on the Chinese wiki table (the same Form ID, two stat lines) [not read as a source for facts].
-_source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · entity: colonel-autumn · entity-status: hostile_ [Single source -- verify · class:community-wiki]
+_source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Single source -- verify · class:community-wiki]
 > see npcs/colonel-autumn.md for full summary
 
 Stabhappy (row 13): the wiki gives a fixed raider in "the raid shack" east of Bethesda ruins; the 2008 FAQ says any raider encounter "might" drop it (zone 0.21, no coordinates). A search-result snippet of a third page (TheGamer) mentions a key to a desk in an office for Stabhappy; that page was not opened: found, not read.
@@ -388,14 +388,14 @@ Slasher knife (melee, variant of Knife; a Tranquility Lane item): Dmg 50, DPS 11
 _source: P4-research 2026-12-16, refs p4:1,6 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 Colonel Autumn's laser pistol, Broken Steel row (same Form ID 000ABBE4; a DLC-aware row on the same page): variant of Laser pistol, Dmg 18, DPS 108, crit x1.5, crit dmg 18, AP 17, ammo SEC / 30, weight 3, value 420, durability 694. One publication.
-_source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
+_source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
 Repair compatibility for uniques: the Repair page notes that common variants can be repaired with unique weapons, with the potential loss of those rare items.
 _source: P4-research 2026-12-16, refs p4:8 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 ### Where the wiki and SuperCheats disagree
 
-Every checked field that differs, from the weapon tables above: Sawed-off shotgun weight / value 6 / 190 versus 4 / 150; Laser pistol weight 3 versus 2; Police baton value 25 (its value per weight implies 70) versus 70; Vampire's Edge value 100 versus 400; Butch's Toothpick weight 5 versus 1; Repellent stick damage 5 versus 1; Alien blaster crit multiplier / crit damage x100 / 100 versus 1 / 40; Firelance x100 / 80 versus 3 / 40; Colonel Autumn's laser pistol (base row) damage / crit 10 / x0.08 versus 12 / 1; Spiked knuckles crit damage 9 versus 20; Flamer x0.5 / 1 versus 4 / 1, Gatling laser x0.05 / 6 versus 1 / 6, Minigun x0 / 0 versus 1 / 5, Eugene x0 / 0 versus 1 / 7 (crit multiplier / crit damage); Rock-It Launcher magazine N/A versus 12; Plasma rifle value 1799 versus 1800 and MIRV 2498 versus 2500 (rounding, not real conflicts). SuperCheats' crit column may be a different quantity and its guide is user-submitted with no stated source. The wiki's weight and value figures are the form-level data the page says it takes from the G.E.C.K., so the wiki is the likelier one where they differ on weight or value; the G.E.C.K. wiki was blocked, so this is not checked.
+Every checked field that differs, from the weapon tables above: Sawed-off shotgun weight / value 6 / 190 versus 4 / 150; Laser pistol weight 3 versus 2; Police baton value 25 (its value per weight implies 70) versus 70; Vampire's Edge value 100 versus 400; Butch's Toothpick weight 5 versus 1; Repellent stick damage 5 versus 1; Alien blaster crit multiplier / crit damage x100 / 100 versus 1 / 40; Firelance x100 / 80 versus 3 / 40; a unique laser pistol's (base row) damage / crit 10 / x0.08 versus 12 / 1; Spiked knuckles crit damage 9 versus 20; Flamer x0.5 / 1 versus 4 / 1, Gatling laser x0.05 / 6 versus 1 / 6, Minigun x0 / 0 versus 1 / 5, Eugene x0 / 0 versus 1 / 7 (crit multiplier / crit damage); Rock-It Launcher magazine N/A versus 12; Plasma rifle value 1799 versus 1800 and MIRV 2498 versus 2500 (rounding, not real conflicts). SuperCheats' crit column may be a different quantity and its guide is user-submitted with no stated source. The wiki's weight and value figures are the form-level data the page says it takes from the G.E.C.K., so the wiki is the likelier one where they differ on weight or value; the G.E.C.K. wiki was blocked, so this is not checked.
 _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
 
 ### Add-on weapon rows seen (names only, not researched)
@@ -439,7 +439,7 @@ _source: P4-research 2026-12-16, refs p4:6 · capture: web_fetch · confidence: 
 Broken Steel (Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer).
 _source: P4-research 2026-12-16, refs p4:6 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-The weapon page's base damages "may change due to special add-on perks" (three are named, one per add-on, in the next lines); the stats above are the base-game record values (the page's only DLC-aware weapon row is Colonel Autumn's laser pistol).
+The weapon page's base damages "may change due to special add-on perks" (three are named, one per add-on, in the next lines); the stats above are the base-game record values (the page's only DLC-aware weapon row is a unique laser pistol).
 _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 The weapon page names the Pitt Fighter perk (The Pitt) among the add-on perks that change base weapon damage.
