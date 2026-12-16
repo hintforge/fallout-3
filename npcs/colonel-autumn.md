@@ -32,13 +32,13 @@ _source: derived from the claims in this guide's other files · capture: derived
 Each entry names the file that holds the full claim.
 
 In `items/bobblehead_locations.md`: 4. Energy Weapons: TheHDRoom says the head is in area 2B and must be taken "before entering area 2C", while the Fallout wiki says it is in sector 2C; both agree it is in Colonel Autumn's room and that the Control Room is the point of no return for the head. The Fallout wiki's directional wording differs from (named rooms and doors used here instead).
-_source: P2-research 2026-12-09, refs p2:53,56,101,103 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 3 sources, 1 language]
+_source: P2-research 2026-12-09, refs p2:53,56,101,103 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 3 sources, 1 language]
 
 In `items/weapons.md`: Mixed row: Colonel Autumn's laser pistol is listed twice by the wiki (base game, and "if the Broken Steel add-on is installed"); only the base-game row is kept. The Broken Steel row also differs in stats on the Chinese wiki table (the same Form ID, two stat lines) [not read as a source for facts].
-_source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · entity: colonel-autumn · entity-status: hostile_ [Single source -- verify · class:community-wiki]
+_source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Single source -- verify · class:community-wiki]
 
 In `items/weapons.md`: Colonel Autumn's 10mm pistol (row 18): wiki ties it to The Waters of Life; FAQ puts it in the Jefferson Memorial Rotunda in the Take it Back! finale. Not resolved.
-_source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 2 sources, 1 language]
+_source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 2 sources, 1 language]
 
 In `nav/z09_exterior_d_c_metropolitan_ruins.md`: the Rivet City and Citadel keys and gates (section Gates).
 _source: P2-research 2026-12-09, refs p2:53,80,94,109,120,123,135,156 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 4 sources, 1 language]

@@ -153,7 +153,7 @@ _source: P2-research 2026-12-09, refs p2:56,97,99 · capture: web_fetch · confi
 _source: P2-research 2026-12-09, refs p2:56,100 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
 4. Energy Weapons: TheHDRoom says the head is in area 2B and must be taken "before entering area 2C", while the Fallout wiki says it is in sector 2C; both agree it is in Colonel Autumn's room and that the Control Room is the point of no return for the head. The Fallout wiki's directional wording differs from (named rooms and doors used here instead).
-_source: P2-research 2026-12-09, refs p2:53,56,101,103 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 3 sources, 1 language]
+_source: P2-research 2026-12-09, refs p2:53,56,101,103 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 3 sources, 1 language]
 > see npcs/colonel-autumn.md for full summary
 
 5. Sneak: TheHDRoom says the head is in a file cabinet; six other pages say a metal box or crate.
