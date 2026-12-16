@@ -70,7 +70,7 @@ _source: P3-research 2026-12-16, refs p3:406 · capture: web_fetch · confidence
 |---|---|---|---|
 | Heavy incinerator | reward of the unmarked quest The Sorrowful Suitor (Presidential metro / La Maison Beauregard) | no | late-game |
 | Tesla cannon | Resupply Crate in Adams AFB (100% condition) and quest reward; the Scribes' version is the Shock Value payoff | no | late-game |
-| Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer, Electro-Suppressor, Colonel Autumn's laser pistol (Broken Steel version) | not located by any read source; `unknown` [unlock-chain incomplete -- container/tier unknown] | | late-game |
+| Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer, Electro-Suppressor, a unique laser pistol (Broken Steel version) | not located by any read source; `unknown` [unlock-chain incomplete -- container/tier unknown] | | late-game |
 
 _source: P3-research 2026-12-16, refs p3:405,406 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
