@@ -171,9 +171,7 @@ Each row is a point of no return or a one-chance item in one of the five add-ons
 | M61 | The Pitt, The Hole and the gear footlocker | the gear footlocker must be emptied before it is closed; talking to Faydra outside the gate can lock the arena; Ashur's speech can stall | during Unsafe Working Conditions | `sections/dlc_the_pitt.md` | progression |
 | M62 | The Pitt, Free Labor | returning to the entry hall after the Krenshaw cutscene can lock Haven and stall the quest; Ashur's power armor and the underground key depend on the side taken | during Free Labor | `sections/dlc_the_pitt.md`, `items/dlc_unique_gear.md`, `npcs/ashur.md` | story |
 | M63 | The Pitt, steel ingots (Mill Worker) | not lost: the steelyard stays open after Free Labor, but the achievement needs all 100 handed in, in tens | none (any time after Free Labor) | `items/dlc_collectibles.md` | late-game |
-| M64 | Broken Steel, Liberty Prime | Prime is destroyed by the orbital strike at the relay station and is permanently lost; Lyons can vanish from the Citadel (load an earlier save) | save before finishing Death From Above | `nav/architecture.md` (Add-on edges, Broken Steel), `sections/dlc_broken_steel.md`, `npcs/owyn-lyons.md` | story |
 | M65 | Broken Steel, the Mobile base crawler | everything left in the crawler is lost when the strike comes | before leaving the Adams AFB runway for the crawler | `nav/architecture.md` (Add-on edges, Broken Steel) | late-game |
-| M66 | Broken Steel, the Fire Payload choice | the target is final: Adams AFB Platform (Elder Lyons thanks you, two unmarked quests open) or the Citadel (the Brotherhood turns hostile everywhere and the hidden armory with Callahan's Magnum opens) | before pressing Fire Payload | `sections/dlc_broken_steel.md`, `items/dlc_unique_gear.md`, `factions/brotherhood-of-steel.md` | story |
 | M67 | Broken Steel, the level-30 karma achievements | Devil, True Mortal and Messiah each need that Karma at the moment level 30 is reached; the guides disagree on when to use the three karma perks | save before level 29 | `achievements.md`, `items/abilities.md` | late-game |
 | M68 | Point Lookout, Calvert Mansion | the mansion explodes after Thought Control and only the panic room hatch remains; in The Local Flavor tripping Desmond's mines can make him hostile | before Thought Control | `nav/architecture.md` (Add-on edges, Point Lookout), `sections/dlc_point_lookout.md`, `npcs/professor-calvert.md` | story |
 | M69 | Point Lookout, Sydney in the Sacred bog | Sydney as a companion breaks the bog sequence | finish Stealing Independence first, or leave her outside | `sections/dlc_point_lookout.md`, `npcs/sydney.md` | progression |
@@ -185,6 +183,15 @@ Each row is a point of no return or a one-chance item in one of the five add-ons
 | M75 | Mothership Zeta, the bridge | entering the bridge commits you and most of the ship becomes inaccessible; the Captain's Sidearm is a bridge drop and the atomic pulverizer must be taken before the death ray teleporter | before entering the bridge | `nav/architecture.md` (Add-on edges, Mothership Zeta), `items/dlc_unique_gear.md` | late-game |
 
 _source: P3-research 2026-12-16, refs p3:1,3,5,6,7,204,205,210,217,401,402,405,406,408,601,608,609,610,801,802,803 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: dlc:operation-anchorage,dlc:the-pitt,dlc:broken-steel,dlc:point-lookout,dlc:mothership-zeta · missable: yes_ [Single source -- verify · class:community-wiki]
+
+Two Broken Steel rows sit in a table of their own, because both are story outcomes and need the Broken Steel add-on as well as the story dial.
+
+| # | Item | What is lost | Latest safe point | Primary home |
+|---|---|---|---|---|
+| M64 | Broken Steel, Liberty Prime | Prime is destroyed by the orbital strike at the relay station and is permanently lost; Lyons can vanish from the Citadel (load an earlier save) | save before finishing Death From Above | `nav/architecture.md` (Add-on edges, Broken Steel), `sections/dlc_broken_steel.md`, `npcs/owyn-lyons.md` |
+| M66 | Broken Steel, the Fire Payload choice | the target is final: Adams AFB Platform (Elder Lyons thanks you, two unmarked quests open) or the Citadel (the Brotherhood turns hostile everywhere and the hidden armory with Callahan's Magnum opens) | before pressing Fire Payload | `sections/dlc_broken_steel.md`, `items/dlc_unique_gear.md`, `factions/brotherhood-of-steel.md` |
+
+_source: P3-research 2026-12-16, refs p3:401,402,405,406,408 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: dlc:broken-steel · missable: yes_ [Single source -- verify · class:community-wiki]
 
 ## Merchants and gear
 

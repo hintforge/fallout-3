@@ -44,21 +44,35 @@ The reader consults this file when the player asks roster-shaped questions ("who
 
 ## Characters whose names are hidden
 
-Their names are plot reveals, so they sit apart from the roster above and show only at the story dial (or the add-on's own flag).
+Their names are plot reveals, so they sit apart from the roster above. They show only at the story dial; the add-on characters also need their add-on enabled.
 
 | entity-id | display name | entity-status | status | first-encounter zone | missable | tier |
 |---|---|---|---|---|---|---|
 | [`betty`](betty.md) | Betty | hostile | research-integrated | Vault 112 (Tranquility Lane) | no | story |
 | [`clover`](clover.md) | Clover | party | research-integrated | Paradise Falls | yes (karma) | story |
 | [`fawkes`](fawkes.md) | Fawkes | party | research-integrated | Vault 87 | yes (karma, before leaving Vault 87) | story |
-| [`general-jingwei`](general-jingwei.md) | General Jingwei (Operation: Anchorage; hidden) | hostile | research-integrated | the simulation, refinery | no | dlc:operation-anchorage |
 | [`jericho`](jericho.md) | Jericho | party | research-integrated | Megaton (Moriarty's Saloon) | yes (karma) | story |
 | [`president-eden`](president-eden.md) | President John Henry Eden | hostile | research-integrated | Raven Rock | no | story |
-| [`professor-calvert`](professor-calvert.md) | Professor Calvert (Point Lookout; hidden) | hostile | research-integrated | the lab under the lighthouse | yes (the final choice) | dlc:point-lookout |
-| [`sibley`](sibley.md) | Sibley (Operation: Anchorage; hidden) | friendly | research-integrated | the Outcast outpost elevator | yes (the mutiny) | dlc:operation-anchorage |
 | [`stanislaus-braun`](stanislaus-braun.md) | Dr. Stanislaus Braun | hostile | research-integrated | Vault 112 | no | story |
 
 _source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_
+
+Operation: Anchorage characters (story dial and the add-on):
+
+| entity-id | display name | entity-status | status | first-encounter zone | missable |
+|---|---|---|---|---|---|
+| [`general-jingwei`](general-jingwei.md) | General Jingwei (Operation: Anchorage; hidden) | hostile | research-integrated | the simulation, refinery | no |
+| [`sibley`](sibley.md) | Sibley (Operation: Anchorage; hidden) | friendly | research-integrated | the Outcast outpost elevator | yes (the mutiny) |
+
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:operation-anchorage_
+
+Point Lookout characters (story dial and the add-on):
+
+| entity-id | display name | entity-status | status | first-encounter zone | missable |
+|---|---|---|---|---|---|
+| [`professor-calvert`](professor-calvert.md) | Professor Calvert (Point Lookout; hidden) | hostile | research-integrated | the lab under the lighthouse | yes (the final choice) |
+
+_source: derived from the claims in this guide's other files · capture: derived · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: dlc:point-lookout_
 
 ## Named NPCs without a per-entity file yet
 
