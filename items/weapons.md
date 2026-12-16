@@ -332,7 +332,7 @@ _source: P4-research 2026-12-16, refs p4:11 · capture: web_fetch · confidence:
 Stats only, for the 39 base-game unique and named weapons whose locations are in the tables above (no locations here). The wiki's unique-weapon list names base-game and add-on uniques together; a row was kept as base-game when the weapon page's Form ID starts with "00" and its location text is in the Capital Wasteland (3 unarmed, 13 melee, 11 small guns, 5 big guns, 7 energy). The "variant of" column is the base weapon. Tiers in the `tier` column are the tiers of the places and people that hold each weapon in the tables above. Colonel Autumn's laser pistol has two rows (base game and Broken Steel), so the list is 40 lines for 39 weapons.
 _source: P4-research 2026-12-16, refs p4:1,6 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-Unique weapons, confirmed rows (33 rows; every checked field agrees with SuperCheats):
+Unique weapons, confirmed rows (32 rows; every checked field agrees with SuperCheats):
 
 | Name (class) | Variant of | Dmg | DPS | Crit x | Crit dmg | AP | Ammo / mag | Wt | Value | Dur | Difference from base | tier |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -361,7 +361,6 @@ Unique weapons, confirmed rows (33 rows; every checked field agrees with SuperCh
 | Xuanlong assault rifle (small guns) | Chinese assault rifle | 12 | 96 | 0.125 | 12 | 23 | 5.56mm round / 36 | 7 | 400 | 1111 | mag 36 vs 24 | progression |
 | Burnmaster (big guns) | Flamer | 24 + 2 per 5 s | 194 | 0.5 | 1 + 2 per 5 s | 50 | Flamer fuel / 60 | 15 | 500 | 139 | +8 dmg | none |
 | Vengeance (big guns) | Gatling laser | 11 | 220 | 0.05 | 12 | 30 | ECP / 240 | 18 | 2400 | 3030 | +3 dmg | progression |
-| Eugene (big guns) | Minigun | 7 | 140 | 0 | 0 | 30 | 5mm round / 240 | 18 | 1500 | 3571 | +2 dmg | progression |
 | Experimental MIRV (big guns) | Fat Man | 80 (10 x 8) + 12800 | 3545 | crit 0 | n/a | 65 | Mini nuke / 8 | 30 | 2498 | 63 | fires 8 mini nukes; spread 13 vs 2 | progression |
 | Miss Launcher (big guns) | Missile launcher | 20 + 200 | 47 | crit 0 | n/a | 55 | Missile / 1 | 15 | 400 | 83 | +50 splash dmg, wt 15 vs 20 | none |
 | A3-21's plasma rifle (energy) | Plasma rifle | 50 | 200 | 2.5 | 50 | 25 | MFC / 12 | 8 | 2200 | 600 | +5 dmg | progression |
@@ -372,7 +371,7 @@ Unique weapons, confirmed rows (33 rows; every checked field agrees with SuperCh
 
 _source: P4-research 2026-12-16, refs p4:1,6,17 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
-Unique weapons, sources disagree (5 rows): Butch's Toothpick weighs 5 on the wiki and 1 on SuperCheats; the Repellent stick's damage is 5 and 1; Vampire's Edge is worth 100 and 400; Colonel Autumn's laser pistol (base-game row) is damage 10 / crit 0.08 and 12 / 1; the Firelance's crit damage and multiplier are 80 / x100 and 40 / 3.
+Unique weapons, sources disagree (6 rows): Butch's Toothpick weighs 5 on the wiki and 1 on SuperCheats; the Repellent stick's damage is 5 and 1; Vampire's Edge is worth 100 and 400; Colonel Autumn's laser pistol (base-game row) is damage 10 / crit 0.08 and 12 / 1; the Firelance's crit damage and multiplier are 80 / x100 and 40 / 3; Eugene's crit multiplier and crit damage are x0 / 0 and 1 / 7.
 
 | Name (class) | Variant of | Dmg | DPS | Crit x | Crit dmg | AP | Ammo / mag | Wt | Value | Dur | Difference from base | tier |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -381,6 +380,7 @@ Unique weapons, sources disagree (5 rows): Butch's Toothpick weighs 5 on the wik
 | Vampire's Edge (melee) | Chinese officer's sword | 15 | 34.6 | 3 | 20 | 28 | none | 1 | 100 (400 on SuperCheats) | 1000 | +5 dmg, crit x3, wt 1 vs 3 | progression |
 | Colonel Autumn's laser pistol, base-game row (energy) | Laser pistol | 10 | 120 | 0.08 | 22 | 17 | SEC / 30 | 2 | 420 | 1250 | 12 att/s, low per-hit | story |
 | Firelance (energy) | Alien blaster | 80 (+2 per 5 s) | 242 | 100 | 80 | 20 | Alien power cell / 10 | 2 | 750 | 63 | burn, -20 dmg | none |
+| Eugene (big guns) | Minigun | 7 | 140 | 0 (1 on SuperCheats) | 0 (7 on SuperCheats) | 30 | 5mm round / 240 | 18 | 1500 | 3571 | +2 dmg | progression |
 
 _source: P4-research 2026-12-16, refs p4:1,6,17 · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Contradicted across sources -- see notes]
 
