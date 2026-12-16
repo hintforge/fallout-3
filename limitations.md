@@ -205,7 +205,7 @@ One research pass (2026-12-15 to 2026-12-16). Sources actually read: the Fallout
 
 Add-on content the gear-pass wiki pages listed without an add-on: the add-on for each name was found from the add-on pass's item lists (and the doctors page for Doctor Adami and Elliott Tercorien) and each name now carries its add-on flag in `items/weapons.md`, `items/armor.md`, `items/ammo.md`, `items/consumables.md`, `items/merchants.md` and `items/builds.md`. Add-on items for which no add-on was found, each written at its content tier and never as base game: the Electro-Suppressor and the trench knife schematic (`items/weapons.md`); Gen. Chase's overcoat (NPC-only), General Chase's overcoat, Enclave Hellfire helmet, Chinese general hat and Police hat (`items/armor.md`); the Scoped Gauss rifle (`items/ammo.md`). Reason in each line: two add-on pages list the same item, or no page placed it.
 
-Counts the source stated that do not match the rows written (kept as written, not resolved): clothing "61/61" with 60 rows written (`items/armor.md`); named base-game merchants "45" with 44 rows written (`items/merchants.md`).
+Counts the research result stated that do not match the rows written (the source pages state no counts; kept as written, not resolved): clothing "61/61" with 60 rows written (`items/armor.md`); named base-game merchants "45" with 44 rows written (`items/merchants.md`).
 
 Sources found but not read in the gear pass (block type; how a person could use each):
 - geck.uesp.net V.A.T.S. settings (https://geck.uesp.net/wiki/VATS_Settings) and the Settings pages -- blocked by Cloudflare (HTTP 403), not bypassed; open in a browser for the V.A.T.S. and difficulty game-setting values (`fVATSPlayerDamageMult`, `fDiffMult*`).
