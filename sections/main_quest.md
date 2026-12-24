@@ -86,7 +86,7 @@ _source: P1-research 2026-12-09, refs 112 · capture: web_fetch · confidence: m
 Mechanics of the simulation: the Pip-Boy is replaced by a watch; drinking water heals real-world health; killed bodies cannot be looted; the quest cannot be re-entered after the exit; Betty kills the player if attacked.
 _source: P1-research 2026-12-09, refs 112 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
-Puzzle content (tasks, the fail-safe tone sequence and karma figures) lives in `puzzles/tranquility_lane.md`. The simulation is the only place a child can die in the game (developer remark quoted on the wiki).
+Puzzle content (tasks, the fail-safe tone sequence and karma figures) lives in `puzzles/late_story_puzzle.md`. The simulation is the only place a child can die in the game (developer remark quoted on the wiki).
 _source: P1-research 2026-12-09, refs 112 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: lore · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 The quest pays 600 XP and a reunion with Dad; Dad then heads to Rivet City to restart Project Purity.

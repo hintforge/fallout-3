@@ -1,4 +1,4 @@
-# Fallout 3 -- Oasis (the Harold decision)
+# Fallout 3 -- The hidden grove
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-09

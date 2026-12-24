@@ -19,7 +19,7 @@ _source: P1-research 2026-12-09, refs 105,106,227,228,303 · capture: web_fetch 
 
 ## See also
 
-`factions/brotherhood-of-steel.md`, `puzzles/oasis_harold.md`, `items/materials.md`.
+`factions/brotherhood-of-steel.md`, `puzzles/hidden_grove.md`, `items/materials.md`.
 
 ## Add-on notes
 

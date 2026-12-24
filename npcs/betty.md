@@ -20,4 +20,4 @@ _source: P1-research 2026-12-09, refs 112,125,302 · capture: web_fetch · confi
 
 ## See also
 
-`puzzles/tranquility_lane.md`, `npcs/stanislaus-braun.md`.
+`puzzles/late_story_puzzle.md`, `npcs/stanislaus-braun.md`.

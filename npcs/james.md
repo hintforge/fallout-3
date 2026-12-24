@@ -24,4 +24,4 @@ Not missable. Dad's desk in Vault 101 holds the Medicine bobblehead (see `items/
 
 ## See also
 
-`sections/main_quest.md` (A0, A4, A5), `puzzles/tranquility_lane.md`.
+`sections/main_quest.md` (A0, A4, A5), `puzzles/late_story_puzzle.md`.

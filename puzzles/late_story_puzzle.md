@@ -1,4 +1,4 @@
-# Fallout 3 -- Tranquility Lane (Vault 112 simulation)
+# Fallout 3 -- A late main-story puzzle
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-09
@@ -7,7 +7,7 @@ Puzzle type (tier 1): a branching escape from a simulated suburb with a fail-saf
 
 ## The tasks
 
-Betty gives escalating tasks: make Timmy cry; break the Rockwells' marriage without killing either; kill Mabel Henderson creatively; put on the Pint-Sized Slasher mask and knife and kill everyone. Two readable sources describe them (Nukapedia and a German guide).
+Tranquility Lane (the Vault 112 simulation): Betty gives escalating tasks: make Timmy cry; break the Rockwells' marriage without killing either; kill Mabel Henderson creatively; put on the Pint-Sized Slasher mask and knife and kill everyone. Two readable sources describe them (Nukapedia and a German guide).
 _source: P1-research 2026-12-09, refs 112,125 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story · entity: betty, stanislaus-braun · entity-status: hostile, hostile_ [Single source -- verify · class:community-wiki]
 > see npcs/betty.md for full summary
 > see npcs/stanislaus-braun.md for full summary

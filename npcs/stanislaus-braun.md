@@ -20,4 +20,4 @@ _source: P1-research 2026-12-09, refs 112 · capture: web_fetch · confidence: m
 
 ## See also
 
-`puzzles/tranquility_lane.md`, `npcs/betty.md`.
+`puzzles/late_story_puzzle.md`, `npcs/betty.md`.

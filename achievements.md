@@ -100,7 +100,7 @@ Global rule: the base game has a point of no return near the end of the main que
 - **trigger_type:** progression · **genre:** mission
 - **trigger:** finish the Vault 112 simulation: either the fail-safe tone sequence and the Chinese-invasion terminal option, or the evil path that helps Betty (which yields the Slasher knife)
 - **missable:** no (both paths complete) · **ponr-window:** n/a · **prereqs:** Scientific Pursuits underway
-- **vector-binding:** `puzzles/tranquility_lane.md`
+- **vector-binding:** `puzzles/late_story_puzzle.md`
 - **source:** P1-research 2026-12-09, refs 112,306,326
 - **capture-method:** web_fetch · **confidence:** high · **enemy-tier:** 3 · **puzzle-tier:** 3 · **spoiler:** story · [Confirmed: 3 sources, 2 publications]
 
@@ -230,7 +230,7 @@ Global rule: the base game has a point of no return near the end of the main que
 - **trigger_type:** progression · **genre:** mission
 - **trigger:** cleansing ritual, Harold, the Branch Tender Cypress's key, then the heart: destroy it, use Birch's sap, or use Laurel's liniment
 - **missable:** no (reward branches exclusive) · **ponr-window:** at the choice · **prereqs:** none
-- **vector-binding:** `puzzles/oasis_harold.md`
+- **vector-binding:** `puzzles/hidden_grove.md`
 - **source:** P1-research 2026-12-09, refs 227,228,306
 - **capture-method:** web_fetch · **confidence:** high · **enemy-tier:** 1 · **puzzle-tier:** 3 · **spoiler:** progression · [Confirmed: 3 sources, 2 languages]
 
