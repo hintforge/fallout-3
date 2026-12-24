@@ -23,11 +23,11 @@ For the cross-zone structural backbone -- zone graph, edges, support topology, l
 | [`z09_exterior_d_c_metropolitan_ruins.md`](z09_exterior_d_c_metropolitan_ruins.md) | zone z09: Rivet City, the Citadel, Jefferson Memorial | no | research-integrated |
 | [`z10_interior_d_c_metropolitan_ruins.md`](z10_interior_d_c_metropolitan_ruins.md) | zone z10: GNR plaza and the Chevy Chase metro stations | no | research-integrated |
 | [`z11_dupont_circle.md`](z11_dupont_circle.md), [`z12_vernon_square.md`](z12_vernon_square.md), [`z13_takoma_park.md`](z13_takoma_park.md), [`z14_georgetown.md`](z14_georgetown.md), [`z15_pennsylvania_avenue.md`](z15_pennsylvania_avenue.md), [`z16_arlington_national_cemetery.md`](z16_arlington_national_cemetery.md), [`z17_the_mall.md`](z17_the_mall.md), [`z18_seward_square.md`](z18_seward_square.md), [`z19_falls_church.md`](z19_falls_church.md), [`z20_mason_district.md`](z20_mason_district.md), [`z21_l_enfant_plaza.md`](z21_l_enfant_plaza.md), [`zU_linking_underground.md`](zU_linking_underground.md) | the interior ruins zones and the metro: place lists and stub gates (the sources are stubs) [location inventory incomplete] | no | research-integrated |
-| [`dlc_operation_anchorage.md`](dlc_operation_anchorage.md) | add-on d1 (P3): entry, zone names, link to the base map | mostly | research-integrated |
-| [`dlc_the_pitt.md`](dlc_the_pitt.md) | add-on d2 (P3): entry, zone names, link to the base map | mostly | research-integrated |
-| [`dlc_broken_steel.md`](dlc_broken_steel.md) | add-on d3 (P3): entry rules, zone names, link to the base map | mostly | research-integrated |
-| [`dlc_point_lookout.md`](dlc_point_lookout.md) | add-on d4 (P3): entry, 31 marked locations, link to the base map | no | research-integrated |
-| [`dlc_mothership_zeta.md`](dlc_mothership_zeta.md) | add-on d5 (P3): entry, zone names, link to the base map | yes | research-integrated |
+| [`dlc_operation_anchorage.md`](dlc_operation_anchorage.md) | add-on d1: entry, zone names, link to the base map | mostly | research-integrated |
+| [`dlc_the_pitt.md`](dlc_the_pitt.md) | add-on d2: entry, zone names, link to the base map | mostly | research-integrated |
+| [`dlc_broken_steel.md`](dlc_broken_steel.md) | add-on d3: entry rules, zone names, link to the base map | mostly | research-integrated |
+| [`dlc_point_lookout.md`](dlc_point_lookout.md) | add-on d4: entry, 31 marked locations, link to the base map | no | research-integrated |
+| [`dlc_mothership_zeta.md`](dlc_mothership_zeta.md) | add-on d5: entry, zone names, link to the base map | yes | research-integrated |
 
 (Zone-id matches the canonical id in `architecture.md`. P1 facts that were chapter-level stay in `architecture.md`'s Chapter-Zone Mapping.)
 

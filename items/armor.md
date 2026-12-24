@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-16
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; 42-row union of the Fallout wiki armor table highlight, its unique-armor category and a 2008 FAQ list; rewrites the P1 candidate list); P4 2026-12-16 (general armor and apparel tables, 166 base-game rows from the one wiki page; source numbers resolve in `sources/p4_references.md`)
 
-The general armor, power armor and apparel stat tables were researched at P4 (one publication only; they sit below the unique list under "General armor and apparel list (P4)"). The unique base-game armor and apparel are listed below as the union of three lists that do not match one to one (wiki table highlight, wiki category, 2008 FAQ), so the total is not settled. Source numbers resolve in `sources/p2_references.md`. [category totals incomplete]
+The general armor, power armor and apparel stat tables were researched at P4 (one publication only; they sit below the unique list under "General armor and apparel list"). The unique base-game armor and apparel are listed below as the union of three lists that do not match one to one (wiki table highlight, wiki category, 2008 FAQ), so the total is not settled. Source numbers resolve in `sources/p2_references.md`. [category totals incomplete]
 
 Coordinates: the FAQ prints a "latitude/longitude" pair for the items in zones 0 to 9 (the Prima-style pair also used for the bobblehead rows; first number west-east, second south-north). Items located in the downtown zones (zone 10 and up) print `N/A`: `[coordinates unknown]` for those. The FAQ's own zone ids are the Prima ids (the same ids as the bobblehead rows). One id in the FAQ is wrong against Prima: it files the National Archives under 7.11, which Prima gives to the Dunwich Building; treat that FAQ id as a slip (see notes).
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
@@ -127,7 +127,7 @@ _source: P2-research 2026-12-09, refs p2:109 · capture: web_fetch · confidence
 
 Source URLs for this section (language; date): GameRevolution FAQ (en, 2008), Fallout wiki (en; fetched 2026-12-09 and 2026-12-15), Super Cheats (en), Fallout wiki (en). Full URLs are in the References list.
 
-## General armor and apparel list (P4)
+## General armor and apparel list
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-016.
 > **Cross-system dependency** -- see `dependencies.md` DEP-017.

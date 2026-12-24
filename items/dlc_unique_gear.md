@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-16
 **research_run:** 2026-12-16 (one research pass; many rows are incomplete; refs resolve in `sources/p3_references.md`)
 
-The add-on rows that the base-game weapon list (`items/weapons.md`: 39 base-game unique weapons) and armor list (`items/armor.md`) leave out. The general weapon, armor and ammunition lists (P4) are in `items/weapons.md`, `items/armor.md` and `items/ammo.md`, where the add-on names the P4 pages list are kept as names only. A `missable` column holds the row's missable overlay. Collectibles (suitcases, ingots, Quantum bottles) are in `items/dlc_collectibles.md`.
+The add-on rows that the base-game weapon list (`items/weapons.md`: 39 base-game unique weapons) and armor list (`items/armor.md`) leave out. The general weapon, armor and ammunition lists are in `items/weapons.md`, `items/armor.md` and `items/ammo.md`, where the add-on names the P4 pages list are kept as names only. A `missable` column holds the row's missable overlay. Collectibles (suitcases, ingots, Quantum bottles) are in `items/dlc_collectibles.md`.
 
 ## Operation: Anchorage (3 add-on weapon rows, plus armor)
 

@@ -194,7 +194,7 @@ _source: P2-research 2026-12-09, refs p2:58,61 · capture: web_fetch · confiden
 |---|---|---|---|---|
 | Q-75 | Das Kapitol (German table only) | 2 | One in the east-wing canteen and one in the assembly-hall canteen of the Capitol Building; the English table lists only Q-58. Not counted | none |
 | Q-77 | Old Olney underground | 1 | Stone basement of Old Olney: a locked cell door; inside is a bottle and ammunition boxes (lock level not stated). Listed under the wiki's add-on block; not on the 2009 base-game list; settled at P3 as a Broken Steel add-on bottle (`items/dlc_collectibles.md`). Not counted | dlc:broken-steel |
-| Q-78 | Presidential metro | 1 | After clearing the ghouls M.A.R.Go.T. warns about, in a room along the tracks with "Equipment room" written beside the door. Same status as Q-77: a Broken Steel add-on bottle at P3. Not counted | dlc:broken-steel |
+| Q-78 | Presidential metro | 1 | After clearing the ghouls M.A.R.Go.T. warns about, in a room along the tracks with "Equipment room" written beside the door. Same status as Q-77: a Broken Steel add-on bottle. Not counted | dlc:broken-steel |
 
 _source: P2-research 2026-12-09, refs p2:58,60,61 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
 

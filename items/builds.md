@@ -55,7 +55,7 @@ Level-by-level perk and skill order: only GamesRadar gives level-numbered steps 
 Skill-book copy counts differ by title and by whether you took Lawbringer or Contract Killer or disarmed Megaton's bomb; a bobblehead picked up at a stat of 10 is wasted.
 _source: P1-research 2026-12-09, refs 205,206 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-## Perks and items that touch each other (P4)
+## Perks and items that touch each other
 
 Pairs a gear page names between a perk, a rule and an item (all from the one wiki, entries 1, 3, 6, 7, 8, 10, 11, 13, 14 and 15 in `sources/p4_references.md`; perks themselves are in `items/abilities.md`). No pair was found for Pyromaniac, Demolition Expert, Strong Back, Toughness, Chem Resistant, Lead Belly, Fast Metabolism, Robotics Expert or Scrounger on the pages read; the rules for Chem Resistant, Lead Belly and Fast Metabolism are in `items/consumables.md`.
 

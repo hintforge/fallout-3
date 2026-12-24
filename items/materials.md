@@ -30,7 +30,7 @@ _source: P1-research 2026-12-09, refs 303,306 · capture: web_fetch · confidenc
 No schematic is forced missable (each has a world or merchant source), but merchant sources depend on caravan travel and are not fixed addresses. The Vault 101 clinic Rock-It copy is lost once Vault 101 is sealed after Trouble on the Homefront.
 _source: P1-research 2026-12-09, refs 303,306 · capture: derived · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Hypothesis -- unverified]
 
-## Schematic copies by location (P2)
+## Schematic copies by location
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-015.
 > **Cross-system dependency** -- see `dependencies.md` SEQ-007.
@@ -118,7 +118,7 @@ _source: P2-research 2026-12-09, refs p2:88,90,92,94 · capture: web_fetch · co
 
 Gaps: no video, Reddit or non-English page read (gamepressure is a Polish publisher but the page read is the English edition); Fandom per-weapon schematic pages not read; wandering-trader copies have no fixed coordinates by nature; the Wounded Deathclaw encounter zone id differs between sources (FAQ 0.13, Super Cheats EXP-1.16) and the FAQ's own coordinates for it are N/A. [location inventory incomplete] for coordinates only: the four random-encounter or traveling-trader entries (rows 1, 12, 15, 21) and the Museum of History row (20) have no coordinates in any source; every copy has a container-level location.
 
-## Workbenches, components and sellers (P4)
+## Workbenches, components and sellers
 
 Source: the wiki's Workbench and Crafting pages (entries 12 and 11 in `sources/p4_references.md`; one publication; SuperCheats' custom-weapon pages were named in its index and not opened). The Workbench page states workbenches "are used to create custom weapons, with those found in the Wasteland also allowing the crafting of additional items and the recycling and conversion of Energy Weapons ammunition"; "a schematic of the weapon or explosive one is trying to create is required, in addition to whatever items are required for its production". Whether any other station can build schematics is not stated. Access conditions are not stated per place except where the table notes one; "unknown" means the page says nothing. The page states no count: 39 base-game place entries are listed below (41 benches, since two entries hold two benches each).
 _source: P4-research 2026-12-16, refs p4:11,12 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-16
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; 39 base-game unique and named weapons at container level, with printed coordinates; rewrites the P1 list, which counted 43 because it mixed DLC rows); P4 2026-12-16 (general weapon stat tables by class, unique-weapon stats, add-on names; source numbers resolve in `sources/p4_references.md`)
 
-Unique weapons ('weapons of which only one exists in the game world'): found in specific places, carried by named characters, or given as quest rewards. The base-game count is 39 (Fallout wiki list minus the 28 add-on rows), not the 43 an earlier tally gave; the four extra rows were add-on weapons (Fertilizer shovel, The Dismemberer, Toy knife, Electro-Suppressor) and are in `items/dlc_unique_gear.md`. The general weapon list by skill class (stats, damage, ammunition) was researched at P4 and sits below the unique-weapon location tables; the P4 stats for the 39 are in the table "Unique weapons: stats (P4)", keyed by the same names. [category totals incomplete]
+Unique weapons ('weapons of which only one exists in the game world'): found in specific places, carried by named characters, or given as quest rewards. The base-game count is 39 (Fallout wiki list minus the 28 add-on rows), not the 43 an earlier tally gave; the four extra rows were add-on weapons (Fertilizer shovel, The Dismemberer, Toy knife, Electro-Suppressor) and are in `items/dlc_unique_gear.md`. The general weapon list by skill class (stats, damage, ammunition) was researched at P4 and sits below the unique-weapon location tables; the P4 stats for the 39 are in the table "Unique weapons: stats", keyed by the same names. [category totals incomplete]
 
 **Confirmed base-game count: 39 unique and named weapons on the Fallout wiki list; 37 of them are also in an independent 2008 text FAQ; the other 2 are quest-bound items (Repellent stick, Slasher knife). An earlier tally of 43 is not reproduced.**
 _source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Contradicted across sources -- see notes]
@@ -114,7 +114,7 @@ _source: P2-research 2026-12-09, refs p2:94,95,96 · capture: web_fetch · confi
 
 Gaps: no per-weapon page from a second non-English publication; no video walkthrough or Reddit thread read for these weapons; coordinates are from one source only and 9 rows have none; Prima's lat/lon table (used for the bobbleheads) was not cross-checked for weapons; the individual Fandom item pages for most weapons (which hold bug and missability notes) were not opened beyond Repellent stick and Slasher knife. [location inventory incomplete] for coordinates and for non-English confirmation only; all 39 base-game weapons have a container-level location.
 
-## General weapon list by skill class (P4)
+## General weapon list by skill class
 
 Source: the wiki weapon list (entry 1 in `sources/p4_references.md`; the page says "all information and values are derived directly from the G.E.C.K.") with SuperCheats' weapon page (entry 17) as the second publication, spot-checked on 60+ rows. Columns on the wiki page: Damage, DPS, attacks per second, crit chance multiplier, crit damage, AP cost, damage per AP, spread, ammo, magazine, durability (shots until broken), weight, value (caps), value per weight, Form ID. Rows are split by how the two publications compare: "confirmed" tables are rows where every checked field agrees; "sources disagree" tables name the field that differs (all of them are repeated in "Where the wiki and SuperCheats disagree" below). Ammunition names are the ammunition page's: see `items/ammo.md`.
 
@@ -327,7 +327,7 @@ _source: P4-research 2026-12-16, refs p4:11 · capture: web_fetch · confidence:
 The seven schematic-built weapons are the set the Weaponsmith achievement counts: Bottlecap mine, Dart gun, Deathclaw gauntlet, Nuka-grenade, Railway rifle, Rock-It Launcher and Shishkebab.
 _source: P4-research 2026-12-16, refs p4:11 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: weaponsmith · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:community-wiki]
 
-### Unique weapons: stats (P4)
+### Unique weapons: stats
 
 Stats only, for the 39 base-game unique and named weapons whose locations are in the tables above (no locations here). The wiki's unique-weapon list names base-game and add-on uniques together; a row was kept as base-game when the weapon page's Form ID starts with "00" and its location text is in the Capital Wasteland (3 unarmed, 13 melee, 11 small guns, 5 big guns, 7 energy). The "variant of" column is the base weapon. Tiers in the `tier` column are the tiers of the places and people that hold each weapon in the tables above. Colonel Autumn's laser pistol has two rows (base game and Broken Steel), so the list is 40 lines for 39 weapons.
 _source: P4-research 2026-12-16, refs p4:1,6 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
