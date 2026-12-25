@@ -1,7 +1,7 @@
 # Fallout 3 -- Settings
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-12-09 (exact in-game Settings tab and slider names are NOT confirmed; ini keys and the PC-fix section are sourced; nothing here was tested by running the game)
 
 Source numbers resolve in `sources/p1_references.md`. The headings below are by topic, not by menu tab, because the tab names inside Settings were not readable (the retail manual's page 40 was not in the readable text). Part 2 of this file, "PC stability and modern-Windows compatibility", is stand-alone third-party territory: nothing else in the guide depends on it.
@@ -136,6 +136,29 @@ _source: P1-research 2026-12-09, refs 400,411 · capture: web_fetch · confidenc
 
 If the game will not start at all, delete `Fallout.ini`, `FalloutPrefs.ini` and `RendererInfo.txt` from `Documents\My Games\Fallout3` (the game rebuilds them; a Steam post adds: keep the Saves folder and check folder permissions). For a crash right after launch, open Windows Settings > System > Display > Graphics, find Fallout3 and the launcher (`FalloutLauncherSteam.exe` or `FalloutLauncherEpic.exe`), Options > High Performance (add them with Browse if not listed). Compatibility mode: `Fallout3.exe` > Properties > Compatibility > Windows XP (Service Pack 3) (other XP service packs or Windows 7 if that fails) plus "Run as administrator"; one Steam poster says Windows Vista mode works better on current Windows 10/11. Multi-GPU laptops: force the discrete GPU for both the game and the launcher. Intel graphics crash: the Anniversary Patcher v1.1 fixes it; an older "Intel HD Graphics Bypass" mod is listed as redundant. PCGamingWiki's base-game troubleshooting list (vanilla-safe): disable extra monitors on start-up crashes; match `sD3DDevice` to the GPU; rename `Data\Music` or `Data\Video` to test a codec issue; run as administrator; use the DSOAL or LAV codec options for Pip-Boy radio stutter; set `bMultiThreadAudio=0` if the game hangs on exit.
 _source: P1-research 2026-12-09, refs 400,409,411,436,438,440 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 6 sources, 1 language]
+
+What players on the current Steam build report (Steam community guides and their comments, 2021 to 2026; none tested here):
+
+| Problem | What worked for them |
+|---|---|
+| Crash right after Play, or no start at all, on Intel graphics and on some NVIDIA laptops | the "Intel HD Graphics Bypass Package" (a third-party file from Nexus): its `d3d9.dll` goes beside `Fallout3.exe` and its `FALLOUT.ini` into `Documents\My Games\Fallout3` |
+
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=3395617547 , https://steamcommunity.com/sharedfiles/filedetails/?id=2633110339 , https://steamcommunity.com/sharedfiles/filedetails/?id=3554423352 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
+
+Reported in one place each:
+
+- A laptop with two graphics chips: the game had picked the wrong one. Write the name of the right card into `sD3DDevice="..."` in `FalloutPrefs.ini`.
+- The settings files may sit under `OneDrive\Documents\My Games\Fallout3` instead of `Documents`.
+- Crash on "New Game" with an AMD card: the player blamed the newer drivers; the game ran for them once DXVK (a third-party graphics layer) was in use.
+- That same guide tells people to download `xlive.dll` from a file-sharing site. The current Steam build no longer uses Games for Windows LIVE (see above), so there is no reason to (model reading, 2026-12-24).
+
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=3220819875 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
+
+Steam may count only the time spent in the launcher. The guide's way round it: give the launcher file another name and put a copy of `Fallout3.exe` in its place under the launcher's old name, so Steam starts the game directly. In the comments, one player's crash on loading stopped only when Bluetooth headphones were switched off.
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=3484692177 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
+
+The multi-core lines are already in the default ini file, says a commenter in February 2026; others there say the game runs on Windows 11 with nothing changed.
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=1586739526 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
 
 Windows Report still lists "Install Windows Game Live" as a step; that step is obsolete for the Steam build after 1.7.0.4 (no GFWL dependency) and applies only to retail copies. Forum opinions on Windows 11 conflict inside one Steam thread ("runs fine as standard" versus "Alt-Tabbing is a crash and always has been"): a single source with internal disagreement. One Steam poster's claims that DirectX 9 support is "broken/removed" in new drivers and that the Xbox app interferes deliberately are unverified opinion.
 _source: P1-research 2026-12-09, refs 407,411,438,440 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]

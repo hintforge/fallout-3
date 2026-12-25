@@ -1,7 +1,7 @@
 # Sections -- Point Lookout (add-on): names, quests in order, enemies, ending
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** 2026-12-16 (one research pass; partial: Hearing Voices and Thought Control quest text not read; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:point-lookout`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_point_lookout.md`; edges and locks: `nav/architecture.md`; perks: `items/abilities.md`; Quantum bottles and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; achievements: `achievements.md`.
@@ -66,8 +66,9 @@ _source: P3-research 2026-12-16, refs p3:608 · capture: web_fetch · confidence
 
 > **Cross-system dependency** -- see `dependencies.md` PON-011.
 
-Hearing Voices (xx005848; 300 XP) and Thought Control (xx005849; 300 XP): only their names, rewards and ids were read; quest text not read. The mansion is destroyed in Thought Control and the player sides with Desmond (install the cogwave jammer) or Calvert (destroy it).
-_source: P3-research 2026-12-16, refs p3:601,609 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
+Hearing Voices (xx005848; 300 XP; given by Desmond): in the Ark & Dove Cathedral, Nadine tells you that the tribe's leader Jackson hides at his praying grounds and gives you the key; she also removes your scar, which the quest needs. Report to Desmond, then enter the sea cave at the Wrecked seatub and follow the torches past mirelurks (two submerged safes on the way: left of the boat in the first room, and in the long narrow pool left of the walkway). Speak with the talking brain beside Jackson and return to Desmond.
+Thought Control (xx005849; 300 XP): Desmond names the brain as Professor Calvert and sends you to the Ferris wheel with a cogwave jammer. Install it (Desmond's side): tribals attack at once, the unnamed tribals at the cathedral turn hostile, and Madame Panada nearby needs quick help to survive. Or destroy it in the nearby trash compactor (Calvert's side). Neither choice changes Karma, both lead back to the mansion, which blows up as you arrive, and once Calvert has spoken a Speech check gets 250 caps out of Desmond.
+_source: https://fallout.fandom.com/wiki/Hearing_Voices, https://fallout.fandom.com/wiki/Thought_Control 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
 
 ## Quest 5: A Meeting of the Minds (completes the add-on)
 
@@ -80,7 +81,7 @@ _source: P3-research 2026-12-16, refs p3:609 · capture: web_fetch · confidence
 
 ## Side quests
 
-A Spoonful of Whiskey (Marguerite: 6 Moonshine and 300 to 500 caps; ingredients 10 refined or 20 wild punga fruit, 3 yeast, 6 fission batteries; still repair 44); An Antique Land (USS Ozymandias, 50 XP); Plik's Safari (100 XP, The Dismemberer); The Dark Heart of Blackhall (1000 caps or Good Karma); The Velvet Curtain (Backwater rifle, ammo and weapons; start at Room 1D safehouse terminal or the Turtledove administration terminal); Tailing the Tomboy (unmarked; 10 refined punga fruit and 300 caps).
+A Spoonful of Whiskey (Marguerite: 6 Moonshine and 300 to 500 caps; ingredients 10 refined or 20 wild punga fruit, 3 yeast, 6 fission batteries; still repair 44); An Antique Land (USS Ozymandias, 50 XP); Plik's Safari (100 XP, The Dismemberer: flip the switch behind Plik and survive waves of ghouls with two hunters who usually die; a ghoul mask helps only until someone attacks); The Dark Heart of Blackhall (100 XP; bring the book to Obadiah Blackhall for 1000 caps, or burn it at the obelisk under the Dunwich Building in the Capital Wasteland for +500 Karma); The Velvet Curtain (Backwater rifle, ammo and weapons; start at Room 1D safehouse terminal or the Turtledove administration terminal); Tailing the Tomboy (unmarked; from Catherine at the Riverboat Landing: find Nadine in the cathedral after Walking with Spirits, meet her at the pier later, travel back with her; 10 refined punga fruit, 300 caps and free passage from then on).
 _source: P3-research 2026-12-16, refs p3:9,601 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:point-lookout_ [Confirmed: 2 sources, 1 language]
 
 ## Weapons, enemies and items
@@ -103,4 +104,4 @@ _source: P3-research 2026-12-16, refs p3:601 · capture: web_fetch · confidence
 
 ## Source and run notes
 
-Not read: Fandom pages for Hearing Voices, Thought Control, Tailing the Tomboy, Plik's Safari, The Dark Heart of Blackhall, the Toy knife (timed out twice), Schmault-Tec bubblehead, Calvert (brain) and the Bog Walker location list; Super Cheats Point Lookout pages and map; any non-English source and any video; see `limitations.md`.
+Not read: Fandom pages for Schmault-Tec bubblehead and Calvert (brain); Super Cheats Point Lookout pages and map; any non-English source and any video; see `limitations.md`.

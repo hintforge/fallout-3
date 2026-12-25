@@ -1,7 +1,7 @@
 # Fallout 3 -- Builds
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-12-09 (no video or Reddit build source was readable; level-numbered orders only from GamesRadar for levels 1, 3 and 4); P4 2026-12-16 (perk and item pairs from the gear pages)
 
 Recommended loadouts and where guides converge or disagree. Builds are advice, not facts: they carry source attribution but no spoiler content. Sources: GamesRadar [215][216][217], GameBanshee [212], GameRant [213], GamerGuides [214], GamePressure [226]. Perk names and requirements are in `items/abilities.md`.
@@ -11,12 +11,30 @@ Recommended loadouts and where guides converge or disagree. Builds are advice, n
 Take Educated (+3 skill points per level) at level 4 and Comprehension before reading skill books; keep Intelligence high early and top off weak stats with Intense Training later; take Black Widow/Lady Killer or Intense Training as a first perk and avoid "+5 skill" perks early; pick one main combat skill and push it to about 50 early (GamesRadar recommends Small Guns); Repair is "essential" unless the player pays merchants.
 _source: P1-research 2026-12-09, refs 212,213,215,216,217,226 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 4 sources, 1 language]
 
+## The "everything at 10" character (community)
+
+A much-used Steam guide shows how to end with every SPECIAL stat at 10 and every skill at 100. The parts that matter from the first hour:
+
+- Start with ST 4, PE 6, EN 5, CH 4, IN 9, AG 6, LK 6.
+- Take the Intelligence bobblehead early and leave the other six SPECIAL bobbleheads where they are until level 30. Then take Almost Perfect (all stats to 9) and collect them, each for the last point.
+- Keep skill books unread until Comprehension (level 4) doubles them.
+- Put the Lucky 8 Ball away before you take Almost Perfect.
+
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=1651844726 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
+
+In the comments, one player calls Educated, Comprehension and Iron Fist more or less wasted picks, and another advises against playing this way at all.
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=1651844726 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
+
+The comic book from your birthday is disputed: this guide says to read it at once, because it is lost otherwise; another Steam guide says to keep it for Comprehension.
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=1651844726 , https://steamcommunity.com/sharedfiles/filedetails/?id=814349280 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+
 ## Where they disagree
 
 - Speech: GamesRadar calls it obsolete because of save-reload retries; GameRant's Smooth Talker and Cowboy builds tag Speech.
 - Big Guns: GamesRadar says it is hard to recommend; GameRant lists Behemoth and Explosives Expert builds around it.
 - Melee: GameBanshee says it noticed little difference between high and low melee skill.
 - Tag skills: GameBanshee tags Lockpick/Science/Small Guns for ranged and Lockpick/Repair/Science for melee; GameRant tags combat plus Sneak/Repair.
+- Perception and Charisma: one Steam starter guide sets both to 1 and puts Endurance and Intelligence at 9; the "everything at 10" guide needs PE 6 and CH 4 for its perks.
 - Agility: GamesRadar's Gunslinger puts AG 9 and IN 9, GameBanshee's Ranged Attacker IN 8 and AG 6.
 - Comprehension: GamePressure says it only pays if you hunt books; GamesRadar says always take it. GamePressure also calls Swift Learner skippable.
 _source: P1-research 2026-12-09, refs 212,213,215,216,217,226 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]

@@ -1,10 +1,10 @@
 # Fallout 3 -- Achievements
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **stub_source:** Xbox <!-- Xbox 360 list via vgtimes.com (the PC and Xbox lists are said to be identical with separate platform ids; the PC list ran through Games for Windows LIVE). This Steam build (1.7.0.4) has NO readable achievement tracking: see "Steam tracking finding" below. -->
 **stub_fetched:** 2026-12-09
-**stub_count:** 72 (50 base game, 22 add-on: 19 resolved, 3 unreachable and recorded in `limitations.md`)
+**stub_count:** 72 (50 base game, 22 add-on; all resolved, the last three on 2026-12-24)
 **recount:** partially verified against the platform's equivalent list, 22 of 22 add-on names (2026-12-16). The Steam Community stats page (https://steamcommunity.com/stats/22370/achievements) was fetched again and returned "No stats are available at this time.", so no live Steam list exists to compare. The 22 add-on names were compared with the Xbox 360 / Games for Windows LIVE list that TrueAchievements prints (all 72 names, fetched in full 2026-12-16; add-on counts 4, 4, 6, 4 and 4) and with StrategyWiki: name sets equal, 0 missing, 0 extra (the stub's three-dot "This Galaxy Ain't Big Enough..." is the page's single-character ellipsis; "Walking With Spirits" and "Into The Pitt" are spelled with capitals on TrueAchievements and in lower case on StrategyWiki). The Steam stats page returned the same message on 2026-12-09. The 50 base-game names match the Xbox 360 / Games for Windows LIVE list on StrategyWiki (50 achievements, 1,000 points) and TrueAchievements (50 base, 1,000 Gamerscore) and the other lists read.
 
 ## Why this file exists
@@ -18,6 +18,9 @@ _source: P1-research 2026-12-09, refs 310,311,312,313,325,324,430,431,432,433,42
 
 P3 platform statement for the 22 add-on achievements: Fallout 3 achievements ran through Games for Windows LIVE; Steam update 1.7.0.4 removed it, and the search results show no statement that Steam achievements were added (a Steam discussion answer says Fallout 3 used Games for Windows LIVE and not Steam achievements; a petition asks Bethesda to add them; achievement mods need the Fallout Script Extender, which the update broke, and the Fallout Anniversary Patcher rolls the game back to 1.7.0.3). These pages were surfaced by a search and not fetched. Conclusion for the guide: treat all 22 add-on achievement names as goals only; no page read shows that the 1.7.0.4 Steam build awards them.
 _source: P3-research 2026-12-16, refs p3:1002,1003,1004 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
+
+A Steam community guide of May 2023, "Fallout 3 achievements we still don't have on Steam", lists the old set for people who want to track it by hand. That supports the finding above: the Steam edition records none.
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=2980423048 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
 
 One commenter claims Steam achievements existed earlier and were removed.
 _source: P3-research 2026-12-16, refs p3:1002 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Hypothesis -- unverified]
@@ -483,12 +486,12 @@ Global rule: the base game has a point of no return near the end of the main que
 - **achievement:** goat-whisperer
 - **achievement-hidden:** unknown
 - **trigger_type:** branch
-- **trigger:** in Future Imperfect, take the G.O.A.T. test from Mr. Brotch in the classroom (the dialogue that skips the test forfeits it)
+- **trigger:** in Future Imperfect, sit the G.O.A.T. test and hand it in to Mr. Brotch in the classroom (the dialogue that skips the test forfeits it)
 - **missable:** scenario-locked · **ponr-window:** the classroom scene of Future Imperfect · **prereqs:** none
 - **vector-binding:** `sections/missables.md` M2
-- **source:** P1-research 2026-12-09, refs 306,309,326
-- **capture-method:** web_fetch · **confidence:** low · **enemy-tier:** 0 · **puzzle-tier:** 0 · **spoiler:** none · [Contradicted across sources -- see notes]
-- **notes:** GamePressure says "complete Future Imperfect"; TrueAchievements and the PlayStation trophy guide say the test must be taken ("Do Not Skip It!"). Classed `branch` because it needs the non-default choice of taking the test.
+- **source:** Data/Fallout3.esm (installed game files), P1-research 2026-12-24, refs 306,309,326
+- **capture-method:** web_fetch · **confidence:** medium · **enemy-tier:** 0 · **puzzle-tier:** 0 · **spoiler:** none · [Single source -- verify · class:datamining]
+- **notes:** the game awards it when the test is turned in and only if you took it (read in the game files), so GamePressure's "complete Future Imperfect" is not enough. Classed `branch` because it needs the non-default choice of taking the test.
 
 ### Reaver
 - **achievement:** reaver
@@ -612,8 +615,8 @@ Global rule: the base game has a point of no return near the end of the main que
 - **source:** P3-research 2026-12-16, refs p3:404,405,407
 - **capture-method:** web_fetch · **confidence:** high · **enemy-tier:** 2 · **puzzle-tier:** 2 · **spoiler:** dlc:broken-steel · [Confirmed: 3 sources, 1 language]
 
-Note on the three level-30 titles: one guide advises saving before level 29 and changing alignment with the new perks so all three can be earned; another suggests taking the karma perks at level 30 after saving. The two disagree (contested), and the rule behind it ("Karma at the moment level 30 is reached") rests on the achievement text only. Like the level-20 titles above, each is `branch` because it excludes the other two at that level-up.
-_source: P3-research 2026-12-16, refs p3:402,404 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Contradicted across sources -- see notes]
+Note on the three level-30 titles: the game keeps checking whether you are at level 30 or above and where your Karma stands (Good above 250, Bad below -250, Neutral between), with a separate mark for each title. So the titles do not hang on the exact moment of the level-up: changing Karma after level 30 should give the others too. The level 8, 14 and 20 titles are written the same way. This was read in the game files and not tried in play; the guides' advice to save before the level-up is the safe route.
+_source: Data/Fallout3.esm + Data/BrokenSteel.esm (installed game files), P3-research 2026-12-24, refs p3:402,404 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:datamining]
 
 ## Collection
 
@@ -763,36 +766,30 @@ Three of the 22 add-on achievements could not be resolved because the research d
 - **achievement:** among-the-stars
 - **achievement-hidden:** unknown
 - **trigger_type:** progression
-- **trigger:** 20 points. Complete the quest (the add-on page says: the spacesuit from an astronaut in cryo, three generator targets and the spacewalk to the teleporter); the quest page itself was not read
-- **deferred-to:** limitations (the Among the Stars quest page was not read)
-- **status:** scaffold
+- **trigger:** 20 points. Finish the quest: destroy the generators in the Cryo lab, Hangar and Robot assembly, put on the spacesuit, switch on three panels during the space walk and step into the teleporter
 - **vector-binding:** `sections/dlc_mothership_zeta.md` (Quest 2)
-- **source:** P3-research 2026-12-16, refs p3:801
-- **capture-method:** web_fetch · **confidence:** low · **enemy-tier:** 1 · **puzzle-tier:** 1 · **spoiler:** dlc:mothership-zeta · [Hypothesis -- unverified]
+- **source:** https://fallout.fandom.com/wiki/Among_the_Stars + Data/Zeta.esm (installed game files) 2026-12-24
+- **capture-method:** web_fetch · **confidence:** medium · **enemy-tier:** 1 · **puzzle-tier:** 1 · **spoiler:** dlc:mothership-zeta · [Confirmed: 2 sources, 1 language]
 
 ### Alien Archivist
 - **achievement:** alien-archivist
 - **achievement-hidden:** unknown
 - **trigger_type:** collection
-- **trigger:** 20 points. Collect all alien captive recordings (TrueAchievements: "Collected all Alien Captive Recordings"); the walkthrough says every earlier one must be held before the death ray hub teleporters, which cannot be reversed until the quest ends. The total and the list of recordings were not read (a collection needs every member as a claim)
+- **trigger:** 20 points. Collect all 25 alien captive recorded logs; the list with the last chance for each is in `items/dlc_collectibles.md` (19 of them must be held before the space walk)
 - **missable:** yes (latest safe point: before the death ray teleporters, `sections/missables.md` M74) · **ponr-window:** before the death ray teleporters
-- **deferred-to:** limitations (the alien captive recorded-log pages were not read)
-- **status:** scaffold
 - **vector-binding:** `items/dlc_collectibles.md`
-- **source:** P3-research 2026-12-16, refs p3:801,803
-- **capture-method:** web_fetch · **confidence:** low · **enemy-tier:** 2 · **puzzle-tier:** 2 · **spoiler:** dlc:mothership-zeta · [Hypothesis -- unverified]
+- **source:** https://fallout.fandom.com/wiki/Alien_captive_recorded_log + Data/Zeta.esm (installed game files) 2026-12-24
+- **capture-method:** web_fetch · **confidence:** medium · **enemy-tier:** 2 · **puzzle-tier:** 2 · **spoiler:** dlc:mothership-zeta · [Confirmed: 2 sources, 1 language]
 
 ### Bog Walker
 - **achievement:** bog-walker
 - **achievement-hidden:** unknown
 - **trigger_type:** collection · **genre:** mission
-- **trigger:** 40 points. Discover all locations within Point Lookout (TrueAchievements prints "Discovered all locations within Point Lookout"). The count is assumed to be the 31 marked locations; the location list was not read (a collection needs every member as a claim)
+- **trigger:** 40 points. Visit the 29 map locations the game counts in Point Lookout (listed in `items/dlc_collectibles.md`); Kenny's cave and the Sub recovery site do not count
 - **missable:** no · **ponr-window:** none (any time) · **prereqs:** Point Lookout installed
-- **deferred-to:** limitations (the Point Lookout location list was not read)
-- **status:** scaffold
 - **vector-binding:** `nav/dlc_point_lookout.md` (Zones), `items/dlc_collectibles.md`
-- **source:** P3-research 2026-12-16, refs p3:601,602
-- **capture-method:** web_fetch · **confidence:** medium · **enemy-tier:** 1 · **puzzle-tier:** 1 · **spoiler:** dlc:point-lookout · [Single source -- verify · class:community-wiki]
+- **source:** https://fallout.fandom.com/wiki/Bog_Walker + Data/PointLookout.esm (installed game files) 2026-12-24
+- **capture-method:** web_fetch · **confidence:** medium · **enemy-tier:** 1 · **puzzle-tier:** 1 · **spoiler:** dlc:point-lookout · [Confirmed: 2 sources, 1 language]
 
 ## Genre vocabulary
 
@@ -810,6 +807,10 @@ Three of the 22 add-on achievements could not be resolved because the research d
 ## Coverage check (base game)
 
 Base game: 50 stubs -- 50 resolved at walkthrough grade (one with a source conflict, The G.O.A.T. Whisperer; five counter achievements at tip grade: Doesn't Play Well with Others, Slayer of Beasts, Silver-Tongued Devil, Data Miner, Keys are for Cowards) -- 0 deferred -- 0 unreachable. Coverage line: partially verified; names unverified against the live platform list because no Steam list exists (see header).
+
+## Coverage check (2026-12-24)
+
+All 72 entries are resolved. Among the Stars, Alien Archivist and Bog Walker, open since the add-on pass, were settled from their wiki pages and the installed game files.
 
 ## Coverage check (add-ons, 2026-12-16)
 

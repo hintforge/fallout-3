@@ -1,7 +1,7 @@
 # Fallout 3 -- Architecture
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P4 2026-12-16 (content-category table rows only: weapons, ammunition, consumables); P3 2026-12-16 (add-on areas, add-on edges, 3C add-on locks and keys; the five add-ons' files are `nav/dlc_*.md` and `sections/dlc_*.md`); P1 2026-12-09 (zone graph, chapters, optional content); P2 2026-12-09 resumed 2026-12-15 (support topology, locks-and-keys, map data, location disambiguation, second edge table; per-zone gate lists are in `nav/z01_*.md` to `nav/zU_*.md`)
 
 Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists are in `nav/<zone>.md` (one file per zone id below) and reference this file's graph. Where this file and a per-zone file disagree, the disagreement is an error in the guide. Source numbers (`refs`) resolve in `sources/p1_references.md` (bare numbers) and `sources/p2_references.md` (`refs p2:` numbers).
@@ -529,8 +529,8 @@ _source: P2-research 2026-12-09, refs p2:127 · capture: web_fetch · confidence
 
 Every item-keyed or condition-keyed gate the P2 sources name (60 rows) and the skill- or check-gated locks (17 rows). Every row names its key or unlock condition, or says `key: unknown`. Merchant stock keys, personal containers and about 90 room keys on the wiki key page are not itemised. Source numbers resolve in `sources/p2_references.md`. [location inventory incomplete]
 
-**Lock-difficulty scale and the Very Easy threshold.** The wiki states: "The skill must be at least the lock rating to try, and locks are rated at increments: Very Easy - 15%, Easy - 25%, Average - 50%, Hard - 75%, and Very Hard - 100%"; forcing a lock succeeds with chance (skill minus the lock rating plus 10 percent). One older source (a game ini file) gives 0 for Very Easy and the wiki gives 15; the threshold is unresolved. Affects only Very Easy rows, such as the Museum of History prison door and the Depot's locked cabinet. Also: the "force lock" mechanic named by The Enclave Wiki for the Repair bobblehead is a real game mechanic described on the Lockpick page, so the Repair-bobblehead mechanism is no longer a lone claim in kind, only in the specific door.
-_source: P2-research 2026-12-09, refs p2:75,83,99,157 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+**Lock-difficulty scale.** A lock can be tried only at or above its level: Very Easy 0, Easy 25, Average 50, Hard 75, Very Hard 100. These are the levels stored on the placed locks in the game files; the wiki's 15 for Very Easy does not occur there, so Very Easy rows (the Museum of History prison door, the Depot's locked cabinet) need no skill. Forcing a lock succeeds with chance (skill minus the lock rating plus 10 percent, per the wiki). The "force lock" attempt named by The Enclave Wiki for the Repair bobblehead (5.1) is described on the Lockpick page, so it is a real mechanic; that it can jam that specific door is still one source's claim.
+_source: Data/Fallout3.esm (installed game files), P2-research 2026-12-24, refs p2:75,83,99,157 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### 3A. Item-keyed and condition-keyed gates
 

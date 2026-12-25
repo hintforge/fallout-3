@@ -1,7 +1,7 @@
 # Fallout 3 -- Abilities (skills, perks, traits)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-12-09 (base game); P3 2026-12-16 (the 14 Broken Steel perks at levels 22-30 and the add-on quest perks, section "Add-on perks" at the end; refs `p3:` resolve in `sources/p3_references.md`)
 
 Complete skill and perk tables. Source numbers resolve in `sources/p1_references.md`. Nearly all rows rest on one wiki (Fallout wiki / Nukapedia, ref 200 for perks, 201 for skills); a few rows have a second publication (GamesRadar, GamePressure, GameBanshee) and are called out. Formulas for attributes and skill starts are in `mechanics.md`.
@@ -58,7 +58,7 @@ _source: P1-research 2026-12-09, refs 200,202,217 · capture: web_fetch · confi
 | Daddy's Boy / Daddy's Girl | 2 | IN 4 | 3 | +5 Science and +5 Medicine per rank | none |
 | Gun Nut | 2 | IN 4, AG 4 | 3 | +5 Small Guns and +5 Repair per rank | none |
 | Little Leaguer | 2 | ST 4 | 3 | +5 Melee Weapons and +5 Explosives per rank | none |
-| Thief | 2 | PE 4, AG 4 (GamePressure says AG 4, LK 4: disputed) | 3 | +5 Lockpick and +5 Sneak per rank | none |
+| Thief | 2 | PE 4, AG 4 (read in the game files; GamePressure's AG 4, LK 4 is wrong) | 3 | +5 Lockpick and +5 Sneak per rank | none |
 | Swift Learner | 2 | IN 4 | 3 | +10% XP per rank | none |
 | Intense Training | 2 | none | 10 | +1 to any one SPECIAL stat per rank | none |
 | Child at Heart | 4 | CH 4 | 1 | extra dialogue with children | none |
@@ -177,8 +177,8 @@ _source: P3-research 2026-12-16, refs p3:1,5,11 · capture: web_fetch · confide
 
 _source: P3-research 2026-12-16, refs p3:201,205,210 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:the-pitt_ [Single source -- verify · class:community-wiki]
 
-Auto Axpert's trigger and spelling are contested: Gamepressure calls it "Auto Expert" and ties it to all 100 ingots; Fandom and the German guide tie it to the tenth ingot [translated from: German].
-_source: P3-research 2026-12-16, refs p3:201,202,217 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:the-pitt_ [Contradicted across sources -- see notes]
+Auto Axpert (that spelling) adds 25% Auto Axe damage. The game gives it during Unsafe Working Conditions, at the step where you hold ten ingots and are told to return to Midea, not at 100 ingots.
+_source: Data/ThePitt.esm (installed game files), P3-research 2026-12-24, refs p3:201,202,217 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:the-pitt_ [Single source -- verify · class:datamining]
 
 No new traits, implants, skills, attributes or experience changes are stated for this add-on in any source read (negative claim, unverified).
 _source: P3-research 2026-12-16, refs p3:201 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:the-pitt_ [Hypothesis -- unverified]
@@ -216,11 +216,11 @@ _source: P3-research 2026-12-16, refs p3:401,402,405 · capture: web_fetch · co
 Quantum Chemist converts Nuka-Cola to Quantum (Fandom, Super Cheats and Gamepressure agree) and is a Broken Steel perk; this settles the P1 contested item of its origin.
 _source: P3-research 2026-12-16, refs p3:401,402,405 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Confirmed: 3 sources, 1 language]
 
-The Science 70 requirement of Quantum Chemist is on the Fandom page only.
-_source: P3-research 2026-12-16, refs p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
+Quantum Chemist needs level 22 and Science 70.
+_source: Data/BrokenSteel.esm (installed game files), P3-research 2026-12-24, refs p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:datamining]
 
-Warmonger needs no schematics (Fandom and Gamepressure agree); Super Cheats gives a different description.
-_source: P3-research 2026-12-16, refs p3:401,402,405 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Contradicted across sources -- see notes]
+Warmonger (level 26, Intelligence 7) lets you build every custom weapon without its schematic.
+_source: Data/BrokenSteel.esm (installed game files), P3-research 2026-12-24, refs p3:401,402,405 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:datamining]
 
 Almost Perfect lifts all stats to 9, and Nerves of Steel is a level 26 perk (Fandom, Gamepressure and Super Cheats agree).
 _source: P3-research 2026-12-16, refs p3:401,402,405 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Confirmed: 3 sources, 1 language]

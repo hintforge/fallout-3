@@ -1,7 +1,7 @@
 # Fallout 3 -- Weapon schematics and junk components
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-12-09; P2 2026-12-09 resumed 2026-12-15 (23 schematic copies by location, near the end of this file); P4 2026-12-16 (workbench places, the component list restated and sellers confirmed, at the end of this file)
 
 Crafting is light: seven base-game schematic kinds ("custom weapons") built at workbenches from junk components. The Weaponsmith achievement needs one of each built. The trench knife schematic exists only in the Anchorage DLC files and is non-functional. Broken Steel's Warmonger perk (level 26, Intelligence 7) makes all custom weapon types available without the schematics per two publications (one guide says the schematics are added to your inventory instead): `items/abilities.md`. Source numbers resolve in `sources/p1_references.md`.
@@ -10,8 +10,8 @@ _source: P1-research 2026-12-09, refs 303,306,308,309 · capture: web_fetch · c
 Mechanic: one schematic copy builds the weapon at 75% of your Repair skill, two copies 100%, three copies 125% (maximum 100% condition); copies beyond three do nothing. For the bottlecap mine and the Nuka-grenade, extra schematics produce more items per component set instead. A trophy guide says each schematic gives at least 2 chances, some 4.
 _source: P1-research 2026-12-09, refs 303,306,326 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Conflict: a 2008 text FAQ says one schematic gives a weapon whose condition is 50% of your Repair skill, two equal Repair, three 125% (capped at 100%), not the 75% / 100% / 125% above. Both values are kept (gamepressure only advises at least two schematics). The copy-by-copy list is at the end of this file.
-_source: P2-research 2026-12-09, refs p2:94,88 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+Checked in the game files: one copy builds at 75% of Repair, two at 100% and three at 125% (never above 100% condition). The 50% for one copy in a 2008 text FAQ is wrong.
+_source: Data/Fallout3.esm (installed game files), P2-research 2026-12-24, refs p2:94,88 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 | Schematic | Junk components | Sources (container level) |
 |---|---|---|
@@ -96,7 +96,7 @@ _source: P2-research 2026-12-09, refs p2:88,89,90,94 · capture: web_fetch · co
 | 3 | Rock-It 3 | 8.01 Vault 101 | Behind the framed Bible verse plaque (Revelation 21:6) in the player's home; gamepressure says "hidden stash in the clinic" | Locked at Average; reachable only once Trouble on the Homefront has started (vault re-entry window) | Yes. Latest safe point: before completing Trouble on the Homefront | -04/-04 | -04/-04 | progression |
 | 14 | Deathclaw gauntlet 3 | 9.15 Rivet City, market | Reward from Bannon after the freeform quest the FAQ and Super Cheats call Council Seat (GamerGuides: find the holotape under Seagrave Holmes' bed, do not give Bannon away, report to Commander Danvers, return to Bannon) | Quest-bound; sneak into Holmes' room | Yes, quest-bound. Latest safe point: before the final conversation with Bannon | 18/-17 | 18/17 | progression |
 | 19 | Railway rifle 2 | 9.15 Rivet City, midship deck, Capital Preservation Society | Reward from Abraham Washington for Stealing Independence (haggle for the reward; GamerGuides names him "Abraham Lincoln", a slip) | Bring back the Declaration of Independence | Yes, reward-bound. Latest safe point: before taking the reward | 18/-17 | 18/17 | progression |
-| 23 | Shishkebab 3 | 5.05 Meresti trainyard | Reward from Vance for Blood Ties, if you convince Ian West to leave the Family | Quest completion | Yes, quest-bound. Latest safe point: before the Blood Ties resolution | -01/07 | -01/-11 | progression |
+| 23 | Shishkebab 3 | 5.05 Meresti trainyard | Reward from Vance for Blood Ties, if you convince Ian West to leave the Family | Quest completion | Yes, quest-bound. Latest safe point: before the Blood Ties resolution | -01/07 | -01/07 (the FAQ's -01/-11 is wrong) | progression |
 
 _source: P2-research 2026-12-09, refs p2:88,90,91,92,93,94 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression · missable: yes_ [Contradicted across sources -- see notes]
 
@@ -182,5 +182,39 @@ _source: P4-research 2026-12-16, refs p4:12 · capture: web_fetch · confidence:
 The Mothership Zeta bridge captain's quarters and engineering core.
 _source: P4-research 2026-12-16, refs p4:12 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
-Junk components, per schematic (28 entries, 7 x 4; the crafting page's list agrees with the table above): Bottlecap mine: bottle cap (x10), Cherry bomb, Lunchbox, Sensor module. Dart gun: Paint gun, Radscorpion poison gland, Surgical tubing, Toy car. Deathclaw gauntlet: Deathclaw hand, Leather belt, Medical brace, Wonderglue. Nuka-grenade: Abraxo cleaner, Nuka-Cola Quantum, Tin can, Turpentine. Railway rifle: Crutch, Fission battery, Pressure cooker, Steam gauge assembly. Rock-It Launcher: Conductor, Firehose nozzle, Leaf blower, Vacuum cleaner. Shishkebab: Lawn mower blade, Motorcycle gas tank, Motorcycle handbrake, Pilot light. Where each component is found or sold is unknown for all 28; the only related fact is that Crazy Wolfgang's caravan is the "Junk" trader (`items/merchants.md`). The weapon stats and built condition are in `items/weapons.md`; sellers are in `items/merchants.md` and agree with the list above (no seller conflict). The wiki's crafting page repeats the 75%, 100% and 125% build-condition rule held above; the 2008 FAQ's 50% for one copy still could not be re-read, so the conflict stays open.
+Junk components, per schematic (28 entries, 7 x 4; the crafting page's list agrees with the table above): Bottlecap mine: bottle cap (x10), Cherry bomb, Lunchbox, Sensor module. Dart gun: Paint gun, Radscorpion poison gland, Surgical tubing, Toy car. Deathclaw gauntlet: Deathclaw hand, Leather belt, Medical brace, Wonderglue. Nuka-grenade: Abraxo cleaner, Nuka-Cola Quantum, Tin can, Turpentine. Railway rifle: Crutch, Fission battery, Pressure cooker, Steam gauge assembly. Rock-It Launcher: Conductor, Firehose nozzle, Leaf blower, Vacuum cleaner. Shishkebab: Lawn mower blade, Motorcycle gas tank, Motorcycle handbrake, Pilot light. Where they lie is in the next table; Crazy Wolfgang's caravan is the "Junk" trader (`items/merchants.md`). The weapon stats and built condition are in `items/weapons.md`; sellers are in `items/merchants.md` and agree with the list above (no seller conflict). The wiki's crafting page repeats the 75%, 100% and 125% build-condition rule held above; the 2008 FAQ's 50% for one copy still could not be re-read, so the conflict stays open.
 _source: P4-research 2026-12-16, refs p4:11,7 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none · achievement: weaponsmith · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:community-wiki]
+
+Where the junk parts lie. The number is how many lie loose in the base game; the places hold several at once. If you want one stop, take the Franklin Metro utility: it has eleven of these parts.
+
+| Part | Loose copies | Good places | tier |
+|---|---|---|---|
+| Abraxo cleaner | 430 | Gold Ribbon Grocers; Meresti Metro station | none |
+| Tin can | 3623 | everywhere; Museum station has the most | none |
+| Turpentine | 373 | Franklin Metro utility; L.O.B. Enterprises | none |
+| Cherry bomb | 112 | Roosevelt Academy; Warrington station | none |
+| Lunchbox | 120 | Vault-Tec headquarters, administration; Franklin Metro utility | none |
+| Sensor module | 122 | Franklin Metro utility; Robot repair center | none |
+| Paint gun | 104 | Franklin Metro utility; Warrington station | none |
+| Surgical tubing | 113 | Our Lady of Hope Hospital; Anchorage Memorial | none |
+| Toy car | 119 | National Guard Depot | none |
+| Leather belt | 101 | Our Lady of Hope Hospital; Anchorage Memorial | none |
+| Medical brace | 108 | Our Lady of Hope Hospital | none |
+| Wonderglue | 125 | Franklin Metro utility; Jury Street tunnels | none |
+| Crutch | 113 | Our Lady of Hope Hospital; Anchorage Memorial | none |
+| Fission battery | 151 | Franklin Metro utility; Broken Bow | none |
+| Pressure cooker | 106 | Warrington station; Yao guai tunnels | none |
+| Steam gauge assembly | 117 | Franklin Metro utility; Tenleytown/Friendship station | none |
+| Conductor | 145 | Franklin Metro utility; Broken Bow | none |
+| Firehose nozzle | 32 | Franklin Metro utility; Mama Dolce's | none |
+| Leaf blower | 88 | the houses in Minefield; Franklin Metro utility | none |
+| Vacuum cleaner | 102 | Vault 108; L.O.B. Enterprises, archives | none |
+| Lawn mower blade | 63 | Hubris Comics | none |
+| Motorcycle gas tank | 93 | the Scrapyard; raider camps | none |
+| Motorcycle handbrake | 105 | raider camps | none |
+| Pilot light | 69 | Broken Bow; Robot repair center | none |
+
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:datamining]
+
+Two parts hardly lie around at all: radscorpion poison glands and deathclaw hands come off the dead creatures. Nuka-Cola Quantum has its own list in `items/collectibles.md`.
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:datamining]

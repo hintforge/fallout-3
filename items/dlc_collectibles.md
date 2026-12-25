@@ -1,7 +1,7 @@
 # Fallout 3 -- Add-on collectibles: intel suitcases, steel ingots, alien recordings, Bog Walker, Nuka-Cola Quantum
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** 2026-12-16 (one research pass; refs resolve in `sources/p3_references.md`; the numeric tiers on each line are the tier of the content itself, the `dlc:` flag gates the add-on)
 
 Add-on collectible inventories at container level where the sources gave it. Unique weapons and apparel are in `items/dlc_unique_gear.md`; the base-game Quantum list is `items/nuka_cola_quantum.md` (its add-on rows now point here). No add-on adds a bobblehead or a skill book that any source read names (negative claims, unverified); the one skill-book lead is under Broken Steel. Where a table has a `missable` column, `yes` marks the row as missable.
@@ -54,7 +54,7 @@ _source: P3-research 2026-12-16, refs p3:1001 · capture: web_fetch · confidenc
 Bobbleheads: none stated. Skill books: none stated. Weapon schematics: none stated (negative claims, unverified).
 _source: P3-research 2026-12-16, refs p3:201 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:the-pitt_ [Hypothesis -- unverified]
 
-Steel ingots (themed collection): expected total 100 (Fandom: steelyard 79, supply plant 18, abandoned area 3). Located count 100 at group level from Gamepressure's six-part walkthrough; Fandom's own per-ingot walkthrough is collapsed on the page and was unread, so the per-group locations rest on one site. The totals are confirmed by the wiki and Gamepressure (100) and the German guide (the quota of ten).
+Steel ingots (themed collection): expected total 100 (Fandom: steelyard 79, supply plant 18, abandoned area 3). Located count 100 at group level from Gamepressure's six-part walkthrough. The wiki's own list, read in full on 2026-12-24, walks the yard in nearly the same order and gives the same number at every spot. The totals are confirmed by the wiki and Gamepressure (100) and the German guide (the quota of ten).
 _source: P3-research 2026-12-16, refs p3:201,206,213,214,215,216,217,218,219 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:the-pitt · achievement: mill-worker · achievement-hidden: unknown · trigger_type: collection_ [Confirmed: 3 sources, 2 languages]
 
 | Ingots | Area | Container-level location | Access | tier |
@@ -89,7 +89,10 @@ _source: P3-research 2026-12-16, refs p3:201,206,213,214,215,216,217,218,219 · 
 | 94-97 | Steelyard | corner next to a dead slave, southeast isolated area | slides; new monsters spawn | progression |
 | 98-100 | Abandoned area | mine cart in the area opened by the hole in the fence | after first return | late-game |
 
-_source: P3-research 2026-12-16, refs p3:205,213,214,215,216,217,218,219 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:the-pitt · achievement: mill-worker · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:editorial-en]
+_source: https://fallout.fandom.com/wiki/Steel_ingot 2026-12-24 , P3-research 2026-12-16, refs p3:205,213,214,215,216,217,218,219 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:the-pitt · achievement: mill-worker · achievement-hidden: unknown · trigger_type: collection_ [Confirmed: 2 sources, 1 language]
+
+Save before you try to force the locked supply plant door (ingots 30-35, Average lock). A failed "Force Lock" jams it for good and no key exists, so all 100 are then out of reach unless you have the Infiltrator perk. The list also reports that on console you can fall through the roof near the bridge; keep to its edge.
+_source: https://fallout.fandom.com/wiki/Steel_ingot 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:the-pitt · missable: yes_ [Single source -- verify · class:community-wiki]
 Missability: ingots can be collected any time after Free Labor; the achievement fires only once all 100 have been handed to Everett in tens. Latest safe point: none (the steelyard remains open).
 _source: P3-research 2026-12-16, refs p3:206,210 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:the-pitt · missable: yes · achievement: mill-worker · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:community-wiki]
 
@@ -122,7 +125,7 @@ Nuka-Cola Quantum (the five Broken Steel rows; located 5 of 5):
 | Location | Qty | Container-level spot | Access | tier |
 |---|---|---|---|---|
 | Adams Air Force Base: air control tower | 1 | after the ramp opens in the top chamber, go left, under the second desk on the left | during or after Who Dares Wins | late-game |
-| Adams Air Force Base: storage facility | 1 | on a table next to two mini nukes | | late-game |
+| Adams Air Force Base: storage facility | 1 | on a counter next to two mini nukes and the Rapid-torch flamer | | late-game |
 | Museum Authority Building | 1 | toilet tank in the women's restroom | quest The Amazing Aqua Cura! area | progression |
 | Old Olney underground | 1 | stone basement, inside a locked cell with ammo boxes | cell lock | late-game |
 | Presidential metro | 1 | room to the right of the tracks marked "Equipment room" after clearing the ghouls | | late-game |
@@ -137,8 +140,8 @@ _source: P3-research 2026-12-16, refs p3:405,1001 · capture: web_fetch · confi
 Bobbleheads: none. The seven "Schmault-Tec bubbleheads" are hallucination props that cannot be taken and add no stats; the add-on adds no counted collectible. Skill books: none stated.
 _source: P3-research 2026-12-16, refs p3:608 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
 
-Bog Walker: discover all locations (31 marked); per-location container-level list not read here [location inventory incomplete].
-_source: P3-research 2026-12-16, refs p3:601,602 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:point-lookout · achievement: bog-walker · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:community-wiki]
+Bog Walker: visit these 29 places (the game counts a marker only once you have been there): Ark & Dove Cathedral, Ark & Dove resting grounds, Beachview campsite, Blackhall Manor, Calvert Mansion, Coastal grotto, Disaster relief outpost, Dove Delta, Flooded sinkhole, Grower's shack, Haley's Hardware, Herzog Mine, Homestead Motel, House of Wares, Jet crash site, Lil' Tyke Playhouse, Marguerite's shack, Ofie Clan Plot, Pilgrim's Landing, Point Lookout Lighthouse, Point Lookout Pier, Ritual site, Sacred bog entrance, Trapper's shack, Trash heap, Truck wreckage, Turtledove Detention Camp, USS Ozymandias, Wrecked seatub (Sea cave on the wiki's list). Not needed: Kenny's cave and the Sub recovery site. The Explorer perk shows these places only if it is taken after the add-on is installed, and they must still be visited.
+_source: Data/PointLookout.esm (installed game files), P3-research 2026-12-24, refs p3:601,602 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:point-lookout · achievement: bog-walker · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:datamining]
 
 Nuka-Cola Quantum (5 of 5 located):
 
@@ -159,13 +162,41 @@ _source: P3-research 2026-12-16, refs p3:609,1001 · capture: web_fetch · confi
 Bobbleheads: none stated. Skill books: none stated. Both unverified.
 _source: P3-research 2026-12-16, refs p3:801 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:mothership-zeta_ [Hypothesis -- unverified]
 
-Alien captive recordings (themed collection, Alien Archivist): total `unknown`; the walkthrough says one recording is left to collect after the death ray hub teleporters if you collected the earlier ones; container-level list not read [location inventory incomplete].
-_source: P3-research 2026-12-16, refs p3:803 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:mothership-zeta · missable: yes · achievement: alien-archivist · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:community-wiki]
+Alien captive recorded logs (themed collection, Alien Archivist): 25 in total. Most sit in a "control" panel on a wall that you switch on. After the space walk only the six marked "later" can still be reached.
+
+| Log | Area | Where | Last chance | tier |
+|---|---|---|---|---|
+| 1 | Holding cells | panel to the right of log 3 | before the space walk | dlc:mothership-zeta |
+| 2 | Cryo lab | panel in the southernmost corner | before the space walk | dlc:mothership-zeta |
+| 3 | Holding cells | right of your cell, through a healing archway, panel on the left as you enter the room | before the space walk | dlc:mothership-zeta |
+| 4 | Cryo lab | go left, use the release mechanism, then the room below; wall panel behind a healing archway | before the space walk | dlc:mothership-zeta |
+| 5 | Engineering core | southern part, right of the far southern doorway | before the space walk | dlc:mothership-zeta |
+| 6, 7, 8 | Engineering core | same room as log 5 | before the space walk | dlc:mothership-zeta |
+| 9 | Experimentation lab | near the operating tables | later | dlc:mothership-zeta |
+| 10 | Experimentation lab | room with the core and its coolant switches, right wall | later | dlc:mothership-zeta |
+| 11 | Cryo lab | northernmost part, panel right of the door in the room with the freeze switch | before the space walk | dlc:mothership-zeta |
+| 12 | Holding cells | panel right of log 1, by the door | before the space walk | dlc:mothership-zeta |
+| 13 | Research lab | near the astronaut's space capsule | before the space walk | dlc:mothership-zeta |
+| 14 | Holding cells | same room as logs 15 and 22, opposite wall | before the space walk | dlc:mothership-zeta |
+| 15 | Holding cells | left of your cell, control room down the hall, wall panel | before the space walk | dlc:mothership-zeta |
+| 16 | Cryo storage | westernmost part, southern part of the west room | before the space walk | dlc:mothership-zeta |
+| 17 | Cryo lab | same room as log 11, panel left of the door | before the space walk | dlc:mothership-zeta |
+| 18 | Biological research | northernmost area, small control centre | later | dlc:mothership-zeta |
+| 19 | Waste disposal | the large ambush room, panel directly right of the entrance | before you leave Waste disposal: its teleporter shuts down | dlc:mothership-zeta |
+| 20 | Experimentation lab | keep right to the room with the chairs, wall in front of them | later | dlc:mothership-zeta |
+| 21 | Research lab | middle room, by the two horses on the tables | before the space walk | dlc:mothership-zeta |
+| 22 | Holding cells | same room as log 15 | before the space walk | dlc:mothership-zeta |
+| 23 | Living quarters | south along the hallway past the large room, next hallway right, first room on the left (dining room), on the right | later | dlc:mothership-zeta |
+| 24 | Weapons lab | control room among the guns and grenades | later | dlc:mothership-zeta |
+| 25 | Cryo storage | panel on the left as you enter | before the space walk | dlc:mothership-zeta |
+
+Logs marked "later" must be taken before the death ray teleporter where the walkthrough says it cannot be reversed (`sections/missables.md` M74). Reported row by row on the Fallout wiki; the total of 25 is also in the game files.
+_source: https://fallout.fandom.com/wiki/Alien_captive_recorded_log 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:mothership-zeta · missable: yes · achievement: alien-archivist · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:community-wiki]
 
 Nuka-Cola Quantum (3 of 3): Engineering core, 3 bottles: one in a box with alien power cells after returning to the engineering core, two more in a box behind a generator after returning again. Access: after the quest. Missable: no.
 _source: P3-research 2026-12-16, refs p3:1001 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
 ## Add-on Quantum table (all five add-ons)
 
-The wiki table lists 16 add-on rows: Abandoned apartments 3 (The Pitt), Adams Air Force Base 2 and Museum Authority Building 1, Old Olney underground 1, Presidential metro 1 (Broken Steel, resolved by the Broken Steel locations list), Calvert Mansion 1, Flooded sinkhole 2, Ritual site 1, Trapper's shack 1 (Point Lookout), Engineering core 3 (Mothership Zeta); Operation: Anchorage has none. Its own headline says "14 additional bottles", which omits Old Olney underground and Presidential metro. The wiki also says the Anchorage Memorial bottle (Repair 95 utility closet) is a base-game row; no add-on adds a skill book or bobblehead in any read source. Quantum Chemist: see `items/abilities.md`.
+The add-ons hold 16 bottles, counted in the game files (Point Lookout 5, Broken Steel 5, The Pitt 3, Mothership Zeta 3). The wiki table lists the same 16: Abandoned apartments 3 (The Pitt), Adams Air Force Base 2 and Museum Authority Building 1, Old Olney underground 1, Presidential metro 1 (Broken Steel, resolved by the Broken Steel locations list), Calvert Mansion 1, Flooded sinkhole 2, Ritual site 1, Trapper's shack 1 (Point Lookout), Engineering core 3 (Mothership Zeta); Operation: Anchorage has none. Its own headline says "14 additional bottles", which omits Old Olney underground and Presidential metro. The wiki also says the Anchorage Memorial bottle (Repair 95 utility closet) is a base-game row; no add-on adds a skill book or bobblehead in any read source. Quantum Chemist: see `items/abilities.md`.
 _source: P3-research 2026-12-16, refs p3:405,1001 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:the-pitt,dlc:broken-steel,dlc:point-lookout,dlc:mothership-zeta_ [Contradicted across sources -- see notes]

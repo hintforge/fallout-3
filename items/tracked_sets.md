@@ -1,7 +1,7 @@
 # Fallout 3 -- Other finite tracked sets
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; sets found beyond bobbleheads, skill books, schematics and Quantum bottles)
 
 Replicated Man clue givers, the five super mutant behemoths, Pre-War Books, Fat Men and mini nukes, sheet music books, Keller transcripts and the Lincoln artifacts (pointers). Counts that sources dispute are labelled.
@@ -36,7 +36,7 @@ _source: P2-research 2026-12-09, refs p2:123,124,126 · capture: web_fetch · co
 
 | Set | Expected total (source) | Located | Where / notes | tier |
 |---|---|---|---|---|
-| Pre-War Books | 98 (Super Cheats); a reader comment says 111 | 0 itemised | Turned in to Scribe Yearling at the Arlington Public Library for 100 caps per book; the library quest chain (Wasteland Survival Guide, Chapter 3) is where she is met. No per-copy location list was read. | none |
+| Pre-War Books | 111 in the base game (counted in the game files); 7 more in the add-ons (The Pitt, Broken Steel, Point Lookout and Mothership Zeta together) | 0 itemised | Turned in to Scribe Yearling at the Arlington Public Library for 100 caps per book; the library quest chain (Wasteland Survival Guide, Chapter 3) is where she is met. Super Cheats' 98 leaves some out: 13 of the 111 lie in Vault 101. No per-copy location list was written here. | none |
 | Fat Man launchers / Mini Nukes | 9 Fat Men; 71 Mini Nukes (Super Cheats); readers dispute both numbers (50 Fat Men; more than 71 Mini Nukes) | Partial, from the pages read: Fort Constantine bomb storage (a Fat Man and two mini nukes on a table by the T-51b stasis field; more mini nukes on tables in the building); National Guard Depot bunker (Experimental MIRV, five mini nukes); the Pylon shack (a mini nuke) and Hallowed Moors church (a mini nuke); the Roach King's rocket west of the Temple of the Union (a mini nuke); a table in the overturned truck south of Corvega (a mini nuke); Rivet City's Flak 'N Shrapnel sells them | Super Cheats' sidebar lists a "Fat Man Locations" page that was not read (see Sources found but not read). | progression |
 
 _source: P2-research 2026-12-09, refs p2:74,75,76,123,126 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: progression_ [Contradicted across sources -- see notes]

@@ -1,7 +1,7 @@
 # Fallout 3 -- Armor and apparel (unique)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; 42-row union of the Fallout wiki armor table highlight, its unique-armor category and a 2008 FAQ list; rewrites the P1 candidate list); P4 2026-12-16 (general armor and apparel tables, 166 base-game rows from the one wiki page; source numbers resolve in `sources/p4_references.md`)
 
 The general armor, power armor and apparel stat tables were researched at P4 (one publication only; they sit below the unique list under "General armor and apparel list"). The unique base-game armor and apparel are listed below as the union of three lists that do not match one to one (wiki table highlight, wiki category, 2008 FAQ), so the total is not settled. Source numbers resolve in `sources/p2_references.md`. [category totals incomplete]
@@ -138,6 +138,9 @@ Source URLs for this section (language; date): GameRevolution FAQ (en, 2008), Fa
 Source: the wiki page "Fallout 3 armor and clothing" (entry 2 in `sources/p4_references.md`; "unique apparel is highlighted in bold" on the page, but the bold marking is lost in the text read). There is no second publication for armor: the SuperCheats armor page came back empty, so no armor row is confirmed and the spot-check against a second page was not done. The AP bonus of Ranger battle armor (+5), Lag-Bolt's combat armor (+10, add-on), Ledoux's hockey mask (+25) and the tribal power armor (+15, add-on) is also stated on the wiki's Action Points page (same wiki, so still one publication). Rows are keyed by name so the 42-row unique list above can be joined to them; the same item can appear in both lists, with location in the unique list and stats here. Counts listed per table (the page states none): vault apparel 13, combat armor 5, power armor 9, raider armor 4, other armor 4, full-body clothing 4, clothing 61 stated, power helmets 6, full headwear 10, hats 40 (39 rows plus a merged Talon combat helmet row that holds two), eyewear 10; 166 base-game rows stated. A count of the rows actually written below gives 60 clothing rows, one fewer than the 61 the research result states, so 165 rows are listed (the count slip is in the research result, which listed 60 clothing rows under a "61/61" line; the wiki page states no counts; not resolved).
 _source: P4-research 2026-12-16, refs p4:2,14 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
+Checked against the installed game on 2026-12-24: Damage Resistance, weight, health and value of 166 rows below were compared with the game's armour records. The wiki was right in most; where a row with one Form ID differed, it now carries the game's number.
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
+
 Page conventions. Columns: Name | DR | Weight | Health (condition) | Effects | Value | Limit | Form ID. "Limit" is the page's count of copies in the game ("infinity" = unlimited or leveled list; "not given" = blank). Health values marked "(immune)" are "immune to damage, they don't deteriorate". DR is the item's Damage Resistance rating; the page does not say whether it is shown at 100% condition, and the Repair page says armor in low condition has a lower DR. Weight cells such as `45 (25)` are printed on the page without an explanation (meaning unknown). Odd health values on cut or unused records (for example 999,400) are not interpreted. Unknown for every row: repair-with items (no page gives an armor repair-compatibility list), where each is first sold, and other found places, except that Crow's caravan sells armor (`items/merchants.md`).
 _source: P4-research 2026-12-16, refs p4:2,7,8 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
@@ -150,6 +153,45 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 The tiers in the `tier` columns follow the guide's existing unique-apparel table where it names a place or person, and `none` where no location is known; items named for the Enclave, a late-game person or the Citadel take the stricter tier. For T-51b, Enclave, Tesla, Prototype medic and Linden's power armor the tiers use the guide's known locations (T-51b and Linden's progression, Prototype medic none).
 _source: P4-research 2026-12-16, refs p4:2 · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
+### What repairs what, and from which level shops carry it
+
+| Armor | Spare parts | tier |
+|---|---|---|
+| Combat armor, Talon combat armor, Ranger battle armor, Tenpenny and Rivet City security uniforms, Vault 101 security armor | Combat armor, Talon combat armor, Ranger battle armor, either security uniform | none |
+| The matching helmets | Combat, Talon, Ranger, Tenpenny or Rivet City security helmet | none |
+| Leather armor and its named versions | Leather armor | none |
+| Metal armor; metal helmet | Metal armor; metal helmet | none |
+| All four raider armors and their named versions | any of the four raider armors | none |
+| Raider helmets | the same helmet only | none |
+| Recon armor, Outcast recon armor, Stealth recon armor | Recon armor, Outcast recon armor | none |
+| Power armor of every Brotherhood and Outcast kind, the Army and Prototype medic suits | any of these suits, the T-51b included | progression |
+| Their helmets | Power helmet, Brotherhood, Outcast or T-51b power helmet | progression |
+| Enclave power armor; helmet | Enclave power armor; helmet | progression |
+| Tesla armor; helmet | Tesla armor; helmet | progression |
+| T-51b power armor and helmet | nothing: only a merchant can repair them | progression |
+| Radiation suit, Advanced radiation suit, Environment suit | either radiation suit | none |
+| Merc outfits, Wasteland Legend outfit | any of the five Merc outfits other than the Grunt outfit | none |
+| Wasteland and brahmin-skin outfits, Roving trader outfit | any of these | none |
+| Vault jumpsuits | almost any other vault jumpsuit | none |
+| Armored Vault 101 jumpsuit | another one of the same | none |
+| Pre-War clothes | the clean or dirty version of the same cut | none |
+| Eyeglasses, sunglasses | any ordinary glasses | none |
+
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
+
+| From level | Armor in shops | tier |
+|---|---|---|
+| 1 | leather armor, the four raider armors and their helmets, radiation suit | none |
+| 4 | combat armor and helmet (Crow: from level 1) | none |
+| 5 | recon armor and helmet, advanced radiation suit | none |
+| 7 | metal armor and helmet | none |
+| 12 | power armor and helmet (Crow: from level 11) | none |
+
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
+
+Who sells what kind: the weapon sellers in `items/weapons.md` (without Lucky Harith and Sydney) and Crow carry the armor above. Pre-War clothes come only from New Urban Apparel (Anthony Ling, Bessie Lynn) and Crow; wasteland outfits, biker goggles and the motorcycle helmet from Bannon, Crow, Crazy Wolfgang, Moira Brown, Karl, Knick Knack, Lydia Montenegro, Michael Masters and Seagrave Holmes; doctors sell Wasteland Doctor and Surgeon outfits. Power armor can be bought before you are able to wear it.
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
+
 ### Body armor: vault apparel (13)
 
 | Name | DR | Wt | Health | Effects | Value | Limit | Form ID | tier |
@@ -158,14 +200,14 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: derived · confidence: lo
 | Dad's wasteland outfit | 2 | 20 | 100 | +5 Lockpick, +5 Repair | 6 | 1 | 00079F09 | story |
 | Modified utility jumpsuit | 1 | 2 | 100 | +1 LK, +10 Radiation Resistance, +5 Repair | 30 | 1 | 0007C17C | progression |
 | Tunnel Snake outfit | 4 | 2 | 100 | +5 Melee Weapons | 8 | 6 | 0002042E / 00061D98 | none |
-| Vault 77 jumpsuit | 1 | 1 | 100 | +5 Unarmed, +5 Melee Weapons | 8 | 1 | 000CAFBE | none |
+| Vault 77 jumpsuit | 1 | 1 | 100 | +5 Unarmed, +5 Melee Weapons | 6 | 1 | 000CAFBE | none |
 | Vault 101 jumpsuit | 1 | 1 | 100 | +2 Melee Weapons, +2 Speech | 8 | 49+ | 0000431E | none |
 | Vault 101 child's jumpsuit | 1 | 2 | 100 | none | 5 | not given | 000340F2 | none |
 | Vault 101 security armor | 12 | 15 | 100 | none | 70 | 11+ | 0001CBDD | none |
 | Vault 101 utility jumpsuit | 1 | 1 | 100 | +5 Lockpick, +5 Repair | 10 | 3 | 000425BA | none |
 | Vault 106 jumpsuit | 1 | 1 | 100 | +2 Melee Weapons, +2 Speech | 6 | 16 | 000B73F2 | none |
 | Vault 108 jumpsuit | 1 | 1 | 100 | +2 Melee Weapons, +2 Speech | 6 | 13 | 000B73F1 | none |
-| Vault 112 jumpsuit | 1 | 1 | 100 | +2 Melee Weapons, +2 Speech | 8 | 3+ | 000340EF | story |
+| Vault 112 jumpsuit | 1 | 1 | 100 | +2 Melee Weapons, +2 Speech | 6 | 3+ | 000340EF | story |
 | Vault lab uniform | 2 | 1 | 100 | +5 Science | 6 | 2 | 0001CBDC | none |
 
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
@@ -186,15 +228,15 @@ _source: P4-research 2026-12-16, refs p4:2,14 · capture: web_fetch · confidenc
 
 | Name | DR | Wt (as printed) | Health | Effects | Value | Limit | Form ID | tier |
 |---|---|---|---|---|---|---|---|---|
-| Brotherhood power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 739 | infinity | 00075201 | progression |
-| Enclave power armor | 40 | 45 (35) | 1200 | +1 STR, -1 AGL, +15 Radiation Resistance | 779 | infinity | 0004443E | late-game |
-| Linden's Outcast power armor | 40 | 45 (35) | 1000 | +1 STR, -1 AGL, +10 Radiation Resistance, +5 Big Guns | 739 | 1 | 00070877 | progression |
-| Lyons' Pride power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 739 | 6 | 00061A73 | progression |
-| Outcast power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 739 | infinity | 00060C70 | progression |
-| Power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 739 | infinity | 00014E13 | progression |
-| Prototype medic power armor | 40 | 45 | 1000 | -1 AGL, +25 Radiation Resistance; vocally alerts to enemies; administers Med-X | 999 | 1 | 0007836E | none |
-| T-51b power armor | 50 | 40 | 2000 | +25 Radiation Resistance | 999 | 1 | 000A6F77 | progression |
-| Tesla armor | 43 | 45 | 1500 | +20 Radiation Resistance, +10 Energy Weapons | 819 | infinity | 0006B464 | late-game |
+| Brotherhood power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 740 | infinity | 00075201 | progression |
+| Enclave power armor | 40 | 45 (35) | 1200 | +1 STR, -1 AGL, +15 Radiation Resistance | 780 | infinity | 0004443E | late-game |
+| Linden's Outcast power armor | 40 | 45 (35) | 1000 | +1 STR, -1 AGL, +10 Radiation Resistance, +5 Big Guns | 740 | 1 | 00070877 | progression |
+| Lyons' Pride power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 740 | 6 | 00061A73 | progression |
+| Outcast power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 740 | infinity | 00060C70 | progression |
+| Power armor | 40 | 45 (25) | 1000 | +2 STR, -2 AGL, +10 Radiation Resistance | 740 | infinity | 00014E13 | progression |
+| Prototype medic power armor | 40 | 45 | 1000 | -1 AGL, +25 Radiation Resistance; vocally alerts to enemies; administers Med-X | 1000 | 1 | 0007836E | none |
+| T-51b power armor | 50 | 40 | 2000 | +25 Radiation Resistance | 1000 | 1 | 000A6F77 | progression |
+| Tesla armor | 43 | 45 | 1500 | +20 Radiation Resistance, +10 Energy Weapons | 820 | infinity | 0006B464 | late-game |
 
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
@@ -218,7 +260,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 |---|---|---|---|---|---|---|---|
 | Leather armor | 24 | 15 | 150 | none | 160 | infinity | 00020423 |
 | Metal armor | 36 | 30 | 500 | -1 AGL | 460 | infinity | 0003307F |
-| Recon armor | 28 | 20 | 400 | +5 Sneak | 105 | infinity | 0003064D |
+| Recon armor | 28 | 20 | 400 | +5 Sneak | 180 | infinity | 0003064D |
 | Wanderer's leather armor | 24 | 15 | 150 | +10 Small Guns | 160 | 1 | 000C7C54 |
 
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
@@ -227,10 +269,10 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 
 | Name | DR | Wt | Health | Effects | Value | Limit | Form ID | tier |
 |---|---|---|---|---|---|---|---|---|
-| Advanced radiation suit | 8 | 5 | 25 | +40 Radiation Resistance | 100 | infinity | 0003307A | none |
+| Advanced radiation suit | 8 | 7 | 25 | +40 Radiation Resistance | 100 | infinity | 0003307A | none |
 | Enclave scientist outfit | 3 | 2 | 100 | +5 Science | 8 | infinity | 0001B5BD | late-game |
-| Environment suit | 6 | 6 | 25 | +5 Medicine, +30 Radiation Resistance | 100 | 1 | 000C09D4 | none |
-| Radiation suit | 5 | 5 | 15 | +30 Radiation Resistance | 60 | infinity | 00033078 | none |
+| Environment suit | 6 | 5 | 25 | +5 Medicine, +30 Radiation Resistance | 100 | 1 | 000C09D4 | none |
+| Radiation suit | 6 | 5 | 15 | +30 Radiation Resistance | 60 | infinity | 00033078 | none |
 
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
@@ -239,29 +281,29 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 | Name | DR | Wt | Health | Effects | Value | Limit | Form ID | tier |
 |---|---|---|---|---|---|---|---|---|
 | Athlete of the Wastes outfit | 2 | 2 | 100 | none | 30 | 7 | 000340FB | none |
-| Birth skirt | 0 | 1 | 100 | none | 0 | not given | 0007CFEF | none |
+| Birth skirt | 0 | 0 | 100 | none | 0 | not given | 0007CFEF | none |
 | Blast Off pajamas | 2 | 2 | 100 | none | 30 | 1 | 0005B6EA | none |
 | Brahmin-skin outfit | 2 | 2 | 100 | +1 AGL, +1 END | 6 | infinity | 00018DE5 | none |
 | Brotherhood scribe robe | 2 | 2 | 100 | none | 6 | infinity | 000854CF | progression |
 | Chinese jumpsuit | 6 | 2 | 100 | +5 Small Guns | 10 | infinity | 000340D2 | none |
 | Colonel Autumn's uniform | 10 | 3 | 100 | +5 Energy Weapons, +5 Small Guns | 12 | 2 | 0005157E | story |
 | Dirty Chinese jumpsuit | 5 | 2 | 50 | +5 Small Guns | 6 | 22+ | 000340D3 / 000CB603 | none |
-| Dirty pre-War businesswear | 2 | 2 | 100 | +5 Speech | 8 | infinity | 0005C682 | none |
+| Dirty pre-War businesswear | 3 | 2 | 100 | +5 Speech | 8 | infinity | 0005C682 | none |
 | Dirty pre-War casualwear | 3 | 2 | 100 | +1 AGL | 6 | infinity | 000340CF | none |
 | Dirty pre-War kid's outfit | 2 | 2 | 100 | none | 30 | infinity | 000340C4 | none |
-| Dirty pre-War parkstroller outfit | 3 | 2 | 100 | +1 AGL | 5 | infinity | 0005BB70 | none |
+| Dirty pre-War parkstroller outfit | 3 | 10 | 100 | +1 AGL | 5 | infinity | 0005BB70 | none |
 | Dirty pre-War relaxedwear | 3 | 5 | 100 | +1 AGL | 6 | infinity | 0005BB6F | none |
 | Dirty pre-War spring outfit | 3 | 2 | 100 | +1 AGL | 6 | infinity | 000340D1 / 00066C71 | none |
-| Doctor Li's outfit | 3 | 2 | 100 | none | 5 | 1 | 000340DA | story |
-| Elder Lyons' robe | 3 | 2 | 100 | none | 5 | 1 | 00087274 | progression |
+| Doctor Li's outfit | 3 | 2 | 100 | none | 8 | 1 | 000340DA | story |
+| Elder Lyons' robe | 3 | 2 | 100 | none | 8 | 1 | 00087274 | progression |
 | Enclave officer uniform | 5 | 3 | 100 | +5 Energy Weapons | 8 | infinity | 000340DE | late-game |
 | Eulogy Jones' suit | 2 | 3 | 100 | +1 CHR, +2 Small Guns | 6 | 1 | 00034125 | none |
-| Grimy pre-War businesswear | 3 | 2 | 100 | +5 Speech | 8 | infinity | 000B1056 | none |
+| Grimy pre-War businesswear | 3 | 2 | 100 | +5 Speech | 6 | infinity | 000B1056 | none |
 | Handyman jumpsuit | 2 | 1 | 100 | +5 Repair | 6 | 1 | 000BF6FD | none |
 | Junior officer outfit | 2 | 2 | unknown ("?" on page) | none | 30 | 4 | 000340F9 | none |
 | Kid's cave rat outfit | 2 | 2 | 100 | none | 30 | 1 | 000340E4 | none |
-| Lab technician outfit | 3 | 2 | 100 | +5 Science | 6 | 4 | 000340D7 | none |
-| Lesko's lab coat | 4 | 1 | 200 | +10 Science, +20 Radiation Resistance | 150 | 1 | 000C24F9 | progression |
+| Lab technician outfit | 3 | 2 | 100 | +5 Science | 8 | 4 | 000340D7 | none |
+| Lesko's lab coat | 5 | 1 | 200 | +10 Science, +20 Radiation Resistance | 150 | 1 | 000C24F9 | progression |
 | Maple's garb | 15 | 2 | 150 | +1 PER, +1 AGL | 200 | 1 | 0005A6CA | progression |
 | Mayor MacCready's outfit | 2 | 2 | 100 | none | 30 | not given | 000340E7 | none |
 | Merc adventurer outfit | 12 | 8 | 100 | +2 Melee Weapons, +2 Small Guns | 50 | infinity | 00034124 / 000CB608 | none |
@@ -281,7 +323,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 | Pre-War kid's outfit | 1 | 2 | 100 | none | 30 | not given | 000340C3 | none |
 | Ragamuffin outfit | 2 | 2 | 100 | none | 30 | 5 | 000340F8 | none |
 | Red Racer jumpsuit | 2 | 1 | 100 | +5 Repair | 6 | 4+ | 0003411B | none |
-| Red's jumpsuit | 1 | 3 | 100 | +5 Small Guns | 12 | 1 | 000340EA | none |
+| Red's jumpsuit | 3 | 1 | 100 | +5 Small Guns | 40 | 1 | 000340EA | none |
 | Regulator duster | 10 | 3 | 150 | +1 CHR, +5 Small Guns | 70 | infinity | 0003E54A | none |
 | RobCo jumpsuit | 2 | 1 | 100 | +5 Repair | 6 | 10+ | 0003411A | none |
 | Roving trader outfit | 2 | 2 | 100 | +5 Barter | 6 | infinity | 0002B385 | none |
@@ -295,7 +337,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 | Vance's longcoat outfit | 10 | 4 | 100 | +1 CHR, +1 PER, +10 Small Guns | 100 | 1 | 00083C5C | progression |
 | Wasteland doctor fatigues | 2 | 2 | 100 | +5 Medicine | 6 | infinity | 000340FE | none |
 | Wasteland legend outfit | 12 | 8 | 100 | +2 Melee Weapons, +2 Small Guns | 50 | infinity | 000CB609 | none |
-| Wasteland scout uniform | 2 | 2 | 100 | none | 19 | 7 | 000340FA | none |
+| Wasteland scout uniform | 2 | 2 | 100 | none | 30 | 7 | 000340FA | none |
 | Wasteland settler outfit | 2 | 2 | 100 | +1 AGL, +1 END | 6 | infinity | 0001CBDB | none |
 | Wasteland surgeon outfit | 2 | 2 | 100 | +5 Medicine | 6 | infinity | 000340FF | none |
 | Wasteland wanderer outfit | 2 | 2 | 100 | +1 AGL, +1 END | 6 | infinity | 0001BA00 | none |
@@ -345,9 +387,9 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 | Combat helmet | 5 | 3 | 50 | none | 50 | infinity | 00020426 | none |
 | Crow's Eyebot helmet | 5 | 10 | 25 | +1 PER | 20 | 1 | 000B17A0 | none |
 | Dark gray head wrap | 1 | 0 | 10 (immune) | none | 0 | infinity | 00074334 | none |
-| Enclave officer hat | 1 | 1 | 25 | +5 Energy Weapons | 6 | infinity | 00078647 | late-game |
+| Enclave officer hat | 1 | 1 | 15 | +5 Energy Weapons | 6 | infinity | 00078647 | late-game |
 | Eulogy Jones' hat | 1 | 1 | 15 | +1 CHR | 6 | 1 | 00034126 | none |
-| Eyebot helmet | 2 | 3 | 25 | none | 20 | infinity | 0004E6A0 | none |
+| Eyebot helmet | 5 | 3 | 25 | none | 20 | infinity | 0004E6A0 | none |
 | Gray head wrap | 1 | 0 | 10 (immune) | none | 0 | infinity | 00074336 | none |
 | Hat of the People | 1 | 1 | 20 | +5 Small Guns | 30 | 1 | 000CB604 | dlc:the-pitt |
 | Kid's baseball cap | 1 | 1 | 150 | +5 Melee Weapons | 40 | 4 | 000340C1 | none |
@@ -428,8 +470,8 @@ _source: P4-research 2026-12-16, refs p4:2 and p3:601 · capture: web_fetch · c
 Mothership Zeta armor, clothing and headwear on that page: Samurai armor, Samurai helmet, Spacesuit, Paulson's outfit, Sheriff's hat (Paulson's), Winterized medic armor, Winterized medic helmet.
 _source: P4-research 2026-12-16, refs p4:2 and p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
-Also on that page: Gen. Chase's overcoat (NPC-only), General Chase's overcoat, Enclave Hellfire helmet, Chinese general hat and Police hat (add-on items; which add-on not found: the Operation: Anchorage and Mothership Zeta pages both list the overcoat, the Broken Steel and Point Lookout pages both list the Police hat, and no page placed the Hellfire helmet or the Chinese general hat).
-_source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage,dlc:mothership-zeta,dlc:broken-steel,dlc:point-lookout_ [Single source -- verify · class:community-wiki]
+Also on that page, add-on items placed by the game files: Gen. Chase's overcoat (NPC-only) is worn by General Chase in Operation: Anchorage; General Chase's overcoat lies in Mothership Zeta; the Chinese general hat belongs to Operation: Anchorage; the Enclave Hellfire helmet belongs to Broken Steel; the Police hat occurs in Broken Steel, Point Lookout and Mothership Zeta.
+_source: Data/Anchorage.esm + Data/BrokenSteel.esm + Data/PointLookout.esm + Data/Zeta.esm (installed game files), P4-research 2026-12-24, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:operation-anchorage,dlc:mothership-zeta,dlc:broken-steel,dlc:point-lookout_ [Single source -- verify · class:datamining]
 
 The page's cut-content list (29 rows, not researched, not in the game): Vault 87 and Vault 92 jumpsuits, Sim regen armor, Shellshocked combat armor, Army power armor, Enclave Shocktrooper armor, Hand-me-down raider armor, Highway scar armor, Sharp-dressed raider's armor, Apocalypse gladiator armor, Commando armor, Composite recon armor, Defender armor, Outcast recon armor, Road rascal leather armor, "Robo-Thor" armor, All-purpose science suit, Sleepwear, Explorer's gear, Wastelander's gear, "Robo-Thor" helmet, Enclave shocktrooper helmet, Apocalypse gladiator helmet, The Devil's Pigtails, Makeshift gas mask, Composite recon helmet, Shellshocked combat helmet, Lab goggles, The Peepers.
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

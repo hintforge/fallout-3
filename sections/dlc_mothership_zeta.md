@@ -1,7 +1,7 @@
 # Sections -- Mothership Zeta (add-on): names, quests in order, enemies, ending
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** 2026-12-16 (one research pass; partial: the add-on page, Not of This World and This Galaxy Ain't Big Enough... were read; Among the Stars, the weapon pages and the captive-log list were not; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:mothership-zeta`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_mothership_zeta.md`; edges and locks: `nav/architecture.md`; the perk: `items/abilities.md`; Quantum bottles and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; achievements: `achievements.md`.
@@ -15,7 +15,7 @@ _source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence
 _source: P3-research 2026-12-16, refs p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: lore · spoiler: dlc:mothership-zeta · entity: somah · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/somah.md for full summary
 
-General Chase's overcoat and the winterized medic armor/helmet are Anchorage-origin clothing that Mothership Zeta also supplies. The Dismemberer from Point Lookout makes alien bodies bleed red.
+General Chase's overcoat is Anchorage clothing that Mothership Zeta also supplies; the winterized medic armor and helmet exist only in Mothership Zeta. The Dismemberer from Point Lookout makes alien bodies bleed red.
 _source: P3-research 2026-12-16, refs p3:1,605,801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
 Tranquility Lane's aliens and "Alien blaster" (base-game crashed-ship weapon) are not the Zeta alien atomizer or disintegrator.
@@ -35,8 +35,9 @@ _source: P3-research 2026-12-16, refs p3:802 · capture: web_fetch · confidence
 
 ## Quest 2: Among the Stars
 
-Among the Stars (xx000803; 300 XP; achievement, 20 points; given by Sally): per the add-on summary, the spacesuit from an astronaut in cryo, three generator targets and the spacewalk to the teleporter; the quest page was not read.
-_source: P3-research 2026-12-16, refs p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta · achievement: among-the-stars · achievement-hidden: unknown · trigger_type: progression · entity: sally · entity-status: friendly_ [Single source -- verify · class:community-wiki]
+Among the Stars (xx000803; 300 XP; achievement, 20 points; given by Sally in the Engineering core). Destroy a generator in each of three areas: raise its core from the floor with the control, then switch off the three cooling devices around it; it blows up about 30 seconds later. One freed captive can help in each: Elliott Tercorien in the Cryo lab, Somah in the Robot assembly, Paulson in the Hangar. The Robot assembly's exit is opened by overloading an access panel where the line enters the wall; a strong alien there drops the drone control device. The Hangar generator is on the top balcony and opening its last door raises an alarm. The Cargo hold, Engine room and Maintenance level (with Waste disposal behind it) are optional and close for good at the space walk.
+Then put on the spacesuit in the decompression chamber, press the switch, and on the hull switch on three panels: just right of the airlock, almost opposite it across the ship, and next to the central teleporter. No Pip-Boy, weapons or resting outside. Step into the teleporter to finish.
+_source: https://fallout.fandom.com/wiki/Among_the_Stars 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta · achievement: among-the-stars · achievement-hidden: unknown · trigger_type: progression · entity: sally · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/sally.md for full summary
 
 ## Quest 3: This Galaxy Ain't Big Enough... (completes the add-on)
@@ -74,4 +75,4 @@ _source: P3-research 2026-12-16, refs p3:801 · capture: web_fetch · confidence
 
 ## Source and run notes
 
-Not read: Fandom Among the Stars, the alien captive recorded-log pages, the Samurai's sword, Paulson's revolver, Destabilizer, Drone cannon Ex-B, MPLX Novasurge and Electro-Suppressor pages, Zeta; Gamer Guides and Super Cheats Zeta pages; any non-English page and any video; see `limitations.md`.
+Not read: the Drone cannon Ex-B, Electro-Suppressor and Zeta pages on Fandom (their places above come from the game files); Gamer Guides and Super Cheats Zeta pages; any non-English page and any video; see `limitations.md`.

@@ -1,7 +1,7 @@
 # Fallout 3 -- Mechanics Reference
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-12-09 (single-wiki heavy; DLC mechanics are in the P3 files `sections/dlc_*.md` and `items/abilities.md`; item tables live in `items/`); P4 2026-12-16 (V.A.T.S., repair and difficulty gap-fill, economy additions)
 
 Core rules, system by system. Source numbers resolve in `sources/p1_references.md`. Enemy (non-boss) notes are in the last section. Perks, skills and the full tables are in `items/abilities.md`; bobblehead, skill-book and level-cap data in `items/upgrades.md`.
@@ -114,8 +114,8 @@ _source: P1-research 2026-12-09, refs 220,223 · capture: web_fetch · confidenc
 
 _source: P1-research 2026-12-09, refs 223 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-Radiation resistance = (EN - 1) x 2 percent; the Rad Resistance perk adds 25 percent; Lead Belly halves rads from food and water. RadAway removes a Medicine-scaled amount (page maximum -150 rads; a search snippet gave -60 at skill 10 up to -110 at 60, so the cap is disputed); Rad-X grants resistance scaled by Medicine, does not stack and applies to all sources; neither is addictive in Fallout 3.
-_source: P1-research 2026-12-09, refs 200,207,210,220,223 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+Radiation resistance = (EN - 1) x 2 percent; the Rad Resistance perk adds 25 percent; Lead Belly halves rads from food and water. RadAway removes 50 rads and Rad-X gives 25% resistance before Medicine; Medicine scales both up to three times, so 150 rads and 75% at Medicine 100. Neither is addictive in Fallout 3; Rad-X does not stack and applies to all sources.
+_source: Data/Fallout3.esm (installed game files), P1-research 2026-12-24, refs 200,207,210,220,223 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ## Chems and addiction
 
@@ -187,7 +187,7 @@ _source: P1-research 2026-12-09, refs 200,207,219 · capture: web_fetch · confi
 Barter formula (second-hand: the wiki cites the GECK wiki, which was blocked): sale value = item value x (0.45 + Barter/100 x 0.45) x modifier; buy value = item value x (1.55 - Barter/100 x 0.45) x modifier, rounded to the nearest integer; NPC Barter does not offset yours. Examples: Barter 0 sells at 45% and buys at 155%; 20: 54/146; 40: 63/137; 80: 81/119; 100: 90/110. Named discounts: Master Trader -25%; Craterside Supply -30% (after Dream Crusher); Moriarty's Saloon -10% (Gob treated well); Rivet City merchants -10% (history research); Lock and Load -20% (Economics of Violence); Federalist Lounge 10% or 50% by hacking a terminal. Barter checks: 50 for Charon's contract (2,000 to 1,000 caps) and Clover (1,000 to 500); 70 for Sergeant RL-3 (500 instead of 1,000).
 _source: P1-research 2026-12-09, refs 225 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-Not obtained: wiki-versus-datamined comparison (GECK pages blocked) and the doctor fee formula. [category coverage incomplete] Merchant stock, restock times, caravans, doctors' fees and the discount list are in `items/merchants.md`.
+Not obtained: wiki-versus-datamined comparison (GECK pages blocked). [category coverage incomplete] Merchant stock, restock times, caravans, doctors' fees and the discount list are in `items/merchants.md`.
 
 ## Difficulty slider
 

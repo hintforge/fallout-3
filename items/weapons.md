@@ -1,7 +1,7 @@
 # Fallout 3 -- Weapons (unique and named)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; 39 base-game unique and named weapons at container level, with printed coordinates; rewrites the P1 list, which counted 43 because it mixed DLC rows); P4 2026-12-16 (general weapon stat tables by class, unique-weapon stats, add-on names; source numbers resolve in `sources/p4_references.md`)
 
 Unique weapons ('weapons of which only one exists in the game world'): found in specific places, carried by named characters, or given as quest rewards. The base-game count is 39 (Fallout wiki list minus the 28 add-on rows), not the 43 an earlier tally gave; the four extra rows were add-on weapons (Fertilizer shovel, The Dismemberer, Toy knife, Electro-Suppressor) and are in `items/dlc_unique_gear.md`. The general weapon list by skill class (stats, damage, ammunition) was researched at P4 and sits below the unique-weapon location tables; the P4 stats for the 39 are in the table "Unique weapons: stats", keyed by the same names. [category totals incomplete]
@@ -59,10 +59,10 @@ _source: P2-research 2026-12-09, refs p2:87,94,95 · capture: web_fetch · confi
 
 | # | Weapon (variant of) | Zone id, area, named building or interior | Holder or container | Access conditions | Missable? latest safe point | Lat/Lon [94] | tier |
 |---|---|---|---|---|---|---|---|
-| 13 | Stabhappy (combat knife) | Wiki: "the raid shack", a short distance east of Bethesda ruins (z06); FAQ: any raider mini-encounter | Raider (wiki: fixed raider; FAQ: "might be dropped") | none stated | Unclear | N/A (FAQ zone 0.21 random) | none |
+| 13 | Stabhappy (combat knife) | The Raid Shack, a short distance east of Bethesda ruins (z06) | One fixed raider there | none stated | Unclear | N/A (FAQ zone 0.21 random) | none |
 | 15 | The Tenderizer (sledgehammer) | 9.06 Anchorage Memorial, Memorial Service Entrance on the east side; utility room with a broken door, second door past the junction | Utility room | Wiki: repair the door with the door component at Repair 35 or more, or Repair 95 without it. FAQ: "Repair or use Anchorage Stash Key" | No | 10/-07 | none |
 | 18 | Colonel Autumn's 10mm pistol (10mm pistol) | Wiki: carried by Autumn during The Waters of Life; FAQ: 9.14 Jefferson Memorial Rotunda during the final attack | Autumn | Autumn lootable only in the base-game finale | Final-quest item; base game ends after Take it Back! | 13/-17 | story |
-| 20 | Ol' Painless (hunting rifle) | 3.03 Republic of Dave, Dave's office in the capitol building | Wiki: safe next to Dave's chair, needs Dave's special key (pickpocket Dave, quest Election Day, or dialogue in You Gotta Shoot 'Em in the Head); FAQ: "carried by Dave" | Dave's special key | Not stated | 19/27 | none |
+| 20 | Ol' Painless (hunting rifle) | 3.03 Republic of Dave, Dave's office in the capitol building | Safe next to Dave's chair, needs Dave's special key (pickpocket Dave, quest Election Day, or dialogue in You Gotta Shoot 'Em in the Head) | Dave's special key | Not stated | 19/27 | none |
 
 _source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: low · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Contradicted across sources -- see notes]
 
@@ -93,11 +93,11 @@ Mixed row: Colonel Autumn's laser pistol is listed twice by the wiki (base game,
 _source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · entity: colonel-autumn · entity-status: hostile_ [Single source -- verify · class:community-wiki]
 > see npcs/colonel-autumn.md for full summary
 
-Stabhappy (row 13): the wiki gives a fixed raider in "the raid shack" east of Bethesda ruins; the 2008 FAQ says any raider encounter "might" drop it (zone 0.21, no coordinates). A search-result snippet of a third page (TheGamer) mentions a key to a desk in an office for Stabhappy; that page was not opened: found, not read.
-_source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
+Stabhappy (row 13): carried by one named raider at the Raid Shack, a short distance east of the Bethesda ruins; it is not a random drop.
+_source: Data/Fallout3.esm (installed game files), P2-research 2026-12-24, refs p2:87,94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:datamining]
 
-Ol' Painless (row 20): wiki says in a safe (key required); FAQ says "carried by Dave". Not resolved; the wiki version includes a lock and key chain that the FAQ omits. Pickpocketing Dave for the special key is the wiki's first route.
-_source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Confirmed: 2 sources, 1 language]
+Ol' Painless (row 20): in Dave's safe in the capitol building of the Republic of Dave, which needs Dave's special key; Dave does not carry it. Pickpocketing him for the key is the wiki's first route.
+_source: Data/Fallout3.esm (installed game files), P2-research 2026-12-24, refs p2:87,94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:datamining]
 
 Colonel Autumn's 10mm pistol (row 18): wiki ties it to The Waters of Life; FAQ puts it in the Jefferson Memorial Rotunda in the Take it Back! finale. Not resolved.
 _source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: late-game · entity: colonel-autumn · entity-status: hostile_ [Confirmed: 2 sources, 1 language]
@@ -116,7 +116,7 @@ Gaps: no per-weapon page from a second non-English publication; no video walkthr
 
 ## General weapon list by skill class
 
-Source: the wiki weapon list (entry 1 in `sources/p4_references.md`; the page says "all information and values are derived directly from the G.E.C.K.") with SuperCheats' weapon page (entry 17) as the second publication, spot-checked on 60+ rows. Columns on the wiki page: Damage, DPS, attacks per second, crit chance multiplier, crit damage, AP cost, damage per AP, spread, ammo, magazine, durability (shots until broken), weight, value (caps), value per weight, Form ID. Rows are split by how the two publications compare: "confirmed" tables are rows where every checked field agrees; "sources disagree" tables name the field that differs (all of them are repeated in "Where the wiki and SuperCheats disagree" below). Ammunition names are the ammunition page's: see `items/ammo.md`.
+Source: the wiki weapon list (entry 1 in `sources/p4_references.md`; the page says "all information and values are derived directly from the G.E.C.K.") with SuperCheats' weapon page (entry 17) as the second publication, spot-checked on 60+ rows. Columns on the wiki page: Damage, DPS, attacks per second, crit chance multiplier, crit damage, AP cost, damage per AP, spread, ammo, magazine, durability (shots until broken), weight, value (caps), value per weight, Form ID. Rows are split by how the two publications compare: "confirmed" tables are rows where every checked field agrees; "sources disagree" tables name the field that differs (all of them are repeated in "Where the wiki and SuperCheats differ, settled in the game files" below). Ammunition names are the ammunition page's: see `items/ammo.md`.
 
 Damage is the page's base value from the game data, before skill and condition scaling (the V.A.T.S. indicator also shows damage "if the combat skill were at 100"); `(N x 9)`-style entries on shotguns are damage per pellet times pellet count.
 _source: P4-research 2026-12-16, refs p4:1,13 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
@@ -130,8 +130,62 @@ _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidenc
 Merchant inventories scale with the player's level, "although certain advanced items such as power armor and plasma weapons will not normally be available". The level at which any single weapon can first appear is unknown (no page states one).
 _source: P4-research 2026-12-16, refs p4:7 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-Unknown for every row in every weapon table below: the repair-compatibility list (the only note is that "common variants of weapons can be repaired with unique weapons"), the first-sold merchant, other found or drop places, the leveled-list entry level and the item-health value. The one placement fact for ordinary weapons: Lucky Harith's caravan sells weapons and ammunition (`items/merchants.md`). The second publication lists the same row counts as below for the non-unique weapons (13, 5, 5, 14, 3, 6 and 7 by class), so those are the expected counts.
-_source: P4-research 2026-12-16, refs p4:1,7,8,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
+### What repairs what, and from which level shops carry it
+
+A unique weapon is repaired with the ordinary weapon it is a version of. It works the other way round too, so check the list before you confirm: most uniques can be used up as spare parts for a common gun.
+
+| Weapon | Spare parts | tier |
+|---|---|---|
+| .32 pistol | .32 pistol | none |
+| 10mm pistol, silenced 10mm pistol | either of the two | none |
+| Chinese pistol | Chinese pistol | none |
+| Scoped .44 Magnum | Scoped .44 Magnum | none |
+| Hunting rifle, Lincoln's repeater | Hunting rifle | none |
+| Assault rifle | Assault rifle (not the Chinese one) | none |
+| Chinese assault rifle | Chinese assault rifle | none |
+| Sniper rifle | Sniper rifle | none |
+| Combat shotgun | Combat shotgun | none |
+| Sawed-off shotgun | Sawed-off shotgun | none |
+| 10mm submachine gun | 10mm submachine gun | none |
+| BB gun | BB gun | none |
+| Laser pistol | Laser pistol | none |
+| Laser rifle | Laser rifle | none |
+| Plasma pistol | Plasma pistol | none |
+| Plasma rifle | Plasma rifle | none |
+| Gatling laser | Gatling laser | none |
+| Alien blaster | Alien blaster, Firelance | none |
+| Minigun | Minigun | none |
+| Missile launcher | Missile launcher | none |
+| Flamer | Flamer | none |
+| Fat Man | Fat Man | none |
+| Baseball bat, knife, combat knife, lead pipe, nail board, police baton, pool cue, ripper, rolling pin, sledgehammer, super sledge, switchblade, tire iron, Chinese officer's sword | a second one of the same kind | none |
+| Brass knuckles, spiked knuckles | either of the two | none |
+| Power fist | Power fist | none |
+| Dart gun, Railway rifle, Rock-It Launcher, Shishkebab | only another one you built or found | none |
+| Deathclaw gauntlet | nothing: only a merchant can repair it | none |
+
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
+
+Every general weapon seller draws on the same list, so where you shop changes little; your level decides. A weapon can turn up from the level shown, not on every visit.
+
+| From level | Weapons | tier |
+|---|---|---|
+| 1 | .32 pistol, 10mm pistol, Chinese pistol, BB gun, hunting rifle, sawed-off shotgun, laser pistol, missile launcher, frag grenade, frag mine, baseball bat, brass and spiked knuckles, knife, lead pipe, pool cue, sledgehammer, switchblade, tire iron | none |
+| 3 | police baton | none |
+| 4 | assault rifle, combat knife | none |
+| 5 | silenced 10mm pistol, flamer, pulse grenade, pulse mine | none |
+| 6 | 10mm submachine gun, combat shotgun, laser rifle, ripper | none |
+| 7 | Scoped .44 Magnum, minigun | none |
+| 8 | Chinese assault rifle, power fist | none |
+| 9 | sniper rifle | none |
+
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
+
+Sellers on that list: Moira Brown, Flak and Shrapnel, Seagrave Holmes, Gustavo, Lydia Montenegro, Michael Masters, Karl, Knick Knack, Tulip, Sydney, Pronto, Smiling Jack, Knight Captain Durga, and the caravans of Lucky Harith and Crazy Wolfgang.
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
+
+No shop stocks plasma weapons, the Gatling laser, the Fat Man, the super sledge, the Chinese officer's sword, the nail board or the rolling pin. Those have to be found.
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### Small Guns (13 listed, 13 expected; the schematic-built Dart gun and Railway rifle are in the schematic table)
 
@@ -154,16 +208,16 @@ Format: Name (type) | Dmg | DPS | Att/s | Crit x | Crit dmg | AP | Spread | Ammo
 
 _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-The 10mm SMG's crit multiplier reads x0.1 on the wiki and "1" on SuperCheats (whose "CRIT" header may be a different quantity); every other checked field agrees.
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+The 10mm SMG's crit multiplier is stored as 1 and reads x0.1 on the wiki, which divides it by the ten shots per second; the assault rifles' x0.125 is the same calculation. Every other checked field agrees.
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
-Small Guns, sources disagree (1 row): the Sawed-off shotgun is 6 weight and 190 value on the wiki, 4 and 150 on SuperCheats.
+Small Guns, one row the two lists print differently: the Sawed-off shotgun weighs 4 and is worth 150 in the game files (the wiki prints 6 and 190).
 
 | Name (type) | Dmg | DPS | Att/s | Crit x | Crit dmg | AP | Spread | Ammo / mag | Dur | Wt | Value | Form ID |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sawed-off shotgun (shotgun) | 50 (5.6 x 9) | 112.5 | 2.25 | x0 | 0 | 37 | 7 | 12 gauge / 2 | 167 | 6 | 190 | 0000434C |
+| Sawed-off shotgun (shotgun) | 50 (5.6 x 9) | 112.5 | 2.25 | x0 | 0 | 37 | 7 | 12 gauge / 2 | 167 | 4 | 150 | 0000434C |
 
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 Perk notes (page footers): pistols, submachine guns and sawed-off shotguns are affected by Gunslinger; rifles and the other shotguns by Commando.
 _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
@@ -183,7 +237,7 @@ _source: P4-research 2026-12-16, refs p4:1 and p3:405 · capture: web_fetch · c
 
 _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Big Guns, sources disagree (3 rows, the crit fields): the wiki gives Flamer x0.5 / 1, Gatling laser x0.05 / 6, Minigun x0 / 0 (crit multiplier / crit damage); SuperCheats gives Flamer 4 / 1, Gatling laser 1 / 6, Minigun 1 / 5.
+Big Guns, the crit fields: the wiki divides the critical multiplier of an automatic weapon by its shots per second, SuperCheats prints the stored one. Stored multiplier: Flamer 4, Gatling laser 1, Minigun 0. The tables here keep the wiki's per-shot figures.
 
 | Name (type) | Dmg | DPS | Att/s | Crit x | Crit dmg | AP | Spread | Ammo / mag | Dur | Wt | Value | Form ID |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -191,7 +245,7 @@ Big Guns, sources disagree (3 rows, the crit fields): the wiki gives Flamer x0.5
 | Gatling laser (direct) | 8 | 160 | 20 | x0.05 | 6 | 30 | 0.5 | ECP / 240 | 3125 | 18 | 2000 | 0000432E |
 | Minigun (direct) | 5 | 100 | 20 | x0 | 0 | 30 | 2.0 | 5mm round / 240 | 3333 | 18 | 1000 | 0000433F |
 
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### Energy Weapons (5 listed, 5 expected)
 
@@ -205,21 +259,21 @@ _source: P4-research 2026-12-16, refs p4:1 and p3:405 · capture: web_fetch · c
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Plasma pistol (pistol) | 25 | 75 | 3 | x2 | 25 | 21 | 0.5 | SEC / 16 | 400 | 3 | 360 | 00004343 |
 | Laser rifle (rifle) | 23 | 47 | 2.05 | x1.5 | 22 | 17 | 0 | MFC / 24 | 1087 | 8 | 1000 | 00004336 |
-| Plasma rifle (rifle) | 45 | 180 | 4.0 | x2 | 44 | 25 | 0.2 | MFC / 12 | 500 | 8 | 1799 | 00004344 |
+| Plasma rifle (rifle) | 45 | 180 | 4.0 | x2 | 44 | 25 | 0.2 | MFC / 12 | 500 | 8 | 1800 | 00004344 |
 
 _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-The Plasma rifle's value is 1799 on the wiki and 1800 on SuperCheats (rounding, not a real conflict).
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
+The Plasma rifle's value is 1800 in the game files (1799 on the wiki).
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
-Energy Weapons, sources disagree (2 rows): the Alien blaster's crit multiplier and damage are x100 / 100 on the wiki and 1 / 40 on SuperCheats; the Laser pistol weighs 3 on the wiki and 2 on SuperCheats.
+Energy Weapons, two rows the lists print differently: the Alien blaster's crit multiplier and damage are x100 / 100, and the Laser pistol weighs 3. The wiki's values are the game's.
 
 | Name (type) | Dmg | DPS | Att/s | Crit x | Crit dmg | AP | Spread | Ammo / mag | Dur | Wt | Value | Form ID |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Alien blaster (pistol) | 100 | 300 | 3 | x100 | 100 | 20 | 0 | Alien power cell / 10 | 125 | 2 | 500 | 00004322 |
 | Laser pistol (pistol) | 12 | 72 | 6 | x1.5 | 12 | 17 | 0 | SEC / 30 | 729 | 3 | 320 | 00004335 |
 
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### Melee Weapons (14 expected plus 1 simulation-only row, 15 listed)
 
@@ -237,20 +291,20 @@ _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: 
 | Lead pipe (blunt) | 9 | 20.8 | 2.3 | x1 | 18 | 24 | 667 | 3 | 75 | 00004337 |
 | Nail board (blunt) | 8 | 11.4 | 1.43 | x0 | 0 | 27 | 150 | 4 | 30 | 000A01DD |
 | Pool cue (blunt) | 3 | 4.3 | 1.43 | x0 | 0 | 27 | 333 | 1 | 15 | 00004346 |
-| Rolling pin (blunt) | 3 | 5.2 | 1.7 | x0 | 0 | 24 | 667 | 1 | 10 | 000B2943 |
+| Rolling pin (blunt) | 3 | 5.2 | 1.7 | x0 | 8 | 24 | 667 | 1 | 10 | 000B2943 |
 | Sledgehammer (blunt) | 20 | 28.6 | 1.43 | x1 | 10 | 38 | 500 | 12 | 130 | 00004351 |
 | Super sledge (blunt) | 25 | 35.7 | 1.43 | x1 | 25 | 38 | 600 | 20 | 180 | 00004352 |
 | Tire iron (blunt) | 6 | 13.8 | 2.31 | x1 | 6 | 27 | 667 | 3 | 40 | 00004328 |
 
 _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Melee, sources disagree (1 row): the Police baton's value is 25 in the wiki row, but its own value-per-weight cell reads 35, which implies 70 at weight 2; SuperCheats gives 70. Both values are kept.
+Melee, one row the lists print differently: the Police baton is worth 70 in the game files (the wiki prints 25).
 
 | Name (class) | Dmg | DPS | Att/s | Crit x | Crit dmg | AP | Dur | Wt | Value | Form ID |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Police baton (blunt) | 4 | 9.2 | 2.3 | x1 | 4 | 25 | 1250 | 2 | 25 (70 on SuperCheats) | 00004345 |
+| Police baton (blunt) | 4 | 9.2 | 2.3 | x1 | 4 | 25 | 1250 | 2 | 70 | 00004345 |
 
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 Rolling pin (simulation), a simulation-only row (blunt): Dmg 20, DPS 46, 2.3 att/s, crit x0, crit dmg 0, AP 24, durability 100, weight 2, value 10, Form ID 00029769. The source never names the simulation; the row carries the story tier because it belongs with the Tranquility Lane items.
 _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
@@ -270,13 +324,13 @@ _source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidenc
 Bare fist (no item): Dmg 1, crit x1, crit dmg 3, AP 22, durability infinite, weight 0, value 0; DPS and attacks per second unknown; no Form ID given.
 _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-Unarmed, sources disagree (1 row): Spiked knuckles' crit damage is 9 on the wiki and 20 on SuperCheats.
+Unarmed, one row the lists print differently: Spiked knuckles' crit damage is 9 (SuperCheats prints 20).
 
 | Name | Dmg | DPS | Att/s | Crit x | Crit dmg | AP | Dur | Wt | Value | Form ID |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Spiked knuckles | 9 | 14.21 | 1.58 | 1 | 9 | 19 | 667 | 1 | 25 | 00004354 |
 
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### Explosives (6 listed, 6 expected)
 
@@ -310,15 +364,15 @@ _source: P4-research 2026-12-16, refs p4:1,11 · capture: web_fetch · confidenc
 
 _source: P4-research 2026-12-16, refs p4:1,11,17 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Schematic-built, sources disagree (1 row): the Rock-It Launcher's magazine is "N/A" on the wiki (it fires junk items) and 12 on SuperCheats.
+Schematic-built, one row the lists print differently: the Rock-It Launcher holds 12 pieces of junk per load ("N/A" on the wiki).
 
 | Weapon (skill) | Dmg | DPS | Att/s | Crit x | Crit dmg | AP | Ammo / mag | Dur | Wt | Value | Weapon ID / schematic ID | Components |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Rock-It Launcher (Big Guns) | 50 | 167 | 3.3 | x1 | 25 | 32 | Junk / N/A (SuperCheats: 12) | 100 | 8 | 200 | 0000434B / 000BAFFF | Conductor, Firehose nozzle, Leaf blower, Vacuum cleaner |
+| Rock-It Launcher (Big Guns) | 50 | 167 | 3.3 | x1 | 25 | 32 | Junk / 12 | 100 | 8 | 200 | 0000434B / 000BAFFF | Conductor, Firehose nozzle, Leaf blower, Vacuum cleaner |
 
-_source: P4-research 2026-12-16, refs p4:1,11,17 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,11,17 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
-Built condition by schematic count and Repair skill: one copy gives 75% of the player's Repair skill, two copies 100% of Repair, three copies 125% of Repair, but "a weapon cannot be built with a higher starting condition than 100%". The bottlecap mine and the Nuka-grenade are always built at maximum condition; extra copies of those two schematics give one more item per set of components. More than three copies add nothing. The 2008 FAQ's 50% for one copy (kept in `items/materials.md`) could not be re-read, so the 75% versus 50% conflict is not settled: the wiki crafting page says 75%.
+Built condition by schematic count and Repair skill: one copy gives 75% of the player's Repair skill, two copies 100% of Repair, three copies 125% of Repair, but "a weapon cannot be built with a higher starting condition than 100%". The bottlecap mine and the Nuka-grenade are always built at maximum condition; extra copies of those two schematics give one more item per set of components. More than three copies add nothing. The game files hold these three steps, so a 2008 FAQ's 50% for one copy is wrong.
 _source: P4-research 2026-12-16, refs p4:11 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
 With the Broken Steel add-on the Warmonger perk unlocks all three schematics of every custom weapon (the wiki crafting page's wording; `items/materials.md` and `items/abilities.md` record two publications that say the weapons need no schematics at all and one that says the schematics are added to the inventory, so the effect is worded differently in the sources and stays open).
@@ -361,7 +415,7 @@ Unique weapons, confirmed rows (32 rows; every checked field agrees with SuperCh
 | Xuanlong assault rifle (small guns) | Chinese assault rifle | 12 | 96 | 0.125 | 12 | 23 | 5.56mm round / 36 | 7 | 400 | 1111 | mag 36 vs 24 | progression |
 | Burnmaster (big guns) | Flamer | 24 + 2 per 5 s | 194 | 0.5 | 1 + 2 per 5 s | 50 | Flamer fuel / 60 | 15 | 500 | 139 | +8 dmg | none |
 | Vengeance (big guns) | Gatling laser | 11 | 220 | 0.05 | 12 | 30 | ECP / 240 | 18 | 2400 | 3030 | +3 dmg | progression |
-| Experimental MIRV (big guns) | Fat Man | 80 (10 x 8) + 12800 | 3545 | crit 0 | n/a | 65 | Mini nuke / 8 | 30 | 2498 | 63 | fires 8 mini nukes; spread 13 vs 2 | progression |
+| Experimental MIRV (big guns) | Fat Man | 80 (10 x 8) + 12800 | 3545 | crit 0 | n/a | 65 | Mini nuke / 8 | 30 | 2500 | 63 | fires 8 mini nukes; spread 13 vs 2 | progression |
 | Miss Launcher (big guns) | Missile launcher | 20 + 200 | 47 | crit 0 | n/a | 55 | Missile / 1 | 15 | 400 | 83 | +50 splash dmg, wt 15 vs 20 | none |
 | A3-21's plasma rifle (energy) | Plasma rifle | 50 | 200 | 2.5 | 50 | 25 | MFC / 12 | 8 | 2200 | 600 | +5 dmg | progression |
 | Mesmetron (energy) | none (unique base) | 1 | 1 | 1 | 0 | 65 | Mesmetron power cell / 5 | 2 | 500 | 2500 | AP 65 | progression |
@@ -375,9 +429,9 @@ Unique weapons, sources disagree (6 rows): Butch's Toothpick weighs 5 on the wik
 
 | Name (class) | Variant of | Dmg | DPS | Crit x | Crit dmg | AP | Ammo / mag | Wt | Value | Dur | Difference from base | tier |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Butch's Toothpick (melee) | Switchblade | 10 | 30 | 2.5 | 13 | 18 | none | 5 (1 on SuperCheats) | 50 | 300 | +5 dmg | progression |
-| Repellent stick (melee) | none (unique base) | 5 (1 on SuperCheats) | 11.5 | 0 | 0 | 40 | none | 3 | 120 | 2000 | page damage 5 | none |
-| Vampire's Edge (melee) | Chinese officer's sword | 15 | 34.6 | 3 | 20 | 28 | none | 1 | 100 (400 on SuperCheats) | 1000 | +5 dmg, crit x3, wt 1 vs 3 | progression |
+| Butch's Toothpick (melee) | Switchblade | 10 | 30 | 2.5 | 13 | 18 | none | 1 | 50 | 300 | +5 dmg | progression |
+| Repellent stick (melee) | none (unique base) | 1 | 11.5 | 0 | 0 | 40 | none | 3 | 120 | 2000 | the wiki prints damage 5 | none |
+| Vampire's Edge (melee) | Chinese officer's sword | 15 | 34.6 | 3 | 20 | 28 | none | 1 | 100 | 1000 | +5 dmg, crit x3, wt 1 vs 3 | progression |
 | Colonel Autumn's laser pistol, base-game row (energy) | Laser pistol | 10 | 120 | 0.08 | 22 | 17 | SEC / 30 | 2 | 420 | 1250 | 12 att/s, low per-hit | story |
 | Firelance (energy) | Alien blaster | 80 (+2 per 5 s) | 242 | 100 | 80 | 20 | Alien power cell / 10 | 2 | 750 | 63 | burn, -20 dmg | none |
 | Eugene (big guns) | Minigun | 7 | 140 | 0 (1 on SuperCheats) | 0 (7 on SuperCheats) | 30 | 5mm round / 240 | 18 | 1500 | 3571 | +2 dmg | progression |
@@ -390,13 +444,13 @@ _source: P4-research 2026-12-16, refs p4:1,6 · capture: web_fetch · confidence
 Colonel Autumn's laser pistol, Broken Steel row (same Form ID 000ABBE4; a DLC-aware row on the same page): variant of Laser pistol, Dmg 18, DPS 108, crit x1.5, crit dmg 18, AP 17, ammo SEC / 30, weight 3, value 420, durability 694. One publication.
 _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-Repair compatibility for uniques: the Repair page notes that common variants can be repaired with unique weapons, with the potential loss of those rare items.
+Repair compatibility for uniques: common variants can be repaired with unique weapons, which uses the unique up. The full list of partners is under "What repairs what" above.
 _source: P4-research 2026-12-16, refs p4:8 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-### Where the wiki and SuperCheats disagree
+### Where the wiki and SuperCheats differ, settled in the game files
 
-Every checked field that differs, from the weapon tables above: Sawed-off shotgun weight / value 6 / 190 versus 4 / 150; Laser pistol weight 3 versus 2; Police baton value 25 (its value per weight implies 70) versus 70; Vampire's Edge value 100 versus 400; Butch's Toothpick weight 5 versus 1; Repellent stick damage 5 versus 1; Alien blaster crit multiplier / crit damage x100 / 100 versus 1 / 40; Firelance x100 / 80 versus 3 / 40; a unique laser pistol's (base row) damage / crit 10 / x0.08 versus 12 / 1; Spiked knuckles crit damage 9 versus 20; Flamer x0.5 / 1 versus 4 / 1, Gatling laser x0.05 / 6 versus 1 / 6, Minigun x0 / 0 versus 1 / 5, Eugene x0 / 0 versus 1 / 7 (crit multiplier / crit damage); Rock-It Launcher magazine N/A versus 12; Plasma rifle value 1799 versus 1800 and MIRV 2498 versus 2500 (rounding, not real conflicts). SuperCheats' crit column may be a different quantity and its guide is user-submitted with no stated source. The wiki's weight and value figures are the form-level data the page says it takes from the G.E.C.K., so the wiki is the likelier one where they differ on weight or value; the G.E.C.K. wiki was blocked, so this is not checked.
-_source: P4-research 2026-12-16, refs p4:1,17 · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Contradicted across sources -- see notes]
+The base-game weapon tables above were compared with the installed game's weapon records: damage, weight, value and critical fields. The wiki's figures hold apart from these, which now carry the game's value: Sawed-off shotgun weight 4 and value 150, Police baton value 70, Butch's Toothpick weight 1, Repellent stick damage 1, Rolling pin crit damage 8, Plasma rifle value 1800, Experimental MIRV value 2500, Rock-It Launcher magazine 12. For automatic weapons the wiki prints the critical multiplier per shot (the stored number divided by shots per second). Colonel Autumn's laser pistol was not settled: the game file read holds a version with damage 18 and crit damage 18, which matches neither list.
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:1,17 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:datamining]
 
 ### Add-on weapon rows seen (names only, not researched)
 
@@ -421,8 +475,8 @@ _source: P4-research 2026-12-16, refs p4:1,11 and p3:405 · capture: web_fetch �
 Broken Steel weapon on that list: Callahan's Magnum.
 _source: P4-research 2026-12-16, refs p4:1,11 and p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-Also on that list: the Electro-Suppressor and the trench knife schematic (add-on items; which add-on not found: the P3 Mothership Zeta add-on page lists the Electro-Suppressor but a P3 Broken Steel row lists it too, and no page placed the schematic).
-_source: P4-research 2026-12-16, refs p4:1,11 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel,dlc:mothership-zeta,dlc:operation-anchorage_ [Single source -- verify · class:community-wiki]
+Also on that list: the Electro-Suppressor (Mothership Zeta) and the trench knife schematic (Operation: Anchorage); the game files hold each in that add-on only.
+_source: Data/Zeta.esm + Data/Anchorage.esm (installed game files), P4-research 2026-12-24, refs p4:1,11 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel,dlc:mothership-zeta,dlc:operation-anchorage_ [Single source -- verify · class:datamining]
 
 The unique-weapon page places these in add-ons: The Pitt (Man Opener, The Mauler, Metal Blaster, Wild Bill's Sidearm, Perforator, Steel knuckles).
 _source: P4-research 2026-12-16, refs p4:6 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:the-pitt_ [Single source -- verify · class:community-wiki]
@@ -451,8 +505,8 @@ _source: P4-research 2026-12-16, refs p4:1 and p3:601 · capture: web_fetch · c
 The weapon page names the Xenotech Expert perk (Mothership Zeta) among the add-on perks that change base weapon damage.
 _source: P4-research 2026-12-16, refs p4:1 and p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
-Toy knife: the unique-weapon page places it south of Turtledove Detention Camp in the Capital Wasteland, but the weapon page gives it Form ID `xx006AB7` (an add-on marker, malformed at six digits). It is counted as an add-on row here (a Point Lookout row: the Point Lookout add-on page lists it); if it were base-game the melee unique count would be 14, not 13.
-_source: P4-research 2026-12-16, refs p4:1,6 and p3:601 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
+Toy knife: a Point Lookout weapon, directly south of Turtledove Detention Camp near a yellow road sign, on a wooden crate behind a long line of bushes, beside a hockey mask. The game files hold it in that add-on only, so it is not a base-game row.
+_source: Data/PointLookout.esm (installed game files), P4-research 2026-12-24, refs p4:1,6 and p3:601 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:datamining]
 
 The wiki's cut-content list (not researched, not in the game): .22 pistol, Black Bart's Bane, Breaker, Clover's Cleaver, Curse Breaker, Discharge hammer, Excalibat, Gauss rifle (Beta), Katana, Law Dog, Love Tap, Mirelurk bait grenade, O'Grady's Peacemaker, Pa's Fishing Aid, Signal flare, Smoke grenade, Spanner, Tesla cannon (Beta), Test gun, Wanda; the schematic-built Cryolator was cut from the game.
 _source: P4-research 2026-12-16, refs p4:1 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

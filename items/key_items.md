@@ -1,7 +1,7 @@
 # Fallout 3 -- Key items (quest items and the keys that open gates)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; named quest items and special keys with holders and locations)
 
 Lucky 8 ball, the five Keller family transcripts, Ted Strayer's, Dukov's and Dave's special keys and other gate keys, the Soil Stradivarius and the Ink container. The full lock-and-key table is in `nav/architecture.md` (Locks and Keys).
@@ -34,7 +34,7 @@ _source: P2-research 2026-12-09, refs p2:77,78 · capture: web_fetch · confiden
 
 | Item (Form ID) | Container-level location; how it is obtained | Missable / latest safe point | tier |
 |---|---|---|---|
-| Lucky 8 ball (quest item; +1 Luck while carried) | Big Town: given by the healed Timebomb in Red's Clinic after the super mutant attack on Big Town is repelled, in Big Town 5.10, -04 / 03. The Gamer Guides walkthrough says Shorty hands it over after the defence; the wiki and the FAQ say Timebomb. | Quest-bound (Big Trouble in Big Town); dropping it removes the bonus until picked up again; it counts as a permanent stat boost for perk checks | progression |
+| Lucky 8 ball (quest item; +1 Luck while carried) | Big Town: given by the healed Timebomb in Red's Clinic after the super mutant attack on Big Town is repelled, in Big Town 5.10, -04 / 03. The hand-over is in Timebomb's own dialogue in the game files; Gamer Guides names Shorty, which is wrong. | Quest-bound (Big Trouble in Big Town); dropping it removes the bonus until picked up again; it counts as a permanent stat boost for perk checks | progression |
 | Keller family transcript 5 of 5 | Super mutant camp north of the Anchorage Memorial across the river: a semi-truck and a tent; on the table beside the ham radio, with a wasteland captive; the wiki gives north-north-east on and north-north-west on | No | progression |
 | What the transcripts open | National Guard Depot (6.11) armory bunker: the "Bunker Access Terminal" asks for a four-digit code; "no hacking". The switch that opens the doors to the armory is on the top level of the depot offices. Reward inside: Experimental MIRV, five mini nukes, a Flamethrower Recipes copy, a Nuka-Cola Quantum, a Glowing One guard | Ludo.guide and Gamer Guides say all five are needed; the wiki says tape 1 carries no digit and only four are needed, or the bunker can be opened by a glitch without tapes. The order in which the four digits are typed is not given by any page read. `[key: unknown]` for the order | progression |
 
@@ -64,8 +64,8 @@ _source: P2-research 2026-12-09, refs p2:72,73,74,75 · capture: web_fetch · co
 
 _source: P2-research 2026-12-09, refs p2:72,73,74,94 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 3 · category: easter-egg · spoiler: progression · missable: yes_ [Hypothesis -- unverified]
 
-The Keller family code is four digits: transcript 2 carries digit 5, transcript 3 carries digit 7, transcript 4 carries digit 4 and transcript 5 carries digit 6 (so the digits are 4, 5, 6 and 7); no page read gives the order they are typed.
-_source: P2-research 2026-12-09, refs p2:71,72,73,74,75,94,125 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 3 · category: easter-egg · spoiler: progression_ [Contradicted across sources -- see notes]
+How the Keller code works: you type nothing. The bunker terminal offers "Enter Access Code" and opens when you own transcripts 2, 3, 4 and 5; transcript 1 is not needed. The digits heard on them are 5, 7, 4 and 6.
+_source: Data/Fallout3.esm (installed game files), P2-research 2026-12-24, refs p2:71,72,73,74,75,94,125 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 3 · category: easter-egg · spoiler: progression_ [Single source -- verify · class:datamining]
 
 Other keys on the wiki's key table that matter for locks: Front gate key (RDGateKey; Republic of Dave gate), Temple of the Union key and Storeroom key (Hannibal Hamlin and others), Agatha's ammo box key, Anchorage stash key (utility closet shelf at the Anchorage Memorial service entrance, with The Tenderizer), Gun locker key (Museum of Technology, Jiggs' Loot; found in a safe in the museum security office), Weapons cache key (Hamilton's hideaway; carried by Three Dog), Research Dept. safe key (Nuka-Cola plant; carried by Milo), Vault 106 master key (Overseer's Office; found by a terminal in the Lab at the very bottom of the Vault), key to the Tenpenny generator room (Chief Gustavo after the player learns about the basement, or Herbert Dashwood). The page lists about 190 base-game keys in four subtables; only the rows relevant to this phase were read (`[location inventory incomplete]` for the rest).
 _source: P2-research 2026-12-09, refs p2:78 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: three-dog · entity-status: friendly_ [Single source -- verify · class:community-wiki]

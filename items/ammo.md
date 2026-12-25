@@ -1,7 +1,7 @@
 # Fallout 3 -- Ammunition
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-12-09 (weightless rule); P4 2026-12-16 (the 18 base-game ammunition types and which weapons use them, one wiki page; source numbers resolve in `sources/p4_references.md`)
 
 What is known: ammunition is weightless (P1; the P4 ammunition page has no weight column and no second publication states it), and merchants have limited caps (see `mechanics.md`). Perks that add ammunition in containers: Scrounger (whether Scrounger or any other perk changes ammunition found is not stated on any page read). Weapon stats, including the ammunition and magazine of each weapon, are in `items/weapons.md`.
@@ -66,8 +66,8 @@ _source: P4-research 2026-12-16, refs p4:5 and p3:201 · capture: web_fetch · c
 Mothership Zeta: the add-on ammunition row Alien power module (`xx00160C`).
 _source: P4-research 2026-12-16, refs p4:5 and p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
 
-Also on the ammunition page: the Scoped Gauss rifle (microfusion cell), an add-on item; which add-on not found (the Operation: Anchorage page lists the Gauss rifle but not a scoped version).
-_source: P4-research 2026-12-16, refs p4:5 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
+Also on the ammunition page: a Scoped Gauss rifle (microfusion cell). The installed game holds no weapon of that name; it has only Operation: Anchorage's Gauss rifle.
+_source: Data/Anchorage.esm (installed game files), P4-research 2026-12-24, refs p4:5 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 Where ammunition is sold or found: no page gives a vendor or placement per type. The one placement fact: Lucky Harith's caravan sells weapons and ammunition (`items/merchants.md`). All other sellers and finds are unknown.
 _source: P4-research 2026-12-16, refs p4:7 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

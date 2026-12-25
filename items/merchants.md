@@ -1,10 +1,10 @@
 # Fallout 3 -- Merchants, caravans, repairers and doctors
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P4 2026-12-16 (one wiki page set plus SuperCheats' trade-caravans page; source numbers resolve in `sources/p4_references.md`)
 
-Who sells, repairs and heals, where, when, and at what price rules. Source: the wiki's "Fallout 3 merchants" page (entry 7; rendered text plus its wikitext for the stock columns), with the Repair, doctors and Barter pages (8, 9, 10) from the same wiki (one publication) and SuperCheats' trade-caravans page (19), which also lists the four caravans. Every row is one publication except the four caravan rows. Per-merchant caps on hand are unknown for every row (the page says only that investing raises a caravan's caps, and the P1 rule is that merchants have limited caps; see `mechanics.md`). The page does not claim to be complete: its text says "The content is not described in full detail on this page". It names 50 individual merchants (45 base-game, 5 add-on rows marked by add-on icons), 4 caravan merchants and 4 random-encounter groups; the source states 45 base-game named merchants listed, but a count of the rows written gives 44 (43 table rows and Moira Brown as her own line; one named merchant is missing or the count is off by one, not resolved), plus the 4 caravans and the 4 groups. Where each item sold is first found is covered in `items/weapons.md`, `items/armor.md`, `items/ammo.md` and `items/consumables.md` (mostly unknown).
+Who sells, repairs and heals, where, when, and at what price rules. Source: the wiki's "Fallout 3 merchants" page (entry 7; rendered text plus its wikitext for the stock columns), with the Repair, doctors and Barter pages (8, 9, 10) from the same wiki (one publication) and SuperCheats' trade-caravans page (19), which also lists the four caravans. Every row is one publication except the four caravan rows. Caps on hand come from the game files (below); the page itself says only that investing raises a caravan's caps. The page does not claim to be complete: its text says "The content is not described in full detail on this page". It names 50 individual merchants (45 base-game, 5 add-on rows marked by add-on icons), 4 caravan merchants and 4 random-encounter groups; the source states 45 base-game named merchants listed, but a count of the rows written gives 44 (43 table rows and Moira Brown as her own line; one named merchant is missing or the count is off by one, not resolved), plus the 4 caravans and the 4 groups. Where each item sold is first found is covered in `items/weapons.md`, `items/armor.md`, `items/ammo.md` and `items/consumables.md` (mostly unknown).
 _source: P4-research 2026-12-16, refs p4:7,19 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
 ## Rules that apply to every merchant
@@ -15,6 +15,9 @@ _source: P4-research 2026-12-16, refs p4:7,19 · capture: web_fetch · confidenc
 > **Cross-system dependency** -- see `dependencies.md` DEP-015.
 > **Cross-system dependency** -- see `dependencies.md` DEP-019.
 
+Caps on hand follow the player's level, in three sizes (the "Caps" column below). Small: 50 from level 1, 75 from 5, 100 from 10, 150 from 16. Medium: 150, 200 from 5, 250 from 10, 300 from 15. Large: 250, 350 from 5, 400 from 10, 450 from 15. A random 11 to 99 caps come on top. Two people who share a shop share one purse. "unknown" = no such list was found for that merchant.
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
+
 Restock: "Merchants will have a new inventory at 12:00 AM every Sunday and Wednesday. This does not apply to merchants who offer only services." Items sold to a merchant stay in its inventory until the restock; most specialist merchants (doctors) do not show items outside their specialty, so an item sold to one in error cannot be bought back. The stock categories on the page are Aid (which includes food, drink and chems), Ammo, Apparel, Misc (not defined on the page) and Weapons. Prices are the same in every shop, modified by Barter and the discounts below. Inventories scale with the player's level, "although certain advanced items such as power armor and plasma weapons will not normally be available". The vast majority of merchants "will stock several stimpaks". Hunters (a random encounter) sell food; Grouse sells Mesmetron power cells only.
 _source: P4-research 2026-12-16, refs p4:7,10 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
@@ -22,52 +25,52 @@ _source: P4-research 2026-12-16, refs p4:7,10 · capture: web_fetch · confidenc
 
 Columns are the page's: Place, Hours, Medical (a doctor), Rents (a room), "Repairs to" (the highest condition the merchant restores), Stock (the five categories ticked on the page's wikitext) and the page's loss or safe-point notes. "unknown" = the page says nothing. The `missable` column is yes where the page says the merchant can be lost; the tier column carries the strictest tier of anything the row names (the merchant's place, a quest or an NPC).
 
-| Name | Place | Hours | Medical | Rents | Repairs to | Stock | Lost / safe-point (page) | missable | tier |
-|---|---|---|---|---|---|---|---|---|---|
-| Ahzrukhal | The Ninth Circle | 8am-8pm | no | no | no | Aid | unknown | no | none |
-| Angela Staley | Gary's Galley | 8am-8pm | no | no | no | Aid | unknown | no | none |
-| Anthony Ling | New Urban Apparel | 8am-8pm | no | no | no | Apparel | unknown | no | none |
-| Bannon | Potomac Attire | 8am-8pm | no | no | 49% | Apparel | unknown | no | none |
-| Barrows | The Chop Shop (Underworld) | 8am-8pm | yes | no | no | Aid | unknown | no | none |
-| Belle Bonny | The Muddy Rudder | 8am-8pm | no | no | no | none ticked | unknown | no | none |
-| Bessie Lynn | New Urban Apparel | 8am-8pm | no | no | no | Apparel | unknown | no | none |
-| Mister Buckingham | Weatherly Hotel | 24h | no | yes | no | Aid | unknown | no | none |
-| Butcher | Ranger compound (starts at the Statesman Hotel) | 24h | yes (page icon) | no | no | none shown (cells inconsistent) | does not provide services unless rescued (Reilly's Rangers) | no | progression |
-| Carol | Carol's Place | 8am-8pm | no | yes | no | none ticked | unknown | no | none |
-| Doc Church | Megaton clinic | 24h | yes | no | no | Aid | unknown | no | none |
-| Cindy Cantelli | A Quick Fix | 8am-8pm | no | no | no | Aid | unknown | no | none |
-| Cutter | Cutter's clinic (Paradise Falls) | 24h | yes | no | no | Aid | entry to Paradise Falls needed | no | none |
-| Donovan | Ranger compound (starts at the Statesman Hotel) | 24h | no | no | 47% | cells inconsistent (icons "no", sort values 1) | does not provide services unless rescued | no | progression |
-| Durga (Knight Captain) | The Citadel | 24h | no | no | 50% | Ammo, Apparel, Weapons | Citadel reached after The Waters of Life | no | progression |
-| Eclair | Spelunkers | 8am-8pm | no | no | no | Aid | unknown | no | none |
-| Flak | Flak 'N Shrapnel's | 8am-8pm | no | no | 49% | Ammo, Apparel, Weapons | unknown | no | none |
-| Gary Staley | Gary's Galley | 8am-8pm | no | no | no | Aid | unknown | no | none |
-| Gob | Moriarty's Saloon | 8am-8pm | no | no | no | Aid | 10% discount if treated nicely | no | none |
-| Greta | Carol's Place | 8am-8pm | no | yes | no | Aid | unknown | no | none |
-| Grouse | Paradise Falls | 8am-8pm | no | no | no | Ammo: Mesmetron power cells only | killed in some quest outcomes (the unique-weapon page: the Mesmetron can be obtained by killing him) | yes | progression |
-| Gustavo | Tenpenny Tower | 24h | no | no | no | Ammo, Weapons | unknown | no | none |
-| Jenny Stahl | The Brass Lantern | 8am-8pm | no | no | no | Aid | unknown | no | none |
-| Joe Porter | Porter's Cafe | 24h | no | no | no | Aid | unknown | no | none |
-| Julius Banfield | Tenpenny Tower | 24h | yes | no | no | Aid | unknown | no | none |
-| Karl | Meresti Metro station | 8am-8pm | no | no | no | Ammo, Misc, Weapons | unknown | no | none |
-| Knick Knack | Souvenir shop (Little Lamplight) | 8am-8pm | no | no | no (Repair skill 15 per the Repair page, but the merchants page shows no repair) | Misc | unknown | no | none |
-| Leo Stahl | Megaton | 8am-8pm | no | no | no | Aid | unknown; what happens to Megaton's merchants if the bomb is detonated is not stated on the page read | no | none |
-| Lucy | Little Lamplight office building | 8am-8pm | yes | no | no | none ticked | Little Lamplight access needed | no | none |
-| Lydia Montenegro | Boutique Le Chic (Tenpenny Tower) | 8am-8pm | no | no | no | Aid, Misc | unknown | no | none |
-| Margaret Primrose | Cafe Beau Monde | 8am-8pm | no | no | no | Aid | unknown | no | none |
-| Michael Masters | Boutique Le Chic | 8am-8pm | no | no | no | Aid, Ammo, Apparel, Misc, Weapons | unknown | no | none |
-| Preston | Rivet City clinic | 8am-8pm | yes | no | no | Aid | unknown | no | none |
-| Pronto | Lock and Load (Paradise Falls) | 24h | no | no | 51% | Ammo, Weapons | 20% discount after Economics of Violence | no | progression |
-| Red | Red's clinic (Big Town) | 24h | yes | no | no | Misc | rescue needed (Big Trouble in Big Town) | no | progression |
-| Sawbones | The Citadel | 24h | yes | no | no | none ticked | a robot; must be repaired first | no | progression |
-| Seagrave Holmes | Rivet City Supply | 8am-8pm | no | no | no | Ammo, Apparel, Misc, Weapons | 10% discount depends on the Council Seat choice | no | progression |
-| Shakes | Federalist Lounge | 24h | no | no | no | Aid | 10% or 50% discount by hacking the terminal | no | none |
-| Shrapnel | Flak 'N Shrapnel's | 8am-8pm | no | no | 49% | Ammo, Apparel, Weapons | unknown | no | none |
-| Smiling Jack | Evergreen Mills | 24h | no | no | 49% | Ammo, Weapons | carries The Terrible Shotgun | no | progression |
-| Grandma Sparkle | Wilhelm's Wharf | 8am-8pm | no | no | no | Aid, Misc, Weapons | unknown | no | none |
-| Sydney | The Ninth Circle | 24h | no | no | no | Ammo, Weapons | carries Sydney's 10mm "Ultra" SMG; may die in Stealing Independence | yes | progression |
-| Tulip | Underworld Outfitters (Underworld) | 8am-8pm | no | no | no | Aid, Ammo, Apparel, Weapons | sells the Railway rifle schematic | no | none |
-| Vera Weatherly | Weatherly Hotel | 8am-8pm | no | yes | no | Aid | unknown | no | none |
+| Name | Place | Hours | Medical | Rents | Repairs to | Stock | Caps | Lost / safe-point (page) | missable | tier |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ahzrukhal | The Ninth Circle | 8am-8pm | no | no | no | Aid | small | unknown | no | none |
+| Angela Staley | Gary's Galley | 8am-8pm | no | no | no | Aid | small | unknown | no | none |
+| Anthony Ling | New Urban Apparel | 8am-8pm | no | no | no | Apparel | large | unknown | no | none |
+| Bannon | Potomac Attire | 8am-8pm | no | no | 49% | Apparel | medium | unknown | no | none |
+| Barrows | The Chop Shop (Underworld) | 8am-8pm | yes | no | no | Aid | small | unknown | no | none |
+| Belle Bonny | The Muddy Rudder | 8am-8pm | no | no | no | none ticked | small | unknown | no | none |
+| Bessie Lynn | New Urban Apparel | 8am-8pm | no | no | no | Apparel | large | unknown | no | none |
+| Mister Buckingham | Weatherly Hotel | 24h | no | yes | no | Aid | small | unknown | no | none |
+| Butcher | Ranger compound (starts at the Statesman Hotel) | 24h | yes (page icon) | no | no | none shown (cells inconsistent) | unknown | does not provide services unless rescued (Reilly's Rangers) | no | progression |
+| Carol | Carol's Place | 8am-8pm | no | yes | no | none ticked | unknown | unknown | no | none |
+| Doc Church | Megaton clinic | 24h | yes | no | no | Aid | small | unknown | no | none |
+| Cindy Cantelli | A Quick Fix | 8am-8pm | no | no | no | Aid | small | unknown | no | none |
+| Cutter | Cutter's clinic (Paradise Falls) | 24h | yes | no | no | Aid | small | entry to Paradise Falls needed | no | none |
+| Donovan | Ranger compound (starts at the Statesman Hotel) | 24h | no | no | 47% | cells inconsistent (icons "no", sort values 1) | unknown | does not provide services unless rescued | no | progression |
+| Durga (Knight Captain) | The Citadel | 24h | no | no | 50% | Ammo, Apparel, Weapons | large | Citadel reached after The Waters of Life | no | progression |
+| Eclair | Spelunkers | 8am-8pm | no | no | no | Aid | small | unknown | no | none |
+| Flak | Flak 'N Shrapnel's | 8am-8pm | no | no | 49% | Ammo, Apparel, Weapons | large | unknown | no | none |
+| Gary Staley | Gary's Galley | 8am-8pm | no | no | no | Aid | small | unknown | no | none |
+| Gob | Moriarty's Saloon | 8am-8pm | no | no | no | Aid | small | 10% discount if treated nicely | no | none |
+| Greta | Carol's Place | 8am-8pm | no | yes | no | Aid | small | unknown | no | none |
+| Grouse | Paradise Falls | 8am-8pm | no | no | no | Ammo: Mesmetron power cells only | unknown | killed in some quest outcomes (the unique-weapon page: the Mesmetron can be obtained by killing him) | yes | progression |
+| Gustavo | Tenpenny Tower | 24h | no | no | no | Ammo, Weapons | medium | unknown | no | none |
+| Jenny Stahl | The Brass Lantern | 8am-8pm | no | no | no | Aid | small | unknown | no | none |
+| Joe Porter | Porter's Cafe | 24h | no | no | no | Aid | medium | unknown | no | none |
+| Julius Banfield | Tenpenny Tower | 24h | yes | no | no | Aid | small | unknown | no | none |
+| Karl | Meresti Metro station | 8am-8pm | no | no | no | Ammo, Misc, Weapons | medium | unknown | no | none |
+| Knick Knack | Souvenir shop (Little Lamplight) | 8am-8pm | no | no | no (Repair skill 15 per the Repair page, but the merchants page shows no repair) | Misc | medium | unknown | no | none |
+| Leo Stahl | Megaton | 8am-8pm | no | no | no | Aid | small | unknown; what happens to Megaton's merchants if the bomb is detonated is not stated on the page read | no | none |
+| Lucy | Little Lamplight office building | 8am-8pm | yes | no | no | none ticked | unknown | Little Lamplight access needed | no | none |
+| Lydia Montenegro | Boutique Le Chic (Tenpenny Tower) | 8am-8pm | no | no | no | Aid, Misc | large | unknown | no | none |
+| Margaret Primrose | Cafe Beau Monde | 8am-8pm | no | no | no | Aid | small | unknown | no | none |
+| Michael Masters | Boutique Le Chic | 8am-8pm | no | no | no | Aid, Ammo, Apparel, Misc, Weapons | large | unknown | no | none |
+| Preston | Rivet City clinic | 8am-8pm | yes | no | no | Aid | small | unknown | no | none |
+| Pronto | Lock and Load (Paradise Falls) | 24h | no | no | 51% | Ammo, Weapons | unknown | 20% discount after Economics of Violence | no | progression |
+| Red | Red's clinic (Big Town) | 24h | yes | no | no | Misc | small | rescue needed (Big Trouble in Big Town) | no | progression |
+| Sawbones | The Citadel | 24h | yes | no | no | none ticked | unknown | a robot; must be repaired first | no | progression |
+| Seagrave Holmes | Rivet City Supply | 8am-8pm | no | no | no | Ammo, Apparel, Misc, Weapons | medium | 10% discount depends on the Council Seat choice | no | progression |
+| Shakes | Federalist Lounge | 24h | no | no | no | Aid | small | 10% or 50% discount by hacking the terminal | no | none |
+| Shrapnel | Flak 'N Shrapnel's | 8am-8pm | no | no | 49% | Ammo, Apparel, Weapons | large | unknown | no | none |
+| Smiling Jack | Evergreen Mills | 24h | no | no | 49% | Ammo, Weapons | large | carries The Terrible Shotgun | no | progression |
+| Grandma Sparkle | Wilhelm's Wharf | 8am-8pm | no | no | no | Aid, Misc, Weapons | unknown | unknown | no | none |
+| Sydney | The Ninth Circle | 24h | no | no | no | Ammo, Weapons | large | carries Sydney's 10mm "Ultra" SMG; may die in Stealing Independence | yes | progression |
+| Tulip | Underworld Outfitters (Underworld) | 8am-8pm | no | no | no | Aid, Ammo, Apparel, Weapons | large | sells the Railway rifle schematic | no | none |
+| Vera Weatherly | Weatherly Hotel | 8am-8pm | no | yes | no | Aid | small | unknown | no | none |
 
 _source: P4-research 2026-12-16, refs p4:7,8,9,6,10,11 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes_ [Single source -- verify · class:community-wiki]
 
@@ -113,7 +116,7 @@ _source: P4-research 2026-12-16, refs p4:7,9 · capture: web_fetch · confidence
 
 ## Repair: who repairs and how far (all repairers named on the merchants and Repair pages)
 
-The Repair page gives each repairer's Repair skill; the merchants page gives "Repairs to"; the formula (40 + 3 x Repair / 5) is in `mechanics.md`. Repair prices: unknown for every row. The skill-to-limit pairs in the first rows agree with the formula; the last row's limits are computed from the formula, not stated by a page.
+The Repair page gives each repairer's Repair skill; the merchants page gives "Repairs to"; the formula (40 + 3 x Repair / 5) is in `mechanics.md`. Repair prices: no page gives a formula; the only thing in the game files is a cost setting of 2, so save first and compare what two merchants ask. The skill-to-limit pairs in the first rows agree with the formula; the last row's limits are computed from the formula, not stated by a page.
 
 | Repairer | Place | Repair skill (Repair page) | Repairs to (merchants page) | tier |
 |---|---|---|---|---|
@@ -144,9 +147,12 @@ _source: P4-research 2026-12-16, refs p4:7,8 · capture: web_fetch · confidence
 |---|---|---|---|
 | Cure radiation | 100 caps | Doc Church, Doctor Preston, Doctor Barrows, Cutter, Doctor Banfield, Red, Lucy, the wasteland doctor; not Butcher or Sawbones | none |
 | Cure addictions | 50 caps | the same list plus Sawbones; not Butcher | progression |
-| Heal hit points and limbs | unknown | fee or formula not on any page read | none |
+| Heal hit points and limbs | 50, 75 or 100 caps | the worse you are hurt, the more it costs: 100 with a third of your health or less, 75 up to two thirds, 50 above that; it always heals you completely | none |
 
 _source: P4-research 2026-12-16, refs p4:9 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
+
+The healing prices are the same at Doc Church, Doctor Banfield, Cutter and Lucy; the shared lines the other doctors use have the same prices, but one of those lines asks that you carry 25 to 50 caps more than the price. The game's own names for the three steps are 33, 66 and 99 percent. Curing addictions costs 50 caps in the same files.
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 Red heals for free if the player helped defend Big Town and healed Timebomb (quest-tied). Sawbones also gives temporary stat bonuses.
 _source: P4-research 2026-12-16, refs p4:9 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
@@ -168,5 +174,5 @@ _source: P4-research 2026-12-16, refs p4:10 · capture: web_fetch · confidence:
 Add-on merchants seen (names only, not researched): The Pitt Downtown has Friday and Harris.
 _source: P4-research 2026-12-16, refs p4:7 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:the-pitt_ [Single source -- verify · class:community-wiki]
 
-Point Lookout has Haley (Haley's Hardware), Panada (House of Wares) and Tobar (Pilgrim's Landing).
-_source: P4-research 2026-12-16, refs p4:7 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:community-wiki]
+Point Lookout has Haley (Haley's Hardware), Panada (House of Wares) and Tobar (Pilgrim's Landing); all three carry the medium purse.
+_source: Data/PointLookout.esm (installed game files), P4-research 2026-12-24, refs p4:7 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:point-lookout_ [Single source -- verify · class:datamining]

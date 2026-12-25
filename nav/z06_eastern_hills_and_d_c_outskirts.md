@@ -1,7 +1,7 @@
 # Nav -- z06 Eastern Hills and D.C. Outskirts
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-15
+**last_reconciled:** 2026-12-24
 **research_run:** P2 2026-12-09 (resumed 2026-12-15; sources are StrategyWiki zone pages, a 2008 text FAQ and the Fallout wiki key table; gate order is thin where the pages are stubs) [location inventory incomplete]
 
 **Type:** polygon (open-world region)
@@ -20,8 +20,8 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 Edges: (Canterbury Commons, AntAgonizer's Lair) optional (The Superhuman Gambit); (Friendship Heights Metro Station, Tenleytown/Friendship Station) fast-travel / story-gate to the interior zone 10.
 _source: P2-research 2026-12-09, refs p2:132,149 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
 
-Dogmeat is first met at the Scrapyard (6.03); Contract Killer ears are traded there.
-_source: P2-research 2026-12-09, refs p2:132 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: dogmeat · entity-status: party_ [Contradicted across sources -- see notes]
+Dogmeat is first met at the Scrapyard (6.03), fighting raiders beside his dead owner; Contract Killer ears are traded there.
+_source: Data/Fallout3.esm (installed game files), P2-research 2026-12-24, refs p2:132 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: dogmeat · entity-status: party_ [Single source -- verify · class:datamining]
 > see npcs/dogmeat.md for full summary
 
 ## Sequential gates

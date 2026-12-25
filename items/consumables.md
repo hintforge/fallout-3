@@ -1,7 +1,7 @@
 # Fallout 3 -- Consumables (chems, radiation items, Quantum)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-12-09 (addiction rules, radiation items); P4 2026-12-16 (food, drink, alcohol, chem and medical item tables, addiction numbers row by row, cures; source numbers resolve in `sources/p4_references.md`)
 
 What this file covers: the addiction and withdrawal rules and the radiation items. System rules are in `mechanics.md`; Nuka-Cola Quantum details in `items/collectibles.md`. Source numbers resolve in `sources/p1_references.md`.
@@ -22,10 +22,10 @@ What this file covers: the addiction and withdrawal rules and the radiation item
 
 _source: P1-research 2026-12-09, refs 210 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Hypothesis -- unverified]
 
-(The table is almost identical to the same page's Fallout: New Vegas table and was not checked against Fallout 3 game files; no second publication was found, so the exact numbers are a hypothesis. The page's two columns were compared row by row: 11 of 12 shared rows are identical, Ultrajet differs (Strength penalty -1 for Fallout 3, -2 for New Vegas, which matches the row above), and the Quantum row exists only for Fallout 3; the wiki is still the only publication for the numbers. The full numbers are under "Addiction numbers row by row" below.)
+(The table is almost identical to the same page's Fallout: New Vegas table and was not checked against Fallout 3 game files; no second publication was found, so the exact numbers are a hypothesis. P4 compared the page's two columns row by row: 11 of 12 shared rows are identical, Ultrajet differs (Strength penalty -1 for Fallout 3, -2 for New Vegas, which matches the row above), and the Quantum row exists only for Fallout 3; the wiki is still the only publication for the numbers. The full numbers are under "Addiction numbers row by row" below.)
 
-Addiction is permanent until cured (doctor in Megaton, or the "My First Laboratory" house improvement); Chem Resistant halves the chance; Chemist doubles chem duration. One source (an Unofficial Patch changelog, third-party territory) says plain Mentats had a 0% addiction chance in vanilla; P4 found that neither the wiki's addiction page (plain Mentats: 5% risk, 30 accumulated points) nor SuperCheats supports it, so the 0% claim is open.
-_source: P1-research 2026-12-09, refs 200,210,413 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+Addiction is permanent until cured (doctor in Megaton, or the "My First Laboratory" house improvement); Chem Resistant halves the chance; Chemist doubles chem duration. Chance per use in the game files: Jet and Ultrajet 20%; Psycho, Med-X, Buffout, Nuka-Cola Quantum, whiskey, vodka and scotch 10%; plain Mentats, Ant nectar, beer and wine 5%; Berry, Grape and Orange Mentats and Fire ant nectar 0%.
+_source: Data/Fallout3.esm (installed game files), P1-research 2026-12-24, refs 200,210,413 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 ## Radiation items
 
@@ -89,8 +89,8 @@ Medical items, sources disagree (3 rows): the wiki gives the Medicine-100 values
 
 _source: P4-research 2026-12-16, refs p4:3,18 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
 
-RadAway's cap is unsettled: the wiki table says -150 at Medicine 100, SuperCheats says "Removes 50 Rads" with no Medicine statement, and an earlier search snippet said 60 to 110. The wiki's note that its table assumes Medicine 100 makes 150 the maximum at 100 and the other figures lower-skill values, but no page states the scaling formula. Stimpak and Rad-X differ in the same direction (90 versus 30; 75% versus 25%).
-_source: P4-research 2026-12-16, refs p4:3,18 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+Why the published numbers differ: the wiki's table is for Medicine 100, SuperCheats prints the base values, and Medicine scales the effect up to three times. Stimpak 30 HP at base (36 with Fast Metabolism) and 90 at Medicine 100; RadAway 50 and 150 rads; Rad-X 25% and 75%.
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:3,18 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### Food (base rows; the add-on rows are at the end)
 
@@ -162,8 +162,8 @@ _source: P4-research 2026-12-16, refs p4:3,18 · capture: web_fetch · confidenc
 Alcohol (5 base rows, all weight 1, all with one shared "Alcohol addiction"; each gives +1 CHR, -1 INT, +1 STR for 4 minutes): Beer (value 2, Form ID 00015197), Scotch (10, 000151A1), Vodka (20, 00032C74), Whiskey (10, 00032C75), Wine (10, 0003404A).
 _source: P4-research 2026-12-16, refs p4:3,18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Nuka-Cola drinks, sources disagree (3 rows; all weigh 1): Nuka-Cola is value 20, +2 Rad, +10 HP, no addiction (SuperCheats: 3 Rad); Ice cold Nuka-Cola is value 20, +3 Rad, +20 HP, +1 bottle cap (SuperCheats: value 2); Nuka-Cola Quantum is value 30, +6 Rad, +20 AP, with its own "Nuka-Cola Quantum addiction" (SuperCheats: 10 Rad, addictive, value 30). The wiki's Quantum AP duration is 4 minutes, doubled with Chemist. The only other base-game items made from a Quantum are the Nuka-grenade (`items/weapons.md`) and the Mississippi Quantum pie (food table above; `items/collectibles.md`).
-_source: P4-research 2026-12-16, refs p4:3,14,18 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+Nuka-Cola drinks (3 rows; all weigh 1): Nuka-Cola is value 20, +10 HP, no addiction (radiation 2 on the wiki, 3 on SuperCheats); Ice cold Nuka-Cola is value 20, +20 HP, +1 bottle cap (+3 Rad); Nuka-Cola Quantum is value 30, +10 Rad, +20 AP for 4 minutes (doubled with Chemist), with a 10% addiction chance. The value, healing and Quantum figures are the game's own; the wiki's +6 Rad for the Quantum is wrong. The only other base-game items made from a Quantum are the Nuka-grenade (`items/weapons.md`) and the Mississippi Quantum pie (food table above; `items/collectibles.md`).
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:3,14,18 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 ### Addiction numbers row by row
 

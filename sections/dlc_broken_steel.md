@@ -1,7 +1,7 @@
 # Sections -- Broken Steel (add-on): names, quests in order, enemies, ending change
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-16
+**last_reconciled:** 2026-12-24
 **research_run:** 2026-12-16 (one research pass; partial: the ending slides and several unique-weapon locations were not read; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:broken-steel`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_broken_steel.md`; edges and locks: `nav/architecture.md`; the 14 perks: `items/abilities.md`; the level cap and XP table: `items/upgrades.md`; Quantum bottles and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; the six achievements: `achievements.md`.
@@ -99,8 +99,8 @@ _source: P3-research 2026-12-16, refs p3:406 · capture: web_fetch · confidence
 Broken Steel changes the base ending: the base-game quest Take it Back! no longer closes the game; the player wakes two weeks later in the Citadel clinic and plays on; the level cap rises to 30; Liberty Prime is destroyed in the first quest; the Enclave's last mobile base is destroyed in the last; the Citadel, Adams AFB and the Presidential metro become explorable.
 _source: P3-research 2026-12-16, refs p3:405,406,408 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:community-wiki]
 
-Which characters can make the purifier sacrifice: the wiki's page for Take it Back! says that with Broken Steel installed Sergeant RL-3, Charon and Fawkes agree to, while without it every companion refuses (`sections/main_quest.md`, A10); the Broken Steel quest pages read at P3 do not mention it. The ending-slide wording was not read from any page.
-_source: P1-research 2026-12-09, refs 102,108,p3:405 · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:broken-steel · entity: sergeant-rl-3 · entity-status: party_ [Single source -- verify · class:community-wiki]
+Which characters can make the purifier sacrifice: with Broken Steel installed Sergeant RL-3, Charon and Fawkes agree to (without it every companion refuses, `sections/main_quest.md`, A10), and each has an ending slide of their own in place of Sarah Lyons's; the narration is the same. The slide for going in yourself loses its last picture, because you now live.
+_source: https://fallout.fandom.com/wiki/Take_it_Back!, https://fallout.fandom.com/wiki/Fallout_3_endings 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: dlc:broken-steel · entity: sergeant-rl-3 · entity-status: party_ [Single source -- verify · class:community-wiki]
 > see npcs/sergeant-rl-3.md for full summary
 
 ## Save-file notes
@@ -110,4 +110,4 @@ _source: P3-research 2026-12-16, refs p3:406,408 · capture: web_fetch · confid
 
 ## Source and run notes
 
-Not read: the fallout.wiki Broken Steel page (Cloudflare), the Super Cheats exclusive-weapons page (no body text returned), Fandom pages for Take it Back!, Callahan's Magnum, Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer, Electro-Suppressor, Quantum Chemist and the ending slides, tcrf, any non-English source and any video; see `limitations.md`.
+Not read: the fallout.wiki Broken Steel page (Cloudflare), the Super Cheats exclusive-weapons page (no body text returned), Fandom pages for Take it Back!, Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer, Quantum Chemist and the ending slides, tcrf, any non-English source and any video; see `limitations.md`. The weapons' places come from the game files (`items/dlc_unique_gear.md`).

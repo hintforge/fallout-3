@@ -124,17 +124,14 @@ What is only a guess: a New Vegas parser (https://github.com/gavmor/fnv-save-exp
 
 ## Known gaps and open conflicts (first pass, 2026-12-09)
 
+On 2026-12-24 the installed game (the PC version's .esm data files, read directly) and the wiki pages that opened settled a good part of the four lists below; those entries were taken out and the answer stands in the page itself. What the data files cannot show is how the engine behaves in play.
+
 Conflicts kept in the corpus with `[Contradicted across sources -- see notes]` and where:
 - Rescue from Paradise placement in the quest order -- `nav/architecture.md` (Chapter List).
 - Luck's skill bonus (ceil(LK/2) vs +1 per Luck) -- `mechanics.md`.
-- Lockpick and Science Very Easy threshold (15 vs 0) -- `puzzles/lockpicking.md`, `puzzles/terminal_hacking.md`.
-- Thief perk requirements (PE 4 + AG 4 vs AG 4 + LK 4) -- `items/abilities.md`.
-- RadAway removal cap (150 vs 60-110 from a snippet) -- `mechanics.md`.
 - Karma kill rule (flat -100 vs no loss unless the faction penalizes) -- `mechanics.md`.
 - Skill-book copy counts (23-25, "25-infinity", Flamethrower 25 vs 30) -- `items/collectibles.md`, `items/upgrades.md`.
-- Nuka-Cola Quantum total (94 placed vs "90 to find"); Quantum Chemist perk origin (settled in the add-on pass: a Broken Steel perk) -- `items/collectibles.md`.
 - Missable bobblehead count (3 vs 4) -- `sections/missables.md`.
-- G.O.A.T. Whisperer trigger -- `achievements.md`.
 - Games for Windows LIVE end year (2013 vs 2014); achievements after the removal -- `settings.md`, `achievements.md`.
 - Builds: Speech and Big Guns advice, Agility, Comprehension -- `items/builds.md`.
 - Threaded-AI ini file, FOV edits, controls key labels -- `settings.md`, `controls.md`.
@@ -146,10 +143,9 @@ Open gaps after the first pass (the first three items and the z04 / z10 coverage
 
 Companion tools re-checked or added in the second pass were merged by canonical URL into the Companion tools section above (sub-heading "Re-checked and added in the second pass").
 
-Sources found but not read in the second pass (block type; how a person could use each): Cyberly bobblehead FAQ https://www.cyberly.org/game-cheats/pc-walkthroughs/fallout-3-bobblehead-faq.html (cloudflare-style robot check; settles the Japanese-version Strength note); Carl's Guides https://carlsguides.com/fallout3/bobbleheadlocations.php (timed out); GameFAQs list of every Quantum bottle https://gamefaqs.gamespot.com/boards/939933-fallout-3/46362672 (cloudflare; may give full coordinates and settle the "90" figure); PlayStationTrophies https://www.playstationtrophies.org/forum/topic/16204-nuka-cola-challenge-bottle-locations/ and XboxAchievements https://www.xboxachievements.com/forum/topic/91594-nuka-quantum-locations-check-it-out-if-you-need-some/ (cloudflare, second bottle lists); the fallout.wiki mirror https://fallout.wiki/wiki/Nuka-Cola_Quantum_(Fallout_3) (cloudflare); GameStar collectibles guide (German, cloudflare); the GameFAQs, Steam and Gematsu autosave threads named in the search results (snippets only); UHS "Guided Tours" pages for the metro areas (not located); Reddit r/fallout3 (login wall): [Reddit source unreachable -- canonical URL: https://www.reddit.com/r/fallout3/]; video walkthroughs of any topic (no transcript tool).
+Sources found but not read in the second pass (tried once more on 2026-12-24): GameFAQs list of every Quantum bottle https://gamefaqs.gamespot.com/boards/939933-fallout-3/46362672 (timed out); PlayStationTrophies https://www.playstationtrophies.org/forum/topic/16204-nuka-cola-challenge-bottle-locations/ and XboxAchievements https://www.xboxachievements.com/forum/topic/91594-nuka-quantum-locations-check-it-out-if-you-need-some/ (cloudflare, second bottle lists); the fallout.wiki mirror (cloudflare); UHS area pages (timed out); the GameFAQs, Steam and Gematsu autosave threads named in the search results (snippets only); Reddit r/fallout3 (login wall): [Reddit source unreachable -- canonical URL: https://www.reddit.com/r/fallout3/]; video walkthroughs of any topic (no transcript tool). Opened that day: the Cyberly and Carl's Guides bobblehead pages, the GameStar collectibles guide (German) and the rest of the GameRevolution guide.
 
 Conflicts kept in the second pass with `[Contradicted across sources -- see notes]` and where:
-- Very Easy lock threshold (wiki 15 versus the game ini 0) -- `nav/architecture.md` (Locks and Keys); still unresolved.
 - Paradise Falls entry rules and bribe amount (StrategyWiki, Gamer Guides, gamepressure, a Korean-blog repost) -- `nav/z02_northern_mountains.md`.
 - Fast-travel time cost (wiki: one hour; Russian travel article: proportional to distance) -- `nav/architecture.md` (Support Topology).
 - Autosave triggers (fixed versus optional, forum reports) -- `nav/architecture.md` (Support Topology).
@@ -158,14 +154,11 @@ Conflicts kept in the second pass with `[Contradicted across sources -- see note
 - Missable bobblehead count (3 versus 4): settled as a counting-rule difference, four can be lost; Repair's mechanism is one source -- `items/bobblehead_locations.md`, `sections/missables.md`.
 - Skill-book anchors that differ by source (Big Book of Science row 7 and 13, Chinese Army rows 2, 17, 19, 25, Duck and Cover! rows 8, 10, 23, D.C. Journal rows 3, 8, 23, Dean's Electronics row 4, Pugilism rows 2, 9, 19, 21, 23, Tales rows 5, 7, 14, 16, 20, Tesla rows 7, 18, Grognak row 7 and 11, Guns and Bullets rows 4 and 19) and the +3 or +10 percent reward values ludo.guide prints for several titles (the wiki and UHS say +1) -- `items/skill_books_noncombat.md`, `items/skill_books_combat.md`.
 - Flamethrower title "all 30" versus 25: settled as 25 fixed plus one respawning copy; the respawn interval differs (72 or 73 hours versus 3 to 5 days) -- `items/skill_books_combat.md`.
-- Unique weapons: Stabhappy (fixed raider versus random drop), Ol' Painless (safe versus carried), a named unique pistol (two sources disagree on where it is obtained), The Tenderizer (door component versus a stash key); the first-pass count of 43 versus 39 -- `items/weapons.md`.
+- Unique weapons: Colonel Autumn's pistols (two sources disagree on where one is obtained and on the other's damage), The Tenderizer (door component versus a stash key) -- `items/weapons.md`.
 - Unique armor total (43 category pages, 47 highlighted rows, 40 FAQ "Outfit" entries), Ranger battle armor (Limit 5 versus unique), Dad's wasteland outfit, makeshift gas mask -- `items/armor.md`.
-- Schematic effect (first pass: 75% / 100% / 125% of Repair; a 2008 FAQ: 50% / 100% / 125%), Rivet City longitude sign, Meresti longitude, Moira's Bottlecap mine (reward versus buy), the Vault 101 Rock-It spot -- `items/materials.md`.
-- Nuka-Cola Quantum: Chaste Acres, Chryslus and Minefield bottle counts differ by one between the wiki and the 2009 list; Old Olney underground and Presidential metro rows (base game or add-on; settled in the add-on pass as Broken Steel add-on rows); a German-only Capitol row -- `items/nuka_cola_quantum.md`.
-- Lucky 8 ball giver (Timebomb versus Shorty), Keller transcripts (five versus four needed; a glitch route), the Keller digit order (not found) -- `items/key_items.md`.
-- Dogmeat's first meeting place (Scrapyard on StrategyWiki versus the first-pass line near Vault 101) -- `npcs/dogmeat.md`.
+- Moira's Bottlecap mine (reward versus buy), the Vault 101 Rock-It spot -- `items/materials.md`.
 - Lincoln diary and coin-collection positions -- `items/lincoln_memorabilia.md`.
-- Pre-War Books (98 versus 111), Fat Men and mini nukes (reader comments) -- `items/tracked_sets.md`.
+- Fat Men and mini nukes (reader comments) -- `items/tracked_sets.md`.
 
 Not covered (base-game gaps): ordered gates for zones 2 to 5, 7 to 9 and every zone from 11 on (the sources are stubs); where saving is blocked, the exact autosave options, the per-zone bed list, fast travel inside Vault 101 and the Citadel; shop-inventory and room keys (about 90 on the wiki key page, not itemised), a census of every lock, the Keller digit order; coordinates for zones 10 to 21 and the underground, and the interactive-map resources (named, not read); a second source for most unique-armor rows and five wiki category pages without a location; Pre-War Books per copy; fast-travel and rest rules not found in the sources read; a video, Reddit or non-English page for most topics (only Russian, German and German-table sources were read); the first recruitment place of Butch DeLoria (not stated by any page read); the general weapon, armor, ammunition and consumable lists (researched later, see "Known gaps and open conflicts (gear pass, 2026-12-16)"). [location inventory incomplete]
 
@@ -177,25 +170,22 @@ One research pass (2026-12-15 to 2026-12-16). No video segment for any add-on; n
 
 Sources found but not read in the add-on pass (block type; how a person could use each):
 - tcrf.net Fallout 3 / Operation: Anchorage https://tcrf.net/Fallout_3/Operation:_Anchorage (beta content: Beta Gauss rifle, smoke grenades, signal flare) -- blocked by Cloudflare (HTTP 403); open it in a browser. The Broken Steel tcrf page was not fetched (same block expected).
-- fallout.wiki Broken Steel page -- cloudflare on 2026-12-15, not bypassed. Super Cheats "BS - Exclusive Weapons" page -- the fetch returned only the site frame (javascript-dependent or empty); read it in a browser for the five Broken Steel weapon locations still unknown.
-- Fandom per-ingot text on the Steel ingot page (https://fallout.fandom.com/wiki/Steel_ingot) -- collapsed on the page, text not returned by the fetch; a person can expand the sections in a browser (it would give a second source for the 100 ingot locations).
-- Fandom pages not fetched: Strike team, Quartermaster (Fallout 3), Covert Ops, Take it Back!, Callahan's Magnum, Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer, Electro-Suppressor, Quantum Chemist, the ending slides, Ashur's power armor, Tribal power armor, Hat of the People, Perforator, Mauler, Metal Blaster, Steel knuckles, Wild Bill's Sidearm, Hearing Voices, Thought Control, Tailing the Tomboy, Plik's Safari, The Dark Heart of Blackhall, Toy knife (timed out twice), Schmault-Tec bubblehead, one Point Lookout character page, the Bog Walker location list, Among the Stars, the alien captive recorded-log pages, Samurai's sword, Paulson's revolver, Destabilizer, Drone cannon Ex-B, MPLX Novasurge, Zeta.
+- fallout.wiki Broken Steel page -- cloudflare on 2026-12-15, not bypassed.
+- Read on 2026-12-24 through the wiki's API: Steel ingot, and the location sections of Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer, Electro-Suppressor, Tribal power armor, Winterized medic armor and four apparel pages. Saved the same day but not compared with this guide: Strike team, Quartermaster, Covert Ops, Take it Back!, Quantum Chemist, Schmault-Tec bubblehead.
 - Gamer Guides first two Anchorage chapters and The Steelyard page, Gamepressure Guns of Anchorage parts, a German GameWelt Anchorage solution page, UHS Hints (https://www.uhs-hints.com/uhsweb/hints/fallout3-addons/367 and /380), Super Cheats Unsafe Working Conditions, Free Labor and Point Lookout walkthrough pages, a Spanish elite-guias page -- search hits only.
 - Steam community discussions and the change.org petition on achievements, PC Gamer, NME, Destructoid, CBR and Overclock3D articles on the 1.7.0.4 update, SteamDB patch notes (https://steamdb.info/patchnotes/7447090, cloudflare block as in the first pass), Nexus mod 8216 (an achievement mod) -- surfaced by search, not fetched; a person can read them to confirm the Steam achievement status (the guide's statement rests on search snippets, `achievements.md`).
 - Video: no transcript tool was used; no video segment was checked for any add-on.
 
-Achievements left unresolved (`achievements.md`, kept `scaffold`, `deferred-to: limitations`): Among the Stars (Mothership Zeta; the quest page was not read), Alien Archivist (the alien captive recording list and total were not read) and Bog Walker (Point Lookout; a collection of every location there, and the location list was not read). Blocked by: pages not fetched by the run, not by an access wall.
+Achievements left unresolved: none since 2026-12-24.
 
 Conflicts kept in the add-on pass with `[Contradicted across sources -- see notes]` and where:
 - Intel suitcase numbering (Gamer Guides, Fandom and the Russian guide number the Camp Delta and depot cases differently; the ten places agree) -- `items/dlc_collectibles.md`.
 - Armory stack counts (Fandom 7 microfusion cells and 7 electron charge packs versus Gamer Guides 70 and 70, 120 energy cells, 25 flamer fuel) -- `items/dlc_unique_gear.md`.
-- Auto Axpert trigger (tenth ingot versus all 100) and spelling ("Auto Expert") -- `items/abilities.md`. The Mill Worker threshold is settled at 100 by the platform lists' own text (TrueAchievements and StrategyWiki, fetched 2026-12-16); the Gamepressure table that says "all 10 ingots" is the outlier.
-- Warmonger's description (Fandom and Gamepressure versus Super Cheats) -- `items/abilities.md`.
-- Add-on Quantum bottle total (the Fandom page's headline "14 additional" versus 16 table rows) -- `items/dlc_collectibles.md`.
-- When to set Karma before level 30 for the three Broken Steel achievements -- `achievements.md`.
-- Unique weapon rows: the add-on pass names 32 add-on weapon rows against the 28 the second-pass count removed; Electro-Suppressor is listed under both Broken Steel and Zeta -- `items/weapons.md`, `items/dlc_unique_gear.md`.
+- The Mill Worker threshold is settled at 100 by the platform lists' own text (TrueAchievements and StrategyWiki); the Gamepressure table that says "all 10 ingots" is the outlier.
+- Whether a Karma change after level 30 still gives the other titles: it fits the game's script but was not tried in play -- `achievements.md`.
+- Unique weapon rows: the add-on pass names 32 add-on weapon rows against the 28 the second-pass count removed -- `items/weapons.md`, `items/dlc_unique_gear.md`.
 
-Not covered for the add-ons: a save-file check, a second source for base-game single-source labels, video transcripts, non-English sources for Broken Steel, Point Lookout and Mothership Zeta; Operation: Anchorage beta content; The Pitt: the Hat of the People location and one armor's access after one of the quest's two sides; Broken Steel: the ending slides, the locations of five weapons; Point Lookout: Hearing Voices, Thought Control, the Toy knife, the per-location Bog Walker list and most apparel containers; Mothership Zeta: Among the Stars, the captive-log list, six weapon locations and most apparel; these base-game questions (the Thief perk requirements, the Very Easy lock threshold, the karma kill rule, the RadAway cap, the addiction table) were not reached and stay open.
+Not covered for the add-ons: a save-file check, a second source for base-game single-source labels, video transcripts, non-English sources for Broken Steel, Point Lookout and Mothership Zeta; Operation: Anchorage beta content; the karma kill rule.
 
 Counting rules used for source counts: every Fandom page (and the archived Fandom copy) counts as one source; gamepressure, Super Cheats, Gamer Guides, StopGame (Russian) and gameswelt (German) are one source each. Every `_source:` label was computed from the cited references by publication counting (three Fandom pages count as one source, not as "Confirmed: 3 sources"). A table's label is the lowest count among its rows.
 
@@ -203,32 +193,31 @@ Counting rules used for source counts: every Fandom page (and the archived Fando
 
 One research pass (2026-12-15 to 2026-12-16). Sources actually read: the Fallout wiki (15 pages, counted as ONE publication), SuperCheats (weapons, items and trade-caravans pages, one publication, undated, 2010-era) and one 2012 blog post. No video segment, no Reddit or forum thread, no non-English page, no datamined (G.E.C.K.) page in any topic; no second publication for armor and apparel, ammunition, merchants other than the four caravans, crafting, repair or workbenches.
 
-Add-on content the gear-pass wiki pages listed without an add-on: the add-on for each name was found from the add-on pass's item lists (and the doctors page for Doctor Adami and Elliott Tercorien) and each name now carries its add-on flag in `items/weapons.md`, `items/armor.md`, `items/ammo.md`, `items/consumables.md`, `items/merchants.md` and `items/builds.md`. Add-on items for which no add-on was found, each written at its content tier and never as base game: the Electro-Suppressor and the trench knife schematic (`items/weapons.md`); Gen. Chase's overcoat (NPC-only), General Chase's overcoat, Enclave Hellfire helmet, Chinese general hat and Police hat (`items/armor.md`); the Scoped Gauss rifle (`items/ammo.md`). Reason in each line: two add-on pages list the same item, or no page placed it.
+Add-on content the gear-pass wiki pages listed without an add-on: each name now carries its add-on flag in `items/weapons.md`, `items/armor.md`, `items/ammo.md`, `items/consumables.md`, `items/merchants.md` and `items/builds.md`. The last eight were placed from the game files on 2026-12-24 (`items/weapons.md`, `items/armor.md`); a Scoped Gauss rifle does not exist in the installed game (`items/ammo.md`).
 
 Counts the research result stated that do not match the rows written (the source pages state no counts; kept as written, not resolved): clothing "61/61" with 60 rows written (`items/armor.md`); named base-game merchants "45" with 44 rows written (`items/merchants.md`).
 
 Sources found but not read in the gear pass (block type; how a person could use each):
-- geck.uesp.net V.A.T.S. settings (https://geck.uesp.net/wiki/VATS_Settings) and the Settings pages -- blocked by Cloudflare (HTTP 403), not bypassed; open in a browser for the V.A.T.S. and difficulty game-setting values (`fVATSPlayerDamageMult`, `fDiffMult*`).
-- GameRevolution "Fallout 3 Skill/Equipment/Collectible Guide" (https://www.gamerevolution.com/guides/42324-fallout-3-skillequipmentcollectible-guide-2) -- about 195,000 characters; the equipment part was never read; not opened (too long to read in one pass); it should be read in parts.
+- geck.uesp.net settings pages -- cloudflare, blocked again on 2026-12-24. The V.A.T.S. damage value was read in the game files instead (the player takes 10%), and difficulty XP is x1.25 on Hard and x1.5 on Very Hard there; AP comes back at the setting value 4.
+- GameRevolution "Fallout 3 Skill/Equipment/Collectible Guide" (https://www.gamerevolution.com/guides/42324-fallout-3-skillequipmentcollectible-guide-2) -- fetched whole on 2026-12-24. Its weapon and armor numbers were not compared row by row, because the tables were checked against the game's own records instead.
 - UHS Hints (https://www.uhs-hints.com/uhsweb/hints/fallout3/181), stepmodifications.org topic 8957 (default ini values), Nexus Mods pages 24485, 8323, 1191 and 22581, the Chinese edition of the wiki's weapon page, SuperCheats' "Creating Custom Weapons", "Custom Weapon Locations" and "Followers" pages, four YouTube explainers -- search hits only; no transcript tool was used. The SuperCheats "Armor and Clothes" page was opened and had no body.
 - Reddit r/fallout: `[Reddit source unreachable -- canonical URL: none surfaced]`; Reddit could not be read without a login (old.reddit.com showed a login wall).
 - GameBanshee, StrategyWiki (Fallout 3), gamepressure, GameFAQs, PlayStationTrophies, Cyberly FAQ and a fallout.wiki mirror -- not opened.
 
 Conflicts kept in the gear pass with `[Contradicted across sources -- see notes]` and where:
-- The one-copy schematic build condition: the wiki crafting page says 75% of Repair, the 2008 FAQ says 50% (the FAQ could not be re-read) -- `items/materials.md`, `items/weapons.md`.
-- RadAway's removal (150 at Medicine 100 on the wiki, "Removes 50 Rads" on SuperCheats), Stimpak (90 versus 30) and Rad-X (75% versus 25%), consistent with Medicine scaling that no page states -- `items/consumables.md`.
-- Addiction: SuperCheats lists Berry, Grape and Orange Mentats and Fire ant nectar as addictive, the wiki says they are not; the first-pass claim that plain Mentats had a 0% chance is supported by neither page -- `items/consumables.md`.
-- Nuka-Cola Quantum's radiation (6 on the wiki, 10 on SuperCheats and in the first-pass note) -- `items/consumables.md`, `items/collectibles.md`.
-- The weapon, food and chem fields where the wiki and SuperCheats differ (weights, values, crit fields, small radiation and HP differences) -- the "sources disagree" tables in `items/weapons.md` and `items/consumables.md`.
+- The food and chem fields where the wiki and SuperCheats differ in small ways (radiation, weights) -- `items/consumables.md`. The weapon fields are settled.
 - Madame Panada's repair limit (41% on the merchants page, 51% by the formula) -- `items/merchants.md`.
-- Warmonger's effect on schematics worded differently across pages (first-pass and add-on-pass records versus the crafting page) -- `items/weapons.md`, `items/abilities.md`.
-- Toy knife counted as an add-on row (its Form ID is malformed); if base-game the melee unique count would be 14, not 13 -- `items/weapons.md`.
 
-Hypotheses (low confidence): that Energy cell is the weapon page's "SEC"; that the weapon Strength minimum does not exist; the Fallout 3 AP regeneration figure (a New Vegas carry-over); the origin of the energy-ammunition workbench recycling (base game or add-on); whether the weapon multiplier multiplies the base critical chance.
+Hypotheses (low confidence): that Energy cell is the weapon page's "SEC"; that the weapon Strength minimum does not exist; the origin of the energy-ammunition workbench recycling (base game or add-on); whether the weapon multiplier multiplies the base critical chance. The V.A.T.S. damage rule is settled: the game's own setting lets the player take 10% of normal damage in V.A.T.S.
 
-Not covered: weapon repair-compatibility lists, first-sold merchant and other found places for ordinary weapons, leveled-list entry levels and item health; a second publication for armor, and the unique-versus-generic split (the bold marking was lost); where ammunition is sold; Scrounger or other perk effects on ammunition; skill and perk scaling of consumables beyond what is stated, stacking and replacement rules, the doctors' fee for healing hit points and limbs; the finding place of the 28 junk components, workbench access conditions, merchant repair prices; merchants' caps on hand, stock detail beyond the five categories, loss and safe-point detail, Megaton destruction effects on merchants; the Fallout 3 AP regeneration rate, the hit-chance formula, body-part damage multipliers, the shipped default difficulty and whether it can be changed mid-game. No non-English source and no video segment were read, and no second publication was checked for armor, ammunition, merchants, crafting or workbenches.
+Not covered: other found places for ordinary weapons; a second publication for armor, and the unique-versus-generic split (the bold marking was lost); where ammunition is sold; Scrounger or other perk effects on ammunition; skill and perk scaling of consumables beyond what is stated, stacking and replacement rules; workbench access conditions, the merchant repair price formula; stock detail beyond the five categories, loss and safe-point detail, Megaton destruction effects on merchants; the Fallout 3 AP regeneration rate, the hit-chance formula, body-part damage multipliers, the shipped default difficulty and whether it can be changed mid-game. No non-English source and no video segment were read, and no second publication was checked for armor, ammunition, merchants, crafting or workbenches.
 
 Counting rules used for source counts in the gear pass: every Fandom page counts as one source (the wiki), SuperCheats one, the 2012 blog one. Every `_source:` label was recomputed from those publications, not copied; a table whose rows differ in label is split so each table carries one label.
+
+## Community sweep (2026-12-24)
+
+- Reddit: only the first page of the r/fo3 top lists (all time, year, month; about 55 titles) opened, nearly all pictures and jokes. Reddit's search answered with a challenge page and the thread reader found nothing, so no thread was read. A person can search r/fo3 in a browser.
+- Steam community: 15 guides were fetched, each with its first page of comments. Pictures in them were not read (two guides are mostly pictures), and the long starter walkthrough was read only up to Springvale. What was new is in `settings.md` (starting problems), `items/builds.md` and `achievements.md`. Raw text: `archive/research_raw/2026-12-24_steam_community/`.
 
 ## Always-blocked categories
 

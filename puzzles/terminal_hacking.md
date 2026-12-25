@@ -1,7 +1,7 @@
 # Fallout 3 -- Terminal hacking
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-12-09
+**last_reconciled:** 2026-12-24
 
 Puzzle type (tier 1: name the type and core mechanic only): a word-guessing minigame on locked terminals, gated by the Science skill. Hint ladder below is request-based; the Level 3 text is a generic method, not read from a Fallout 3 page.
 
@@ -10,8 +10,8 @@ Puzzle type (tier 1: name the type and core mechanic only): a word-guessing mini
 You need Science at least equal to the terminal's tier to attempt it: Very Easy 15, Easy 25, Average 50, Hard 75, Very Hard 100 (one wiki page). A hack shows candidate words; after each try the terminal says how many letters match; bracketed symbol groups can reset tries or remove a wrong word; a terminal locks out after failed tries; save before hacking. The Computer Whiz perk grants four extra tries.
 _source: P1-research 2026-12-09, refs 209,200 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-The Very Easy threshold is contested: the `[Hacking]` section of `fallout.ini` is reported with very easy at 0 (a forum ini list), against 15 on the wiki's Science page.
-_source: P1-research 2026-12-09, refs 209,423 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: none_ [Contradicted across sources -- see notes]
+Very Easy terminals need no Science: the game's own lock levels start at 0, which agrees with the reported `fallout.ini` value; the wiki's Science page says 15. Hacking gives 20, 30, 40, 50 or 60 XP by tier.
+_source: Data/Fallout3.esm (installed game files), P1-research 2026-12-24, refs 209,423 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
 Exceptions: higher Science makes the puzzle easier for the same terminal tier, but a known bug can invert that (very easy terminals with 20-30 words, hard ones with eight long words and few brackets). Hacking an owned (red-text) terminal costs -5 karma per attempt; each hacked terminal gives XP. A solver tool exists that narrows the word list from matching-letter counts (one author page).
 _source: P1-research 2026-12-09, refs 209,203,217,222 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
