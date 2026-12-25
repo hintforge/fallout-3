@@ -28,7 +28,7 @@ _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence:
 | 10 | Occam's Razor (combat knife) | 4.11 Fort Bannister, Talon Company base | Taken from Commander Jabsco | kill or loot Jabsco | No | -18/-01 | progression |
 | 14 | The Break (pool cue) | 2.08 Paradise Falls, centre of the compound, next to the roasting brahmin near the entrance to Eulogy's pad | On a pool table | enter Paradise Falls | No | -09/16 | none |
 | 16 | Vampire's Edge (Chinese officer's sword) | 5.05 Meresti Metro station / Meresti trainyard, Vance's room | Locked sword cabinet (Hard) | Hard lock; FAQ ties it to quest Blood Ties | Not stated | -01/07 | progression |
-| 19 | Lincoln's repeater (lever-action rifle) | 17.07 Museum of History, Offices (from Lower Halls via the office stairs), big room with a turret, upstairs through a wall hole | Display case beside a dead raider (FAQ: rear archives area, display case) | prison door locked at "Very Easy" (the wiki's tier name, threshold 15 or 0 unresolved) | No | N/A | progression |
+| 19 | Lincoln's repeater (lever-action rifle) | 17.07 Museum of History, Offices (from Lower Halls via the office stairs), big room with a turret, upstairs through a wall hole | Display case beside a dead raider (FAQ: rear archives area, display case) | prison door locked at "Very Easy" (no Lockpick skill needed) | No | N/A | progression |
 | 21 | Reservist's rifle (sniper rifle) | 1.08 Dickerson Tabernacle Chapel | Carried by the Drifter | kill or loot the Drifter | No | -19/19 | progression |
 | 23 | The Kneecapper (sawed-off shotgun) | 7.05 Girdershade | Carried by Ronald Laren | kill Laren or take it from his body | No | -26/-11 | progression |
 | 24 | The Terrible Shotgun (combat shotgun) | 7.04 Evergreen Mills, bazaar | Carried by Smiling Jack, the raider merchant | Evergreen Mills is raider-held | No | -18/-07 | progression |
@@ -106,8 +106,8 @@ _source: P2-research 2026-12-09, refs p2:87,94 · capture: web_fetch · confiden
 The Tenderizer (row 15): wiki gives a door component (Repair 35) or Repair 95; the FAQ says "Repair or use Anchorage Stash Key". The key item name appears only in the FAQ. Not resolved.
 _source: P2-research 2026-12-09, refs p2:94 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:editorial-en]
 
-Lock tier "Very Easy": Lincoln's repeater's prison door is rated Very Easy by the wiki; the threshold (15 on the wiki tier table, 0 in the ini file) is not settled by these pages.
-_source: P2-research 2026-12-09, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:community-wiki]
+Lock tier "Very Easy": Lincoln's repeater's prison door is rated Very Easy by the wiki, and a Very Easy lock needs no Lockpick skill: the game files store that level as 0, and the wiki's 15 is not in them.
+_source: Data/Fallout3.esm (installed game files), P2-research 2026-12-24, refs p2:87 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: easter-egg · spoiler: none_ [Single source -- verify · class:datamining]
 
 Repellent stick and Slasher knife are the only two of the 39 that are tied to scripted quests and can be removed: the Slasher knife is taken away when the simulation ends; the Repellent stick may be a locked-in quest item. Both are absent from the 2008 FAQ.
 _source: P2-research 2026-12-09, refs p2:94,95,96 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story · missable: yes_ [Confirmed: 2 sources, 1 language]
@@ -181,7 +181,7 @@ Every general weapon seller draws on the same list, so where you shop changes li
 
 _source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
-Sellers on that list: Moira Brown, Flak and Shrapnel, Seagrave Holmes, Gustavo, Lydia Montenegro, Michael Masters, Karl, Knick Knack, Tulip, Sydney, Pronto, Smiling Jack, Knight Captain Durga, and the caravans of Lucky Harith and Crazy Wolfgang.
+Sellers on that list: Moira Brown, Flak and Shrapnel, Seagrave Holmes, Gustavo, Lydia Montenegro, Michael Masters, Karl, Knick Knack, Tulip, Sydney, Pronto, Smiling Jack, Knight Captain Durga, and the caravans of Lucky Harith and Crazy Wolfgang. The wiki's stock column in `items/merchants.md` differs for a few of them; the note under that table says where.
 _source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 No shop stocks plasma weapons, the Gatling laser, the Fat Man, the super sledge, the Chinese officer's sword, the nail board or the rolling pin. Those have to be found.
@@ -425,7 +425,7 @@ Unique weapons, confirmed rows (32 rows; every checked field agrees with SuperCh
 
 _source: P4-research 2026-12-16, refs p4:1,6,17 · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: easter-egg · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
-Unique weapons, sources disagree (6 rows): Butch's Toothpick weighs 5 on the wiki and 1 on SuperCheats; the Repellent stick's damage is 5 and 1; Vampire's Edge is worth 100 and 400; Colonel Autumn's laser pistol (base-game row) is damage 10 / crit 0.08 and 12 / 1; the Firelance's crit damage and multiplier are 80 / x100 and 40 / 3; Eugene's crit multiplier and crit damage are x0 / 0 and 1 / 7.
+Unique weapons where the wiki and SuperCheats differ (6 rows). The game files settle five, and the table carries their values. SuperCheats is right on two: Butch's Toothpick weighs 1 (the wiki prints 5) and the Repellent stick does 1 damage (the wiki prints 5). The wiki is right on three: Vampire's Edge is worth 100 (SuperCheats prints 400), the Firelance's crit damage and multiplier are 80 / x100 (40 / 3), and Eugene's crit multiplier and crit damage are x0 / 0 (1 / 7). Still open: Colonel Autumn's laser pistol (base-game row), damage 10 / crit 0.08 on the wiki and 12 / 1 on SuperCheats.
 
 | Name (class) | Variant of | Dmg | DPS | Crit x | Crit dmg | AP | Ammo / mag | Wt | Value | Dur | Difference from base | tier |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

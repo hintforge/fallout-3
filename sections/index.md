@@ -13,7 +13,7 @@ Main-path regions and cross-cutting summaries. The main quest is one file (the b
 | [`dlc_operation_anchorage.md`](dlc_operation_anchorage.md) | add-on: the four quests in order, enemies, the armory, ending | research-integrated |
 | [`dlc_the_pitt.md`](dlc_the_pitt.md) | add-on: the three quests in order, the three endings, ammo press | research-integrated |
 | [`dlc_broken_steel.md`](dlc_broken_steel.md) | add-on: the three quests, the Fire Payload choice, side quests, the ending change | research-integrated |
-| [`dlc_point_lookout.md`](dlc_point_lookout.md) | add-on: the five quests (quests 3 and 4 not read), side quests, the final choice | research-integrated |
-| [`dlc_mothership_zeta.md`](dlc_mothership_zeta.md) | add-on: the three quests (quest 2 not read), items and enemies, the ending | research-integrated |
+| [`dlc_point_lookout.md`](dlc_point_lookout.md) | add-on: the five quests, side quests, the final choice | research-integrated |
+| [`dlc_mothership_zeta.md`](dlc_mothership_zeta.md) | add-on: the three quests, items and enemies, the ending | research-integrated |
 
 Per-zone gate lists are in `nav/` (`nav/index.md` lists them). `missables.md` also carries the additional losses (per-copy skill-book, bomb-decision, quest-outcome and apparel losses). Side-quest walkthroughs beyond what the achievements and collectibles files cover are not yet written.

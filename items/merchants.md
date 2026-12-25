@@ -74,6 +74,9 @@ Columns are the page's: Place, Hours, Medical (a doctor), Rents (a room), "Repai
 
 _source: P4-research 2026-12-16, refs p4:7,8,9,6,10,11 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes_ [Single source -- verify · class:community-wiki]
 
+The Stock column is the wiki's, and the shop lists in the game files go further: Knick Knack and Lydia Montenegro also sell weapons and armor, and Gustavo, Pronto, Smiling Jack and Karl also sell armor. Grandma Sparkle is ticked for weapons above but is not among the sellers on those lists (`items/weapons.md`, `items/armor.md`).
+_source: Data/Fallout3.esm (installed game files), P4-research 2026-12-24, refs p4:7 · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
+
 Moira Brown (Craterside Supply in Megaton; the Repair page also lists her under Underworld): hours 8am-8pm, not a doctor, no rooms, repairs to 72% (her Repair skill runs from 24 to 54), stock Aid, Ammo, Apparel, Misc and Weapons; 30% discount after the Dream Crusher perk.
 _source: P4-research 2026-12-16, refs p4:7,8,10 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: moira-brown · entity-status: friendly_ [Single source -- verify · class:community-wiki]
 > see npcs/moira-brown.md for full summary

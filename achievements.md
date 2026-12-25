@@ -677,7 +677,7 @@ _source: Data/Fallout3.esm + Data/BrokenSteel.esm (installed game files), P3-res
 - **achievement-hidden:** unknown
 - **trigger_type:** collection · **genre:** mission
 - **trigger:** 20 points. Hand all 100 steel ingots to Everett (in tens). The platform lists read at ingestion print "Found All 100 Steel Ingots" (TrueAchievements) and "Found 100 Steel Ingots" (StrategyWiki); Gamepressure's own table says "all 10 ingots" but its body says 100, so the contested threshold is 100
-- **missable:** no (the steelyard stays open after Free Labor) · **ponr-window:** none · **prereqs:** Unsafe Working Conditions; any time after Free Labor
+- **missable:** yes (a failed "Force Lock" on the supply plant's locked room seals six ingots in; the steelyard itself stays open after Free Labor) · **ponr-window:** before the first try at forcing that door · **prereqs:** Unsafe Working Conditions; any time after Free Labor
 - **members:** all 100 ingots at group level in `items/dlc_collectibles.md` (per-ingot container text rests on one site)
 - **vector-binding:** `items/dlc_collectibles.md`
 - **source:** P3-research 2026-12-16, refs p3:201,202,203,206,213,214,215,216,218,219
@@ -758,9 +758,9 @@ _source: Data/Fallout3.esm + Data/BrokenSteel.esm (installed game files), P3-res
 - **source:** P1-research 2026-12-09, refs 306,307
 - **capture-method:** web_fetch · **confidence:** medium · **enemy-tier:** 0 · **puzzle-tier:** 3 · **spoiler:** none · [Confirmed: 2 sources, 1 language]
 
-## Unreachable (DLC; three entries)
+## Add-on: Among the Stars, Alien Archivist and Bog Walker
 
-Three of the 22 add-on achievements could not be resolved because the research did not read the page that holds the detail. They stay `scaffold`; each is recorded in `limitations.md` with what blocked research.
+These three entries are resolved like the rest, from their wiki pages and the installed game files. They are only listed apart from the other add-on achievements.
 
 ### Among the Stars
 - **achievement:** among-the-stars
@@ -814,8 +814,8 @@ All 72 entries are resolved. Among the Stars, Alien Archivist and Bog Walker, op
 
 ## Coverage check (add-ons, 2026-12-16)
 
-Add-ons: 22 stubs -- 19 resolved (Operation: Anchorage 4, The Pitt 4, Broken Steel 6, Point Lookout 3, Mothership Zeta 2) -- 3 unreachable (Among the Stars: the quest page was not read; Alien Archivist: the alien captive recording list was not read; Bog Walker: a collection whose Point Lookout location list was not read), all recorded in `limitations.md` with `deferred-to: limitations`. Resolution grade: quest-completion entries rest on the Fandom wiki and, for most, a second publication (Gamepressure or Gamer Guides); Mill Worker's contested threshold (10 or 100 ingots) is settled at 100 by the platform lists' own text. Coverage line: partially verified against the platform's equivalent list (the Xbox 360 / Games for Windows LIVE names on TrueAchievements, 22 of 22 add-on names, set equal); unverified against a live Steam list (none exists). Set-completeness check: expected 72, actual 72, missing 0, extra 0, duplicates 0; overlay keys 27, without entry 0.
+Add-ons on 2026-12-16 (the three open ones are resolved since 2026-12-24): 22 stubs -- 19 resolved (Operation: Anchorage 4, The Pitt 4, Broken Steel 6, Point Lookout 3, Mothership Zeta 2) -- 3 unreachable (Among the Stars: the quest page was not read; Alien Archivist: the alien captive recording list was not read; Bog Walker: a collection whose Point Lookout location list was not read), all recorded in `limitations.md` with `deferred-to: limitations`. Resolution grade: quest-completion entries rest on the Fandom wiki and, for most, a second publication (Gamepressure or Gamer Guides); Mill Worker's contested threshold (10 or 100 ingots) is settled at 100 by the platform lists' own text. Coverage line: partially verified against the platform's equivalent list (the Xbox 360 / Games for Windows LIVE names on TrueAchievements, 22 of 22 add-on names, set equal); unverified against a live Steam list (none exists). Set-completeness check: expected 72, actual 72, missing 0, extra 0, duplicates 0; overlay keys 27, without entry 0.
 
 ## Coverage check (core gear, 2026-12-16)
 
-The core-gear research touched one entry: Weaponsmith (the seven schematic weapons, their components and sellers; no change to its trigger). Counts are unchanged: 72 stubs, 69 resolved, 3 unreachable. Set-completeness re-run: expected 72, actual 72, missing 0, extra 0, duplicates 0, overlay keys 27, `overlay_without_entry` 0. Recount: all 72 names compared with the TrueAchievements Xbox 360 / Games for Windows LIVE list fetched 2026-12-16 (72 live, 0 missing, 0 extra); the Steam stats page again returned no stats. Coverage line: verified against the platform's equivalent list (72 of 72); unverified against a live Steam list.
+The core-gear research touched one entry: Weaponsmith (the seven schematic weapons, their components and sellers; no change to its trigger). Counts on 2026-12-16: 72 stubs, 69 resolved, 3 open (all 72 are resolved since 2026-12-24). Set-completeness re-run: expected 72, actual 72, missing 0, extra 0, duplicates 0, overlay keys 27, `overlay_without_entry` 0. Recount: all 72 names compared with the TrueAchievements Xbox 360 / Games for Windows LIVE list fetched 2026-12-16 (72 live, 0 missing, 0 extra); the Steam stats page again returned no stats. Coverage line: verified against the platform's equivalent list (72 of 72); unverified against a live Steam list.

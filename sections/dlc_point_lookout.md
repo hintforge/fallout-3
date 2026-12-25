@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-24
-**research_run:** 2026-12-16 (one research pass; partial: Hearing Voices and Thought Control quest text not read; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; Hearing Voices and Thought Control were added 2026-12-24; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:point-lookout`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_point_lookout.md`; edges and locks: `nav/architecture.md`; perks: `items/abilities.md`; Quantum bottles and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; achievements: `achievements.md`.
 

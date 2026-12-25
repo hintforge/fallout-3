@@ -395,7 +395,7 @@ _source: P3-research 2026-12-16, refs p3:609 · capture: web_fetch · confidence
 | From | To | Type | Direction | Condition | Point of no return | Notes | missable | tier |
 |---|---|---|---|---|---|---|---|---|
 | Crash site (north wasteland) | Holding cells | story-gate | one-way | reach the wreck; probe cutscene | all gear removed | quest items stay (e.g. repellent stick) | yes | none |
-| Engineering core | Cryo labs / Robotics factory / Hangar (generators) | optional-branch | one-way each | abductees Elliott (cryo), Somah (robot), Paulson (hangar) help | | Among the Stars quest page not read | | progression |
+| Engineering core | Cryo labs / Robotics factory / Hangar (generators) | optional-branch | one-way each | abductees Elliott (cryo), Somah (robot), Paulson (hangar) help | | steps in `sections/dlc_mothership_zeta.md` (Quest 2) | | progression |
 | Space walk | Observation deck | story-gate | one-way | airlock, repressurise, remove suit | | teleporter to the observation deck brings survivors | | late-game |
 | Observation deck | Weapons lab -> Experimentation lab -> Biological research | story-gate | one-way | defeat aliens; destroy the force-field generator | | | | late-game |
 | Biological research | Death ray hub | story-gate | one-way | teleporters | cannot go back until the quest ends | | | late-game |
@@ -637,7 +637,7 @@ _source: P2-research 2026-12-09, refs p2:23,24,25,26,53,81,85,94,98,120,128,156 
 | 5 | z01 Fort Constantine personnel offices: Hard-locked storage room on the ground floor, east side | Lockpick 75 (Hard) | Grognak the Barbarian copy | none |
 | 7 | z03 Old Olney generator-room closet door | Very Hard (100) | holds mini-nukes | none |
 | 8 | z17 National Archives sub-basement gate | Very Hard | one mini-nuke (FAQ) | none |
-| 10 | z17 Museum of History: prison door to the display case | Very Easy (threshold unresolved, see above) |  | none |
+| 10 | z17 Museum of History: prison door to the display case | Very Easy (no Lockpick skill needed) |  | none |
 | 11 | z06 National Guard Depot: a locked cabinet (Very Easy) and a wall safe (Average); the terminal for the turret (Average) | as stated |  | none |
 | 13 | z04 Vault 87 rad barrier | none: StrategyWiki says the front door cannot be opened | "can only be accessed from Lamplight Caverns" | progression |
 | 15 | z01 Raven Rock (optional destruction) | Speech or Science | StrategyWiki only | story |
@@ -679,7 +679,7 @@ _source: P3-research 2026-12-16, refs p3:6 · capture: web_fetch · confidence: 
 
 | Lock | Key or unlock condition | tier |
 |---|---|---|
-| Supply-plant locked room | Hard; no key exists; Force Lock failure softlocks; the Infiltrator perk or console is the way out | progression |
+| Supply-plant locked room | Average; no key exists; Force Lock failure softlocks; the Infiltrator perk or console is the way out | progression |
 | Ramsey's slave-pen gate | key on Ramsey; or jump in from above the rocks; or buy slaves with Speech | progression |
 | Haven side door | a Hard-style locked gate beside the scaffolding opened with a bobby pin per the German guide [translated from: German] | late-game |
 | Turret control terminal in the steelyard tower | Science 50 | progression |

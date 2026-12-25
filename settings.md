@@ -143,7 +143,7 @@ What players on the current Steam build report (Steam community guides and their
 |---|---|
 | Crash right after Play, or no start at all, on Intel graphics and on some NVIDIA laptops | the "Intel HD Graphics Bypass Package" (a third-party file from Nexus): its `d3d9.dll` goes beside `Fallout3.exe` and its `FALLOUT.ini` into `Documents\My Games\Fallout3` |
 
-_source: https://steamcommunity.com/sharedfiles/filedetails/?id=3395617547 , https://steamcommunity.com/sharedfiles/filedetails/?id=2633110339 , https://steamcommunity.com/sharedfiles/filedetails/?id=3554423352 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=3395617547 , https://steamcommunity.com/sharedfiles/filedetails/?id=2633110339 , https://steamcommunity.com/sharedfiles/filedetails/?id=3554423352 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
 
 Reported in one place each:
 

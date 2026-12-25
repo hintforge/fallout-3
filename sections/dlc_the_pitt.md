@@ -122,4 +122,4 @@ _source: P3-research 2026-12-16, refs p3:201 · capture: web_fetch · confidence
 
 ## Source and run notes
 
-Not read: the Fandom per-ingot text (collapsed on the page), pages for Ashur's power armor, Tribal power armor, Hat of the People, Perforator, Mauler, Metal Blaster, Steel knuckles and Wild Bill's Sidearm, Gamer Guides, UHS and SuperCheats Pitt pages, a Spanish page and any video; see `limitations.md`.
+Read 2026-12-24: the Fandom per-ingot text and the location section of Tribal power armor. Not read: the Fandom pages for Ashur's power armor, Hat of the People, Perforator, Mauler, Metal Blaster, Steel knuckles and Wild Bill's Sidearm, Gamer Guides, UHS and SuperCheats Pitt pages, a Spanish page and any video; see `limitations.md`.

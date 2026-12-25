@@ -13,14 +13,14 @@ _source: P1-research 2026-12-09, refs 212,213,215,216,217,226 · capture: web_fe
 
 ## The "everything at 10" character (community)
 
-A much-used Steam guide shows how to end with every SPECIAL stat at 10 and every skill at 100. The parts that matter from the first hour:
+A much-used Steam guide shows how to end with every SPECIAL stat at 10 and every skill at 100. It needs the Broken Steel add-on: Almost Perfect is one of that add-on's perks and opens at level 30, and without it your level stops at 20. The parts that matter from the first hour:
 
 - Start with ST 4, PE 6, EN 5, CH 4, IN 9, AG 6, LK 6.
 - Take the Intelligence bobblehead early and leave the other six SPECIAL bobbleheads where they are until level 30. Then take Almost Perfect (all stats to 9) and collect them, each for the last point.
 - Keep skill books unread until Comprehension (level 4) doubles them.
 - Put the Lucky 8 Ball away before you take Almost Perfect.
 
-_source: https://steamcommunity.com/sharedfiles/filedetails/?id=1651844726 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]
+_source: https://steamcommunity.com/sharedfiles/filedetails/?id=1651844726 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: dlc:broken-steel_ [Single source -- verify · class:forum]
 
 In the comments, one player calls Educated, Comprehension and Iron Fist more or less wasted picks, and another advises against playing this way at all.
 _source: https://steamcommunity.com/sharedfiles/filedetails/?id=1651844726 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:forum]

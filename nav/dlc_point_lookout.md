@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-16
-**research_run:** 2026-12-16 (one research pass; partial: Hearing Voices, Thought Control, the Toy knife and the per-location Bog Walker list were not read; the edge table and locks and keys are in `architecture.md` under "Add-on edges" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_point_lookout.md`)
+**research_run:** 2026-12-16 (one research pass; Hearing Voices, Thought Control, the Toy knife and the per-location Bog Walker list were added 2026-12-24; the edge table and locks and keys are in `architecture.md` under "Add-on edges" and "3C. Add-on locks and keys"; the quests in order are in `sections/dlc_point_lookout.md`)
 
 **Type:** add-on region (its own map, entered by riverboat from Riverboat Landing)
 **Linear?:** no (five main quests in order, with free exploration and side quests between them)

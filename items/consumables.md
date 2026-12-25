@@ -61,7 +61,7 @@ Chems, confirmed rows (6; the checked fields agree with SuperCheats):
 
 _source: P4-research 2026-12-16, refs p4:3,14,18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Chems, sources disagree (6 rows): Buffout's HP bonus is 60 on the wiki and 30 on SuperCheats; Berry, Grape and Orange Mentats have no addiction on the wiki and are listed addictive by SuperCheats (Grape Mentats also raises Barter by 2 to 10 per the Barter page); Fire ant nectar is 4 minutes with no addiction on the wiki and 2 minutes, addictive on SuperCheats; Ant queen pheromones' Intelligence is -3 on the wiki and -1 on SuperCheats.
+Chems, sources disagree (6 rows): Buffout's HP bonus is 60 on the wiki and 30 on SuperCheats; Berry, Grape and Orange Mentats and Fire ant nectar are not addictive (0% in the game files, as on the wiki; SuperCheats wrongly lists them as addictive); Grape Mentats also raises Barter by 2 to 10 per the Barter page; Fire ant nectar lasts 4 minutes on the wiki and 2 on SuperCheats; Ant queen pheromones' Intelligence is -3 on the wiki and -1 on SuperCheats.
 
 | Name | Effect (page, Medicine 100) | Duration | Addiction (page) | Wt | Value | Form ID |
 |---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@ _source: P4-research 2026-12-16, refs p4:3,10,18 · capture: web_fetch · confid
 Medical items, confirmed rows (2): Blood pack heals +1 HP, or +20 HP with the Hematophage perk (weight 1, value 5, Form ID 00034051). The Stealth Boy gives +100 Sneak and +75 Stealth Field for 2 minutes (weight 1, value 100, Form ID 00043E94); the page treats it as an item "treated as [edible] in Fallout 3 in terms of gameplay mechanics".
 _source: P4-research 2026-12-16, refs p4:3,18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
-Medical items, sources disagree (3 rows): the wiki gives the Medicine-100 values; SuperCheats gives lower figures, consistent with Medicine scaling (an unverified reading).
+Medical items, sources disagree (3 rows): the wiki gives the Medicine-100 values; SuperCheats gives the lower base values, before Medicine scales them. Both are right; the numbers from the game files are below the table.
 
 | Name | Effect (page, Medicine 100) | Duration | Addiction | Wt | Value | Scales with | Form ID | SuperCheats |
 |---|---|---|---|---|---|---|---|---|

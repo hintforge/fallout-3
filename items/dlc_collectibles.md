@@ -93,7 +93,7 @@ _source: https://fallout.fandom.com/wiki/Steel_ingot 2026-12-24 , P3-research 20
 
 Save before you try to force the locked supply plant door (ingots 30-35, Average lock). A failed "Force Lock" jams it for good and no key exists, so all 100 are then out of reach unless you have the Infiltrator perk. The list also reports that on console you can fall through the roof near the bridge; keep to its edge.
 _source: https://fallout.fandom.com/wiki/Steel_ingot 2026-12-24 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:the-pitt · missable: yes_ [Single source -- verify · class:community-wiki]
-Missability: ingots can be collected any time after Free Labor; the achievement fires only once all 100 have been handed to Everett in tens. Latest safe point: none (the steelyard remains open).
+Missability: apart from the six behind that door, ingots can be collected any time after Free Labor; the achievement fires only once all 100 have been handed to Everett in tens. Latest safe point: before the first try at forcing that door; the steelyard itself stays open.
 _source: P3-research 2026-12-16, refs p3:206,210 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:the-pitt · missable: yes · achievement: mill-worker · achievement-hidden: unknown · trigger_type: collection_ [Single source -- verify · class:community-wiki]
 
 Ingot hand-in rewards (Everett or successor; Gamepressure; Fandom confirms the laborer outfit and the filtration helmet, the German guide agrees on both):

@@ -2,7 +2,7 @@
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
 **last_reconciled:** 2026-12-24
-**research_run:** 2026-12-16 (one research pass; partial: the ending slides and several unique-weapon locations were not read; refs resolve in `sources/p3_references.md`)
+**research_run:** 2026-12-16 (one research pass; the ending slides and several unique-weapon locations were added 2026-12-24; refs resolve in `sources/p3_references.md`)
 
 The add-on's spoiler tag is `dlc:broken-steel`; the numeric tiers are the tier of the content itself. Entry, zones and the base-map link: `nav/dlc_broken_steel.md`; edges and locks: `nav/architecture.md`; the 14 perks: `items/abilities.md`; the level cap and XP table: `items/upgrades.md`; Quantum bottles and unique gear: `items/dlc_collectibles.md`, `items/dlc_unique_gear.md`; hint ladders: `puzzles/dlc_puzzles.md`; the six achievements: `achievements.md`.
 
@@ -110,4 +110,4 @@ _source: P3-research 2026-12-16, refs p3:406,408 · capture: web_fetch · confid
 
 ## Source and run notes
 
-Not read: the fallout.wiki Broken Steel page (Cloudflare), the Super Cheats exclusive-weapons page (no body text returned), Fandom pages for Take it Back!, Precision Gatling laser, Rapid-torch flamer, Slo-burn flamer, Quantum Chemist and the ending slides, tcrf, any non-English source and any video; see `limitations.md`. The weapons' places come from the game files (`items/dlc_unique_gear.md`).
+Not read: the fallout.wiki Broken Steel page (Cloudflare), the Super Cheats exclusive-weapons page (no body text returned), tcrf, any non-English source and any video. Read in part: the Fandom pages for Precision Gatling laser, Rapid-torch flamer and Slo-burn flamer (location sections), Take it Back! and the endings (what the add-on changes). Fetched but not compared with this guide: Quantum Chemist. See `limitations.md`. The weapons' places come from the game files (`items/dlc_unique_gear.md`).

@@ -150,7 +150,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: 
 Noise and speed: "Wearing any armor will make the wearer louder based on the armor's weight at a rate of roughly 4.17% louder per point of weight, as well as reduce their movement speed by roughly 0.23% per point of weight equipped up to a maximum of 30%-40% depending on if the actor's weapon is holstered or not".
 _source: P4-research 2026-12-16, refs p4:2 · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]
 
-The tiers in the `tier` columns follow the guide's existing unique-apparel table where it names a place or person, and `none` where no location is known; items named for the Enclave, a late-game person or the Citadel take the stricter tier. For T-51b, Enclave, Tesla, Prototype medic and Linden's power armor the tiers use the guide's known locations (T-51b and Linden's progression, Prototype medic none).
+The tiers in the `tier` columns follow the guide's existing unique-apparel table where it names a place or person, and `none` where no location is known; items named for the Enclave, a late-game person or the Citadel take the stricter tier. For T-51b, Prototype medic and Linden's power armor the tiers use the guide's known locations (T-51b and Linden's progression, Prototype medic none).
 _source: P4-research 2026-12-16, refs p4:2 · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 ### What repairs what, and from which level shops carry it
@@ -166,8 +166,8 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: derived · confidence: lo
 | Recon armor, Outcast recon armor, Stealth recon armor | Recon armor, Outcast recon armor | none |
 | Power armor of every Brotherhood and Outcast kind, the Army and Prototype medic suits | any of these suits, the T-51b included | progression |
 | Their helmets | Power helmet, Brotherhood, Outcast or T-51b power helmet | progression |
-| Enclave power armor; helmet | Enclave power armor; helmet | progression |
-| Tesla armor; helmet | Tesla armor; helmet | progression |
+| Enclave power armor; helmet | Enclave power armor; helmet | late-game |
+| Tesla armor; helmet | Tesla armor; helmet | late-game |
 | T-51b power armor and helmet | nothing: only a merchant can repair them | progression |
 | Radiation suit, Advanced radiation suit, Environment suit | either radiation suit | none |
 | Merc outfits, Wasteland Legend outfit | any of the five Merc outfits other than the Grunt outfit | none |
@@ -177,7 +177,7 @@ _source: P4-research 2026-12-16, refs p4:2 · capture: derived · confidence: lo
 | Pre-War clothes | the clean or dirty version of the same cut | none |
 | Eyeglasses, sunglasses | any ordinary glasses | none |
 
-_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
+_source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:datamining]
 
 | From level | Armor in shops | tier |
 |---|---|---|
@@ -189,7 +189,7 @@ _source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived
 
 _source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:datamining]
 
-Who sells what kind: the weapon sellers in `items/weapons.md` (without Lucky Harith and Sydney) and Crow carry the armor above. Pre-War clothes come only from New Urban Apparel (Anthony Ling, Bessie Lynn) and Crow; wasteland outfits, biker goggles and the motorcycle helmet from Bannon, Crow, Crazy Wolfgang, Moira Brown, Karl, Knick Knack, Lydia Montenegro, Michael Masters and Seagrave Holmes; doctors sell Wasteland Doctor and Surgeon outfits. Power armor can be bought before you are able to wear it.
+Who sells what kind: the weapon sellers in `items/weapons.md` (without Lucky Harith and Sydney) and Crow carry the armor above; the wiki's stock column in `items/merchants.md` shows fewer of them, and the note under that table says where. Pre-War clothes come only from New Urban Apparel (Anthony Ling, Bessie Lynn) and Crow; wasteland outfits, biker goggles and the motorcycle helmet from Bannon, Crow, Crazy Wolfgang, Moira Brown, Karl, Knick Knack, Lydia Montenegro, Michael Masters and Seagrave Holmes; doctors sell Wasteland Doctor and Surgeon outfits. Power armor can be bought before you are able to wear it.
 _source: Data/Fallout3.esm (installed game files) 2026-12-24 · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:datamining]
 
 ### Body armor: vault apparel (13)

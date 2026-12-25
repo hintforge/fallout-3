@@ -151,7 +151,7 @@ _source: P3-research 2026-12-16, refs p3:803 · capture: web_fetch · confidence
 | Destabilizer | Weapons lab | before the death ray teleporter | late-game |
 | Drone cannon Ex-B | dropped by the robot in the Experimentation lab when it is destroyed | before the death ray teleporter | late-game |
 | Paulson's revolver | only from Paulson's body; the gun he uses while alive is a different one | yes: he leaves the ship at the end | late-game |
-_source: Data/Zeta.esm (installed game files), P3-research 2026-12-24, refs p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:datamining]
+_source: Data/Zeta.esm (installed game files), P3-research 2026-12-24, refs p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: easter-egg · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:datamining]
 
 Unique armor and apparel: Spacesuit (astronaut in cryo storage), Samurai armor and helmet (worn by Toshiro Kago), Paulson's outfit and Sheriff's hat (worn by Paulson), General Chase's overcoat (Military Footlocker in Waste disposal). Weapon schematics: none stated.
 _source: P3-research 2026-12-16, refs p3:801 · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: easter-egg · spoiler: dlc:mothership-zeta_ [Single source -- verify · class:community-wiki]
